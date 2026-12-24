@@ -6,6 +6,7 @@
 - 支持系统：Windows 10 / 11（64 位）
 - 仓库地址：https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin
 - 当前版本说明：[RELEASE_NOTES.md](RELEASE_NOTES.md)
+- 架构说明：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 > 本仓库不包含任何个人 API 密钥、中转站配置、门店私有档案或本机绝对路径。联网 AI 能力由使用者自行在软件设置中配置。
 
@@ -21,6 +22,7 @@
 - [AI 接口配置](#ai-接口配置)
 - [素材与授权说明](#素材与授权说明)
 - [项目结构](#项目结构)
+- [架构说明](#架构说明)
 - [常见问题](#常见问题)
 - [已验证范围](#已验证范围)
 
@@ -241,8 +243,30 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 │     ├─ music/                # 20 首 CC0 配乐及索引
 │     └─ stickers/             # 扩展贴纸库（安装时下载，未入库）
 ├─ tests/                      # 单元测试
-└─ RELEASE_NOTES.md            # 安装包发布说明
+├─ docs/
+│  └─ ARCHITECTURE.md          # 架构说明：模块职责、自动成片数据流、资源路径、扩展指引
+├─ RELEASE_NOTES.md            # 安装包发布说明
+└─ README.md                   # 项目说明
 ```
+
+---
+
+## 架构说明
+
+整体分为八层：入口与外壳、工程模型与持久化、媒体与预览、剪辑分析与智能操作、字幕与口播理解、自动包装与成片交付、渲染与导出、外部接入与运维。
+
+自动成片主流程：
+
+```text
+口播视频 → 媒体探测 → 语音转写（本地 faster-whisper）
+        → 错字纠正 + OCR 交叉校验
+        → AI 规划（文本模型选词 + 多模态模型定落点）
+        → 包装构建（字幕、花字、贴纸、水印、配乐、人脸避让）
+        → FFmpeg 导出（GPU 优先，失败回退 CPU）
+        → 交付自检（画布、码率、时长、响度、花字、字幕、贴纸、BGM 等）
+```
+
+各模块职责、资源读取路径、AI 回退策略与扩展方式详见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)。
 
 ---
 
@@ -269,12 +293,13 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 - 真实执行 `install.bat`：虚拟环境创建、依赖安装、FFmpeg 下载校验、1517 个贴纸文件与模型下载解压全部成功。
 - 重复执行资源安装脚本时全部跳过下载并正常退出。
 - 运行时验证：30 款字体注册、1000 套花字索引与模板加载、花字实际渲染出 PNG、1500 张贴纸入库、配乐索引命中、YuNet 人脸模型加载、本地 faster-whisper 模型加载。
-- 主程序离屏启动 12 秒保持运行，无崩溃。
+- 主程序离屏启动保持运行，无崩溃。
+- **从 GitHub 下载仓库 ZIP 到全新目录复测**：在该目录重新执行 `install.bat` 成功，运行时资源加载验证全部通过，主程序离屏启动 10 秒保持运行。
 - 敏感信息扫描未发现 API Key、本机管理员路径或云服务密钥。
 
 未验证或需注意：
 
-- 未在第二台物理电脑上重复执行完整安装。
+- 尚未在第二台物理电脑上重复执行完整安装。
 - 图形界面仅做离屏启动验证，未逐项人工点选测试。
 - 未生成示例视频。
 
