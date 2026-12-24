@@ -13,7 +13,7 @@ import json
 import tempfile
 from pathlib import Path
 
-from .captions import CaptionError, clean_text
+from .captions import CaptionError, clean_text, whisper_source
 
 PAUSE = 0.4  # a gap this long between sentences is worth cutting
 
@@ -104,7 +104,7 @@ def _listen(source: Path, words: bool, hint: str = "") -> tuple[list[dict], list
             "自动转写需要先安装 faster-whisper（pip install faster-whisper）；"
             "也可以直接导入 SRT / VTT 字幕文件。"
         ) from error
-    model = WhisperModel("small", device="cpu", compute_type="int8")
+    model = WhisperModel(whisper_source(), device="cpu", compute_type="int8")
     extra: dict = {}
     words_hint = (hint or "").strip()[:160]
     if words_hint:  # 门店专有名词当热词，先把「四楼」「套餐名」这类词框住

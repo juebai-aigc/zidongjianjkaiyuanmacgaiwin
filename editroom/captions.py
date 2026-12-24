@@ -182,6 +182,14 @@ def import_into(project: Project, path: str | Path, split_long: bool = True) -> 
     return len(project.captions)
 
 
+def whisper_source() -> str:
+    """本地 faster-whisper 模型目录存在就优先用本地，否则按名字交给 faster-whisper 下载。"""
+    local = Path(__file__).resolve().parent.parent / "assets" / "models" / "faster-whisper-small"
+    if (local / "model.bin").is_file() and (local / "config.json").is_file():
+        return str(local)
+    return "small"
+
+
 def transcribe(path: str | Path, language: str | None = None) -> list[CaptionBlock]:
     """Optional on-device speech recognition with faster-whisper, when installed."""
     try:
@@ -191,7 +199,7 @@ def transcribe(path: str | Path, language: str | None = None) -> list[CaptionBlo
             "自动转写需要先安装 faster-whisper（pip install faster-whisper）。"
             "也可以直接导入 SRT / VTT 字幕文件。"
         ) from error
-    model = WhisperModel("small", device="cpu", compute_type="int8")
+    model = WhisperModel(whisper_source(), device="cpu", compute_type="int8")
     segments, _info = model.transcribe(str(path), language=language, vad_filter=True)
     return layout(
         [CaptionBlock(start=float(s.start), end=float(s.end), text=clean_text(s.text)) for s in segments]

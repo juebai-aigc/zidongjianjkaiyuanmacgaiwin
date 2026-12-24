@@ -1,0 +1,575 @@
+{
+ "source": "Twemoji CC-BY 4.0 + 自绘",
+ "items": [
+  {
+   "category": "food",
+   "name": "鸡",
+   "code": "1f414",
+   "path": "food\\鸡.png"
+  },
+  {
+   "category": "food",
+   "name": "鸡腿",
+   "code": "1f357",
+   "path": "food\\鸡腿.png"
+  },
+  {
+   "category": "food",
+   "name": "排骨",
+   "code": "1f356",
+   "path": "food\\排骨.png"
+  },
+  {
+   "category": "food",
+   "name": "肉",
+   "code": "1f969",
+   "path": "food\\肉.png"
+  },
+  {
+   "category": "food",
+   "name": "鱼",
+   "code": "1f41f",
+   "path": "food\\鱼.png"
+  },
+  {
+   "category": "food",
+   "name": "虾",
+   "code": "1f990",
+   "path": "food\\虾.png"
+  },
+  {
+   "category": "food",
+   "name": "蟹",
+   "code": "1f980",
+   "path": "food\\蟹.png"
+  },
+  {
+   "category": "food",
+   "name": "猪",
+   "code": "1f437",
+   "path": "food\\猪.png"
+  },
+  {
+   "category": "food",
+   "name": "牛",
+   "code": "1f42e",
+   "path": "food\\牛.png"
+  },
+  {
+   "category": "food",
+   "name": "蛋",
+   "code": "1f95a",
+   "path": "food\\蛋.png"
+  },
+  {
+   "category": "food",
+   "name": "玉米",
+   "code": "1f33d",
+   "path": "food\\玉米.png"
+  },
+  {
+   "category": "food",
+   "name": "土豆",
+   "code": "1f954",
+   "path": "food\\土豆.png"
+  },
+  {
+   "category": "food",
+   "name": "红薯",
+   "code": "1f360",
+   "path": "food\\红薯.png"
+  },
+  {
+   "category": "food",
+   "name": "胡萝卜",
+   "code": "1f955",
+   "path": "food\\胡萝卜.png"
+  },
+  {
+   "category": "food",
+   "name": "青菜",
+   "code": "1f96c",
+   "path": "food\\青菜.png"
+  },
+  {
+   "category": "food",
+   "name": "辣椒",
+   "code": "1f336",
+   "path": "food\\辣椒.png"
+  },
+  {
+   "category": "food",
+   "name": "蘑菇",
+   "code": "1f344",
+   "path": "food\\蘑菇.png"
+  },
+  {
+   "category": "food",
+   "name": "米饭",
+   "code": "1f35a",
+   "path": "food\\米饭.png"
+  },
+  {
+   "category": "food",
+   "name": "面条",
+   "code": "1f35c",
+   "path": "food\\面条.png"
+  },
+  {
+   "category": "food",
+   "name": "饺子",
+   "code": "1f95f",
+   "path": "food\\饺子.png"
+  },
+  {
+   "category": "food",
+   "name": "汤圆",
+   "code": "1f361",
+   "path": "food\\汤圆.png"
+  },
+  {
+   "category": "food",
+   "name": "火锅",
+   "code": "1f372",
+   "path": "food\\火锅.png"
+  },
+  {
+   "category": "food",
+   "name": "串",
+   "code": "1f362",
+   "path": "food\\串.png"
+  },
+  {
+   "category": "food",
+   "name": "汤",
+   "code": "1f963",
+   "path": "food\\汤.png"
+  },
+  {
+   "category": "food",
+   "name": "盘子",
+   "code": "1f37d",
+   "path": "food\\盘子.png"
+  },
+  {
+   "category": "food",
+   "name": "筷子",
+   "code": "1f962",
+   "path": "food\\筷子.png"
+  },
+  {
+   "category": "food",
+   "name": "菜刀",
+   "code": "1f52a",
+   "path": "food\\菜刀.png"
+  },
+  {
+   "category": "food",
+   "name": "锅",
+   "code": "1f373",
+   "path": "food\\锅.png"
+  },
+  {
+   "category": "food",
+   "name": "饮料",
+   "code": "1f964",
+   "path": "food\\饮料.png"
+  },
+  {
+   "category": "food",
+   "name": "啤酒",
+   "code": "1f37a",
+   "path": "food\\啤酒.png"
+  },
+  {
+   "category": "gesture",
+   "name": "点赞",
+   "code": "1f44d",
+   "path": "gesture\\点赞.png"
+  },
+  {
+   "category": "gesture",
+   "name": "倒赞",
+   "code": "1f44e",
+   "path": "gesture\\倒赞.png"
+  },
+  {
+   "category": "gesture",
+   "name": "鼓掌",
+   "code": "1f44f",
+   "path": "gesture\\鼓掌.png"
+  },
+  {
+   "category": "gesture",
+   "name": "举手",
+   "code": "1f64c",
+   "path": "gesture\\举手.png"
+  },
+  {
+   "category": "gesture",
+   "name": "指右",
+   "code": "1f449",
+   "path": "gesture\\指右.png"
+  },
+  {
+   "category": "gesture",
+   "name": "指左",
+   "code": "1f448",
+   "path": "gesture\\指左.png"
+  },
+  {
+   "category": "gesture",
+   "name": "指上",
+   "code": "1f446",
+   "path": "gesture\\指上.png"
+  },
+  {
+   "category": "gesture",
+   "name": "指下",
+   "code": "1f447",
+   "path": "gesture\\指下.png"
+  },
+  {
+   "category": "gesture",
+   "name": "比耶",
+   "code": "270c",
+   "path": "gesture\\比耶.png"
+  },
+  {
+   "category": "gesture",
+   "name": "握手",
+   "code": "1f91d",
+   "path": "gesture\\握手.png"
+  },
+  {
+   "category": "gesture",
+   "name": "加油",
+   "code": "1f4aa",
+   "path": "gesture\\加油.png"
+  },
+  {
+   "category": "gesture",
+   "name": "OK",
+   "code": "1f44c",
+   "path": "gesture\\OK.png"
+  },
+  {
+   "category": "gesture",
+   "name": "打call",
+   "code": "1f919",
+   "path": "gesture\\打call.png"
+  },
+  {
+   "category": "gesture",
+   "name": "招手",
+   "code": "1f44b",
+   "path": "gesture\\招手.png"
+  },
+  {
+   "category": "gesture",
+   "name": "写",
+   "code": "270d",
+   "path": "gesture\\写.png"
+  },
+  {
+   "category": "emotion",
+   "name": "爱心",
+   "code": "2764",
+   "path": "emotion\\爱心.png"
+  },
+  {
+   "category": "emotion",
+   "name": "满赞",
+   "code": "1f4af",
+   "path": "emotion\\满赞.png"
+  },
+  {
+   "category": "emotion",
+   "name": "火",
+   "code": "1f525",
+   "path": "emotion\\火.png"
+  },
+  {
+   "category": "emotion",
+   "name": "闪",
+   "code": "2728",
+   "path": "emotion\\闪.png"
+  },
+  {
+   "category": "emotion",
+   "name": "星",
+   "code": "2b50",
+   "path": "emotion\\星.png"
+  },
+  {
+   "category": "emotion",
+   "name": "爆炸",
+   "code": "1f4a5",
+   "path": "emotion\\爆炸.png"
+  },
+  {
+   "category": "emotion",
+   "name": "感叹",
+   "code": "2757",
+   "path": "emotion\\感叹.png"
+  },
+  {
+   "category": "emotion",
+   "name": "疑问",
+   "code": "2753",
+   "path": "emotion\\疑问.png"
+  },
+  {
+   "category": "emotion",
+   "name": "钱",
+   "code": "1f4b0",
+   "path": "emotion\\钱.png"
+  },
+  {
+   "category": "emotion",
+   "name": "钞票",
+   "code": "1f4b8",
+   "path": "emotion\\钞票.png"
+  },
+  {
+   "category": "emotion",
+   "name": "发财",
+   "code": "1f911",
+   "path": "emotion\\发财.png"
+  },
+  {
+   "category": "emotion",
+   "name": "好吃",
+   "code": "1f60b",
+   "path": "emotion\\好吃.png"
+  },
+  {
+   "category": "emotion",
+   "name": "馋",
+   "code": "1f924",
+   "path": "emotion\\馋.png"
+  },
+  {
+   "category": "emotion",
+   "name": "爱了",
+   "code": "1f60d",
+   "path": "emotion\\爱了.png"
+  },
+  {
+   "category": "emotion",
+   "name": "庆祝",
+   "code": "1f973",
+   "path": "emotion\\庆祝.png"
+  },
+  {
+   "category": "emotion",
+   "name": "震惊",
+   "code": "1f631",
+   "path": "emotion\\震惊.png"
+  },
+  {
+   "category": "emotion",
+   "name": "震惊2",
+   "code": "1f92f",
+   "path": "emotion\\震惊2.png"
+  },
+  {
+   "category": "emotion",
+   "name": "惊讶",
+   "code": "1f62e",
+   "path": "emotion\\惊讶.png"
+  },
+  {
+   "category": "emotion",
+   "name": "看一眼",
+   "code": "1f440",
+   "path": "emotion\\看一眼.png"
+  },
+  {
+   "category": "emotion",
+   "name": "撒花",
+   "code": "1f389",
+   "path": "emotion\\撒花.png"
+  },
+  {
+   "category": "emotion",
+   "name": "彩带",
+   "code": "1f38a",
+   "path": "emotion\\彩带.png"
+  },
+  {
+   "category": "emotion",
+   "name": "酷",
+   "code": "1f60e",
+   "path": "emotion\\酷.png"
+  },
+  {
+   "category": "emotion",
+   "name": "微笑",
+   "code": "1f60a",
+   "path": "emotion\\微笑.png"
+  },
+  {
+   "category": "emotion",
+   "name": "流汗",
+   "code": "1f605",
+   "path": "emotion\\流汗.png"
+  },
+  {
+   "category": "emotion",
+   "name": "胜利",
+   "code": "270c",
+   "path": "emotion\\胜利.png"
+  },
+  {
+   "category": "emotion",
+   "name": "皇冠",
+   "code": "1f451",
+   "path": "emotion\\皇冠.png"
+  },
+  {
+   "category": "emotion",
+   "name": "奖牌",
+   "code": "1f3c5",
+   "path": "emotion\\奖牌.png"
+  },
+  {
+   "category": "emotion",
+   "name": "喇叭",
+   "code": "1f4e3",
+   "path": "emotion\\喇叭.png"
+  },
+  {
+   "category": "emotion",
+   "name": "铃铛",
+   "code": "1f514",
+   "path": "emotion\\铃铛.png"
+  },
+  {
+   "category": "emotion",
+   "name": "闹钟",
+   "code": "23f0",
+   "path": "emotion\\闹钟.png"
+  },
+  {
+   "category": "place",
+   "name": "定位",
+   "code": "1f4cd",
+   "path": "place\\定位.png"
+  },
+  {
+   "category": "place",
+   "name": "房子",
+   "code": "1f3e0",
+   "path": "place\\房子.png"
+  },
+  {
+   "category": "place",
+   "name": "店铺",
+   "code": "1f3ea",
+   "path": "place\\店铺.png"
+  },
+  {
+   "category": "place",
+   "name": "路上",
+   "code": "1f6e3",
+   "path": "place\\路上.png"
+  },
+  {
+   "category": "place",
+   "name": "时钟",
+   "code": "1f552",
+   "path": "place\\时钟.png"
+  },
+  {
+   "category": "place",
+   "name": "闪电",
+   "code": "26a1",
+   "path": "place\\闪电.png"
+  },
+  {
+   "category": "place",
+   "name": "水",
+   "code": "1f4a7",
+   "path": "place\\水.png"
+  },
+  {
+   "category": "place",
+   "name": "火苗",
+   "code": "1f525",
+   "path": "place\\火苗.png"
+  },
+  {
+   "category": "place",
+   "name": "喷雾",
+   "code": "1f4a8",
+   "path": "place\\喷雾.png"
+  },
+  {
+   "category": "place",
+   "name": "太阳",
+   "code": "2600",
+   "path": "place\\太阳.png"
+  },
+  {
+   "category": "arrow",
+   "name": "箭右",
+   "code": "right",
+   "path": "arrow\\箭右.png"
+  },
+  {
+   "category": "arrow",
+   "name": "箭左",
+   "code": "left",
+   "path": "arrow\\箭左.png"
+  },
+  {
+   "category": "arrow",
+   "name": "箭下",
+   "code": "down",
+   "path": "arrow\\箭下.png"
+  },
+  {
+   "category": "arrow",
+   "name": "箭上",
+   "code": "up",
+   "path": "arrow\\箭上.png"
+  },
+  {
+   "category": "arrow",
+   "name": "弯箭头",
+   "code": "bend",
+   "path": "arrow\\弯箭头.png"
+  },
+  {
+   "category": "label",
+   "name": "标签红",
+   "code": "#FF4D4F",
+   "path": "label\\标签红.png"
+  },
+  {
+   "category": "label",
+   "name": "标签橙",
+   "code": "#FF8A00",
+   "path": "label\\标签橙.png"
+  },
+  {
+   "category": "label",
+   "name": "标签绿",
+   "code": "#2FB344",
+   "path": "label\\标签绿.png"
+  },
+  {
+   "category": "label",
+   "name": "标签黄",
+   "code": "#FFC53D",
+   "path": "label\\标签黄.png"
+  },
+  {
+   "category": "label",
+   "name": "标签蓝",
+   "code": "#2F80ED",
+   "path": "label\\标签蓝.png"
+  }
+ ]
+}

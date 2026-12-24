@@ -10,8 +10,6 @@ dist/
 *.key
 /bin/
 /assets/stores/
-/assets/library/music/
 /assets/library/stickers/
-/assets/stickers/
 /assets/models/
 .editroom-cos-source

@@ -8,6 +8,12 @@ where py >nul 2>nul
 if %errorlevel%==0 (
     py -3 -m venv .venv
 ) else (
+    where python >nul 2>nul
+    if errorlevel 1 (
+        echo Python 3.10 or newer is required. Install it from https://www.python.org/downloads/ and enable "Add python.exe to PATH".
+        pause
+        exit /b 1
+    )
     python -m venv .venv
 )
 if errorlevel 1 goto error
@@ -16,6 +22,8 @@ if errorlevel 1 goto error
 ".venv\Scripts\python.exe" -m pip install --upgrade pip
 if errorlevel 1 goto error
 ".venv\Scripts\python.exe" -m pip install -r requirements.txt
+if errorlevel 1 goto error
+".venv\Scripts\python.exe" -c "import PySide6"
 if errorlevel 1 goto error
 ".venv\Scripts\python.exe" tools\setup_assets.py
 if errorlevel 1 goto error

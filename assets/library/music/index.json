@@ -1,0 +1,145 @@
+{
+ "license_note": "OpenGameArt 上标注 CC0 1.0 的曲目，可免费商用、无需署名；每条 source 指回原始页面，发布前可按需复核。",
+ "items": [
+  {
+   "file": "level3.mp3",
+   "seconds": 91.1,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/level3.mp3"
+  },
+  {
+   "file": "song18.mp3",
+   "seconds": 49.6,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/song18.mp3"
+  },
+  {
+   "file": "battleThemeA_0.mp3",
+   "seconds": 95.9,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/battleThemeA_0.mp3"
+  },
+  {
+   "file": "TownTheme_0.mp3",
+   "seconds": 97.5,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/TownTheme_0.mp3"
+  },
+  {
+   "file": "montage-music-20130526_200928.ogg.mp3",
+   "seconds": 73.6,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/montage-music-20130526%40200928.ogg.mp3"
+  },
+  {
+   "file": "the_field_of_dreams.mp3",
+   "seconds": 84.6,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/the_field_of_dreams.mp3"
+  },
+  {
+   "file": "Boss.ogg.mp3",
+   "seconds": 66.2,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/Boss.ogg.mp3"
+  },
+  {
+   "file": "awesomeness.wav.mp3",
+   "seconds": 47.8,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/awesomeness.wav.mp3"
+  },
+  {
+   "file": "Cyberpunk_Moonlight_Sonata_v2_0.mp3",
+   "seconds": 116.7,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/Cyberpunk%20Moonlight%20Sonata%20v2_0.mp3"
+  },
+  {
+   "file": "ObservingTheStar.ogg.mp3",
+   "seconds": 134.5,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/ObservingTheStar.ogg.mp3"
+  },
+  {
+   "file": "forest.ogg.mp3",
+   "seconds": 216.0,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/forest.ogg.mp3"
+  },
+  {
+   "file": "cave_themeb4.ogg.mp3",
+   "seconds": 280.0,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/cave%20themeb4.ogg.mp3"
+  },
+  {
+   "file": "Juhani_Junkala_Chiptune_Adventures_1._Stage_1.ogg.mp3",
+   "seconds": 41.2,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg.mp3"
+  },
+  {
+   "file": "8bit_Bossa.mp3",
+   "seconds": 59.5,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/8bit%20Bossa.mp3"
+  },
+  {
+   "file": "Dark_Rainy_Night_ambience__0.ogg.mp3",
+   "seconds": 278.8,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/Dark_Rainy_Night%28ambience%29_0.ogg.mp3"
+  },
+  {
+   "file": "ambientmain_0.ogg.mp3",
+   "seconds": 100.0,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/ambientmain_0.ogg.mp3"
+  },
+  {
+   "file": "song21.mp3",
+   "seconds": 42.9,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/song21.mp3"
+  },
+  {
+   "file": "enchanted_tiki_86.mp3",
+   "seconds": 117.4,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/enchanted%20tiki%2086.mp3"
+  },
+  {
+   "file": "MyVeryOwnDeadShip.ogg.mp3",
+   "seconds": 226.3,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/MyVeryOwnDeadShip.ogg.mp3"
+  },
+  {
+   "file": "07_Snowfall_1.ogg.mp3",
+   "seconds": 60.8,
+   "license": "CC0 1.0",
+   "attribution": "无需署名（OpenGameArt CC0 条目）",
+   "source": "https://opengameart.org/sites/default/files/audio_preview/07%20Snowfall_1.ogg.mp3"
+  }
+ ]
+}
