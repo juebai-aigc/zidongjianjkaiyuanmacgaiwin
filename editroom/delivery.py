@@ -60,8 +60,25 @@ HOT_WORDS = (
     "招牌", "特色", "套餐", "人均", "性价比", "划算", "推荐", "必点", "好吃", "入味",
     "鲜香", "麻辣", "干锅", "开胃", "免费", "停车", "环境", "热闹",
 )
-_PRICE = re.compile(r"\d+(?:\.\d+)?\s*(?:块|元)\s*\d*(?:起)?")
+_PRICE = re.compile(r"(?:\d+(?:\.\d+)?|[一二三四五六七八九十百千万]+)\s*(?:块|元)\s*\d*(?:起)?")
 _CLAUSE = re.compile(r"[，。！？、,.!?;；:：]")
+
+
+def _price_tokens(text: str) -> list[str]:
+    """口播里完整的价格写法（146.8元、一百块），用来校验价格花字不许截短或改数。"""
+    return [match.group(0).replace(" ", "") for match in _PRICE.finditer(text or "")]
+
+
+def _valid_price(phrase: str, said: str) -> str | None:
+    """价格花字必须和口播里的完整价格对得上；模型截短了就补全，对不上就丢弃。"""
+    tokens = _price_tokens(said)
+    clean = phrase.replace(" ", "")
+    if clean in tokens:
+        return clean
+    matches = {token for token in tokens if clean and clean in token}
+    if len(matches) == 1:
+        return matches.pop()
+    return None
 
 
 @dataclass
@@ -383,7 +400,7 @@ def suspect_cues(cues: list[CaptionBlock]) -> list[str]:
             found.append(f"第{index + 1}句「{text}」重复字 {repeated}")
             continue
         rate = len(text) / span
-        if len(text) >= 3 and not 1.2 <= rate <= 9.0:
+        if len(text) >= 3 and not 1.2 <= rate <= 10.0:
             found.append(f"第{index + 1}句「{text}」语速 {rate:.1f} 字/秒")
             continue
         if index:
@@ -730,8 +747,13 @@ def build(
     seen = set()
     cursor = 0.0
     for phrase, start, stop, kind in sorted(words_used, key=lambda item: item[1]):
-        if phrase in seen or kind not in ("price", "food", "category") or not any(phrase in cue.text for cue in cues):
+        if phrase in seen or kind not in ("price", "food", "category"):
             continue
+        matches = [cue for cue in cues if phrase in cue.text]
+        if not matches:
+            continue
+        cue = min(matches, key=lambda item: abs(item.start - start))
+        start = max(start, cue.start)
         start = _frame(max(start, cursor), fps)
         if start >= out - 3.0:
             continue
@@ -923,11 +945,18 @@ def _pack_words(
             notes.append(f"模型选词失败：{writer.LAST_ERROR or '未返回'}")
     if plan is not None:
         said = "".join(cue.text for cue in cues)
-        return sorted([
-            (_simple(item[0]), item[1], item[2], item[3])
-            for item in model_flowers
-            if _simple(item[0]) in said and not _boring(_simple(item[0]))
-        ], key=lambda item: item[1])
+        picked = []
+        for item in model_flowers:
+            phrase = _simple(item[0])
+            kind = item[3]
+            if _PRICE.search(phrase) or kind == "price":
+                phrase = _valid_price(phrase, said)
+                if phrase is None:
+                    continue  # 价格对不上就不出，绝不把 146.8 元截成 8 元
+                kind = "price"
+            if phrase in said and not _boring(phrase):
+                picked.append((phrase, item[1], item[2], kind))
+        return sorted(picked, key=lambda item: item[1])
     picked = []
     used = set()
     for cue in cues:
