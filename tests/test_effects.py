@@ -409,7 +409,8 @@ class EffectGraphTests(unittest.TestCase):
         plan = build_render_command(project, "out.mp4", ExportSettings(loudness=-14), ffmpeg="ffmpeg")
         joined = " ".join(plan.argv)
         self.assertIn("loudnorm=I=-14", joined)
-        self.assertIn("TP=-1.0", joined)
+        # 真实峰值上限跟流水线保持一致（-1.5 dBTP，交付要求 ≤ −1dBFS）
+        self.assertIn("TP=-1.5", joined)
 
     def test_an_hdr_sequence_is_ten_bit_hlg_hevc(self):
         project = self._audio_project()

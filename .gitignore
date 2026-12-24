@@ -13,3 +13,7 @@ dist/
 /assets/library/stickers/
 /assets/models/
 .editroom-cos-source
+# 回归样片与原素材：只在本地留档，不进仓库
+/样片回归_*/
+/样片测试_*/
+/样片修正版/

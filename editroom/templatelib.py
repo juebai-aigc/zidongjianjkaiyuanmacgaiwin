@@ -73,23 +73,29 @@ def get(template_id: str) -> dict | None:
     return next((row for row in templates() if row.get("id") == template_id), None)
 
 
-def pick(phrase: str) -> dict | None:
-    """按口播词挑一套模板：命中关键词最多、关键词最长的优先。"""
+def pick(phrase: str, avoid: set | None = None) -> dict | None:
+    """按口播词挑一套模板：命中关键词最多、关键词最长的优先。
+
+    avoid 是这条片已经用过的模板 id：同样的词有好几套模板时，先换一套没出现过的，
+    免得一条片里两三个花字版式一模一样。
+    """
     text = phrase or ""
     if len(text) < 2:
         return None
-    best: tuple[int, dict] | None = None
+    used = avoid or set()
+    ranked: list[tuple[bool, int, dict]] = []
     for words, template_id in RULES:
         hits = [word for word in words if word in text]
         if not hits:
             continue
-        score = sum(len(word) for word in hits)
         row = get(template_id)
         if row is None:
             continue
-        if best is None or score > best[0]:
-            best = (score, row)
-    return best[1] if best else None
+        ranked.append((template_id in used, -sum(len(word) for word in hits), row))
+    if not ranked:
+        return None
+    ranked.sort(key=lambda item: (item[0], item[1]))
+    return ranked[0][2]
 
 
 def sticker_name(phrase: str) -> str:
