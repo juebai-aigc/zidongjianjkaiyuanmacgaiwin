@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0245",
+  "name": "清茶一盏",
+  "category": "咖啡茶饮",
+  "semantic_use": "咖啡、茶饮、杯子、下午茶",
+  "layout": "竖列与横排组合",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F4E5C8",
+    "#314E40"
+  ],
+  "original_ratio": [
+    0.6893,
+    0.3107
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    90,
+    63,
+    1052,
+    524
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "清茶",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F4E5C8",
+      "stroke_px": 6.49,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        299.5,
+        310.5
+      ],
+      "bbox_px": [
+        219,
+        151,
+        380,
+        470
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#314E40",
+          "width": 9.35,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "一盏",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 400,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 3.64,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        720.5,
+        293.5
+      ],
+      "bbox_px": [
+        521,
+        201,
+        920,
+        386
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0245.svg",
+    "png": "decor/FLOWER_0245.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0245.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

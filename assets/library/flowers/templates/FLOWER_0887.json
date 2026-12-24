@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0887",
+  "name": "假期觅食",
+  "category": "节日假期",
+  "semantic_use": "节日、假期、周末、庆祝",
+  "layout": "双层居中",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A",
+    "#EAB856"
+  ],
+  "original_ratio": [
+    0.5862,
+    0.311,
+    0.1028
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    179,
+    55,
+    1134,
+    534
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "假期",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 167.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FCE8D0",
+      "stroke_px": 6.69,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        596.0,
+        186.5
+      ],
+      "bbox_px": [
+        430,
+        102,
+        762,
+        271
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 11.62,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "觅食",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 178.48,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 5.26,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        604.0,
+        378.5
+      ],
+      "bbox_px": [
+        428,
+        291,
+        780,
+        466
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0887.svg",
+    "png": "decor/FLOWER_0887.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0887.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

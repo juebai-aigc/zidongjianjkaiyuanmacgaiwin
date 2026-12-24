@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0629",
+  "name": "温火慢煮",
+  "category": "制作过程",
+  "semantic_use": "工序、现做、烹饪、手作",
+  "layout": "突出首字",
+  "effect": "双线描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935",
+    "#E89C53"
+  ],
+  "original_ratio": [
+    0.592,
+    0.306,
+    0.1019
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    100,
+    101,
+    1117,
+    555
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "温火",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 147.71,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 5.21,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -6.0,
+      "center_px": [
+        266.5,
+        305.5
+      ],
+      "bbox_px": [
+        117,
+        224,
+        416,
+        387
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 7.03,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "慢煮",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 181.3,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.39,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        725.5,
+        302.5
+      ],
+      "bbox_px": [
+        545,
+        213,
+        906,
+        392
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 8.63,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0629.svg",
+    "png": "decor/FLOWER_0629.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0629.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0678",
+  "name": "我来尝尝",
+  "category": "试吃反应",
+  "semantic_use": "试吃、感受、主观评价",
+  "layout": "舞台上下反差",
+  "effect": "镂空线字",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.6869,
+    0.3131
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    330,
+    77,
+    1132,
+    553
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "我来",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FCE8D7",
+      "stroke_px": 4.88,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        580.5,
+        171.0
+      ],
+      "bbox_px": [
+        458,
+        110,
+        703,
+        232
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 6.88,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "尝尝",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FCE8D7",
+      "stroke_px": 8.87,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.5,
+        357.5
+      ],
+      "bbox_px": [
+        384,
+        247,
+        815,
+        468
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 12.1,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0678.svg",
+    "png": "decor/FLOWER_0678.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0678.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

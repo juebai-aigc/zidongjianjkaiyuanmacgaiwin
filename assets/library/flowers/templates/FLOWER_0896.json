@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0896",
+  "name": "周末吃点好",
+  "category": "节日假期",
+  "semantic_use": "节日、假期、周末、庆祝",
+  "layout": "小字引导大字强调",
+  "effect": "双线描边",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A"
+  ],
+  "original_ratio": [
+    0.6893,
+    0.3107
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    155,
+    59,
+    1152,
+    511
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "周末",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 118.36,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 3.49,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        272.5,
+        216.0
+      ],
+      "bbox_px": [
+        155,
+        152,
+        390,
+        280
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 4.71,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "吃点好",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 209.71,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 6.18,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        728.5,
+        316.5
+      ],
+      "bbox_px": [
+        420,
+        214,
+        1037,
+        419
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 8.35,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0896.svg",
+    "png": "decor/FLOWER_0896.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0896.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

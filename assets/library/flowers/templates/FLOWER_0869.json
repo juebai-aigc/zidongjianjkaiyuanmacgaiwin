@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0869",
+  "name": "夜色正浓",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "偏心单行",
+  "effect": "镂空线字",
+  "palette": [
+    "#F1E9F8",
+    "#4C3B73"
+  ],
+  "original_ratio": [
+    0.6925,
+    0.3075
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    92,
+    54,
+    1010,
+    462
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "夜色正浓",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F1E9F8",
+      "stroke_px": 6.87,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        665.5,
+        312.0
+      ],
+      "bbox_px": [
+        321,
+        208,
+        1010,
+        416
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C3B73",
+          "width": 9.84,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0869.svg",
+    "png": "decor/FLOWER_0869.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0869.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

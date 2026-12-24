@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0603",
+  "name": "等桌时间",
+  "category": "排队等候",
+  "semantic_use": "等待、营业、取餐、流程",
+  "layout": "大字主角右侧小字",
+  "effect": "轻量描边",
+  "palette": [
+    "#FAEDD9",
+    "#3C4854"
+  ],
+  "original_ratio": [
+    0.688,
+    0.312
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    119,
+    75,
+    1120,
+    522
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "等桌",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 700,
+      "fill": "#FAEDD9",
+      "stroke": "#3C4854",
+      "stroke_px": 6.41,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        370.5,
+        293.5
+      ],
+      "bbox_px": [
+        119,
+        170,
+        622,
+        417
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "时间",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 700,
+      "fill": "#FAEDD9",
+      "stroke": "#3C4854",
+      "stroke_px": 3.49,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        878.0,
+        306.5
+      ],
+      "bbox_px": [
+        746,
+        239,
+        1010,
+        374
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0603.svg",
+    "png": "decor/FLOWER_0603.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0603.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

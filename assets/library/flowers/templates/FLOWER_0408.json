@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0408",
+  "name": "面包香气",
+  "category": "早餐烘焙",
+  "semantic_use": "面包、早餐、烘焙",
+  "layout": "左右留白字距",
+  "effect": "双线描边",
+  "palette": [
+    "#FFF2E0",
+    "#886052",
+    "#E8B3A2"
+  ],
+  "original_ratio": [
+    0.5897,
+    0.3084,
+    0.1019
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    141,
+    62,
+    1093,
+    471
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "面包",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 6.76,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        321.5,
+        307.0
+      ],
+      "bbox_px": [
+        141,
+        216,
+        502,
+        398
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 9.12,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "香气",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 6.76,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        870.0,
+        307.5
+      ],
+      "bbox_px": [
+        687,
+        217,
+        1053,
+        398
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 9.12,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0408.svg",
+    "png": "decor/FLOWER_0408.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0408.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

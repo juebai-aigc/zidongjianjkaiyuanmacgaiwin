@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0789",
+  "name": "趁热去看看",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "舞台上下反差",
+  "effect": "轻量描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935",
+    "#E89C53"
+  ],
+  "original_ratio": [
+    0.5917,
+    0.3098,
+    0.0985
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    240,
+    75,
+    1152,
+    537
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "趁热",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.77,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        579.5,
+        170.5
+      ],
+      "bbox_px": [
+        456,
+        109,
+        703,
+        232
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "去看看",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 12.29,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.0,
+        357.5
+      ],
+      "bbox_px": [
+        271,
+        247,
+        927,
+        468
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0789.svg",
+    "png": "decor/FLOWER_0789.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0789.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

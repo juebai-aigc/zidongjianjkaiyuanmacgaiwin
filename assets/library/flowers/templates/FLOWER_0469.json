@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0469",
+  "name": "一餐预算",
+  "category": "价格预算",
+  "semantic_use": "价格、实付、预算、菜单",
+  "layout": "双列竖排东方",
+  "effect": "实心描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C",
+    "#9DB5BE"
+  ],
+  "original_ratio": [
+    0.5933,
+    0.3042,
+    0.1024
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    59,
+    114,
+    1109,
+    467
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一餐",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.7,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 7.99,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        435.5,
+        334.0
+      ],
+      "bbox_px": [
+        352,
+        201,
+        519,
+        467
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "预算",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 175.47,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 8.42,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        760.0,
+        288.0
+      ],
+      "bbox_px": [
+        672,
+        117,
+        848,
+        459
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0469.svg",
+    "png": "decor/FLOWER_0469.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0469.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0778",
+  "name": "小店探访",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "小字引导大字强调",
+  "effect": "复古实心",
+  "palette": [
+    "#FFF0CF",
+    "#70271F",
+    "#F06C33"
+  ],
+  "original_ratio": [
+    0.5877,
+    0.3094,
+    0.1028
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    154,
+    13,
+    1090,
+    588
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "小店",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 118.36,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 4.48,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        271.0,
+        217.5
+      ],
+      "bbox_px": [
+        154,
+        152,
+        388,
+        283
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 6.04,
+          "transform": "translate(4.38 5.04)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "探访",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 9.24,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        730.0,
+        321.5
+      ],
+      "bbox_px": [
+        484,
+        195,
+        976,
+        448
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 12.47,
+          "transform": "translate(9.04 10.39)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0778.svg",
+    "png": "decor/FLOWER_0778.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0778.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

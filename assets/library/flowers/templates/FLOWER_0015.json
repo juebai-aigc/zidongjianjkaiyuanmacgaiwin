@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0015",
+  "name": "肉香扑鼻",
+  "category": "爆汁肉食",
+  "semantic_use": "爆汁、鲜嫩、肉类、切面",
+  "layout": "横排大字下划",
+  "effect": "复古实心",
+  "palette": [
+    "#F9E5C4",
+    "#8E3825"
+  ],
+  "original_ratio": [
+    0.6901,
+    0.3099
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    172,
+    26,
+    1130,
+    528
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "肉香扑鼻",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 700,
+      "fill": "#F9E5C4",
+      "stroke": "#8E3825",
+      "stroke_px": 7.33,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        608.0,
+        274.0
+      ],
+      "bbox_px": [
+        172,
+        160,
+        1044,
+        388
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#8E3825",
+          "width": 9.89,
+          "transform": "translate(8.18 9.41)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0015.svg",
+    "png": "decor/FLOWER_0015.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0015.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

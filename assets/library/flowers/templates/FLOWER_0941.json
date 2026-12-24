@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0941",
+  "name": "镜头靠近",
+  "category": "菜品特写",
+  "semantic_use": "特写、视觉、镜头、摆盘",
+  "layout": "双列竖排东方",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F8F4E1",
+    "#264E55"
+  ],
+  "original_ratio": [
+    0.6941,
+    0.3059
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    95,
+    81,
+    1083,
+    465
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "镜头",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 166.7,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F8F4E1",
+      "stroke_px": 6.67,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        435.5,
+        299.5
+      ],
+      "bbox_px": [
+        352,
+        134,
+        519,
+        465
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#264E55",
+          "width": 9.84,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "靠近",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 175.47,
+      "font_weight": 400,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 3.33,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        760.5,
+        284.0
+      ],
+      "bbox_px": [
+        677,
+        115,
+        844,
+        453
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0941.svg",
+    "png": "decor/FLOWER_0941.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0941.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

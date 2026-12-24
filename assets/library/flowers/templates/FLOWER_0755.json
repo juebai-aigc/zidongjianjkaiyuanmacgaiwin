@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0755",
+  "name": "这次感受",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "左右留白字距",
+  "effect": "实心描边",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5885,
+    0.3049,
+    0.1066
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    45,
+    72,
+    1084,
+    529
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "这次",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 3.09,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        320.0,
+        307.0
+      ],
+      "bbox_px": [
+        141,
+        221,
+        499,
+        393
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "感受",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 3.09,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        871.5,
+        307.5
+      ],
+      "bbox_px": [
+        693,
+        222,
+        1050,
+        393
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0755.svg",
+    "png": "decor/FLOWER_0755.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0755.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

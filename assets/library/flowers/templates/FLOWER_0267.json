@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0267",
+  "name": "饱腹满足",
+  "category": "面饭主食",
+  "semantic_use": "米饭、面条、主食、饱腹",
+  "layout": "大字跨列小字收尾",
+  "effect": "实心描边",
+  "palette": [
+    "#F9E5C4",
+    "#8E3825"
+  ],
+  "original_ratio": [
+    0.6941,
+    0.3059
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    90,
+    63,
+    1030,
+    549
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "饱腹",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#F9E5C4",
+      "stroke": "#8E3825",
+      "stroke_px": 10.29,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        489.5,
+        280.5
+      ],
+      "bbox_px": [
+        244,
+        160,
+        735,
+        401
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "满足",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 108.03,
+      "font_weight": 700,
+      "fill": "#F9E5C4",
+      "stroke": "#8E3825",
+      "stroke_px": 4.55,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        923.0,
+        431.5
+      ],
+      "bbox_px": [
+        816,
+        379,
+        1030,
+        484
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0267.svg",
+    "png": "decor/FLOWER_0267.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0267.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

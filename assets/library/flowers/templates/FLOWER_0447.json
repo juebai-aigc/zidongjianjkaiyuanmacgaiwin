@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0447",
+  "name": "余味绵长",
+  "category": "口感层次",
+  "semantic_use": "试吃、评价、口感描述",
+  "layout": "纵向单列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FFF0D9",
+    "#754237",
+    "#E5A069"
+  ],
+  "original_ratio": [
+    0.5903,
+    0.298,
+    0.1117
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    116,
+    56,
+    1127,
+    508
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "余味绵长",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FFF0D9",
+      "stroke": "#754237",
+      "stroke_px": 3.35,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.0,
+        305.5
+      ],
+      "bbox_px": [
+        549,
+        103,
+        655,
+        508
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#754237",
+          "width": 4.53,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0447.svg",
+    "png": "decor/FLOWER_0447.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0447.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

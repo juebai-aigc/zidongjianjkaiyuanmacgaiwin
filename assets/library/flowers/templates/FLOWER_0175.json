@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0175",
+  "name": "清爽一口",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "大字主角右侧小字",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#E7F6FF",
+    "#36558D"
+  ],
+  "original_ratio": [
+    0.6918,
+    0.3082
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    62,
+    65,
+    1162,
+    500
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "清爽",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#E7F6FF",
+      "stroke_px": 10.21,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        370.0,
+        294.0
+      ],
+      "bbox_px": [
+        114,
+        166,
+        626,
+        422
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#36558D",
+          "width": 15.21,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "一口",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 700,
+      "fill": "#E7F6FF",
+      "stroke": "#36558D",
+      "stroke_px": 2.72,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        872.5,
+        311.5
+      ],
+      "bbox_px": [
+        742,
+        253,
+        1003,
+        370
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0175.svg",
+    "png": "decor/FLOWER_0175.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0175.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

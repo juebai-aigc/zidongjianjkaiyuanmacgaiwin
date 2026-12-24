@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0782",
+  "name": "跟着镜头走",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "左上右下错层",
+  "effect": "实心描边",
+  "palette": [
+    "#FDE8D0",
+    "#65427C"
+  ],
+  "original_ratio": [
+    0.692,
+    0.308
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    66,
+    80,
+    1108,
+    522
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "跟着",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 147.95,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 5.92,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        362.5,
+        198.5
+      ],
+      "bbox_px": [
+        219,
+        118,
+        506,
+        279
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "镜头走",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 161.38,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 6.45,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        780.0,
+        376.0
+      ],
+      "bbox_px": [
+        542,
+        283,
+        1018,
+        469
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0782.svg",
+    "png": "decor/FLOWER_0782.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0782.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

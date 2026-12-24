@@ -1,0 +1,81 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0286",
+  "name": "蟹香满口",
+  "category": "海鲜水产",
+  "semantic_use": "海鲜、鱼虾蟹、鲜甜",
+  "layout": "偏心单行",
+  "effect": "实心描边",
+  "palette": [
+    "#FBF2D7",
+    "#3A6470"
+  ],
+  "original_ratio": [
+    0.6885,
+    0.3115
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    76,
+    64,
+    1102,
+    558
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "蟹香满口",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#FBF2D7",
+      "stroke": "#3A6470",
+      "stroke_px": 5.84,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        658.0,
+        316.5
+      ],
+      "bbox_px": [
+        319,
+        218,
+        997,
+        415
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0286.svg",
+    "png": "decor/FLOWER_0286.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0286.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

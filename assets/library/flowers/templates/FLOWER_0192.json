@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0192",
+  "name": "果味满杯",
+  "category": "水果果香",
+  "semantic_use": "水果、果汁、果味",
+  "layout": "弧势字块",
+  "effect": "错层投影",
+  "palette": [
+    "#F4EDCB",
+    "#32664A",
+    "#B6C96C"
+  ],
+  "original_ratio": [
+    0.5942,
+    0.3039,
+    0.1019
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    154,
+    79,
+    1120,
+    506
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "果味",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "#F4EDCB",
+      "stroke": "#32664A",
+      "stroke_px": 6.34,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 9.0,
+      "center_px": [
+        325.5,
+        350.0
+      ],
+      "bbox_px": [
+        154,
+        249,
+        497,
+        451
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#32664A",
+          "width": 8.55,
+          "transform": "translate(6.15 7.07)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "满杯",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 190.23,
+      "font_weight": 700,
+      "fill": "#F4EDCB",
+      "stroke": "#32664A",
+      "stroke_px": 7.25,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -10.0,
+      "center_px": [
+        819.0,
+        248.0
+      ],
+      "bbox_px": [
+        625,
+        132,
+        1013,
+        364
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#32664A",
+          "width": 9.79,
+          "transform": "translate(7.04 8.09)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0192.svg",
+    "png": "decor/FLOWER_0192.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0192.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

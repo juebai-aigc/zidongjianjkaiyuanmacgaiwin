@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0407",
+  "name": "松软面包",
+  "category": "早餐烘焙",
+  "semantic_use": "面包、早餐、烘焙",
+  "layout": "竖列与横排组合",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F6E6C5",
+    "#6C5138"
+  ],
+  "original_ratio": [
+    0.6863,
+    0.3137
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    114,
+    45,
+    1062,
+    522
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "松软",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F6E6C5",
+      "stroke_px": 6.49,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        300.5,
+        310.0
+      ],
+      "bbox_px": [
+        217,
+        147,
+        384,
+        473
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#6C5138",
+          "width": 10.99,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "面包",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 5.73,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        722.0,
+        297.5
+      ],
+      "bbox_px": [
+        521,
+        197,
+        923,
+        398
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0407.svg",
+    "png": "decor/FLOWER_0407.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0407.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

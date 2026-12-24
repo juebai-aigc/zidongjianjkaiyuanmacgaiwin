@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0848",
+  "name": "小小聚会",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "斜轴跳跃",
+  "effect": "复古实心",
+  "palette": [
+    "#FFF2E0",
+    "#A13F58"
+  ],
+  "original_ratio": [
+    0.6919,
+    0.3081
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    60,
+    67,
+    1156,
+    444
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "小小",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 158.95,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 4.62,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -11.0,
+      "center_px": [
+        359.0,
+        303.0
+      ],
+      "bbox_px": [
+        199,
+        206,
+        519,
+        400
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 6.23,
+          "transform": "translate(5.88 6.76)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "聚会",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 184.63,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 5.36,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 8.0,
+      "center_px": [
+        833.0,
+        276.5
+      ],
+      "bbox_px": [
+        642,
+        164,
+        1024,
+        389
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 7.24,
+          "transform": "translate(6.83 7.86)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0848.svg",
+    "png": "decor/FLOWER_0848.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0848.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0127",
+  "name": "热辣开场",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "竖列与横排组合",
+  "effect": "错层投影",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A"
+  ],
+  "original_ratio": [
+    0.6939,
+    0.3061
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    159,
+    105,
+    1017,
+    536
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "热辣",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 5.06,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        305.5,
+        314.0
+      ],
+      "bbox_px": [
+        222,
+        150,
+        389,
+        478
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 6.83,
+          "transform": "translate(6.01 6.91)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "开场",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 6.44,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        724.5,
+        304.5
+      ],
+      "bbox_px": [
+        519,
+        200,
+        930,
+        409
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 8.69,
+          "transform": "translate(7.65 8.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0127.svg",
+    "png": "decor/FLOWER_0127.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0127.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

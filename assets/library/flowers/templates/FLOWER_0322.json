@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0322",
+  "name": "青菜上桌",
+  "category": "清淡素食",
+  "semantic_use": "蔬菜、沙拉、轻食、植物",
+  "layout": "双字簇偏移",
+  "effect": "镂空线字",
+  "palette": [
+    "#F0F9F2",
+    "#285F57"
+  ],
+  "original_ratio": [
+    0.6873,
+    0.3127
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    196,
+    34,
+    986,
+    546
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "青菜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 166.088,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F0F9F2",
+      "stroke_px": 6.642,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        363.5,
+        258.5
+      ],
+      "bbox_px": [
+        196,
+        170,
+        531,
+        347
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#285F57",
+          "width": 9.752,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "上桌",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 151.671,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F0F9F2",
+      "stroke_px": 6.063,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        834.0,
+        355.5
+      ],
+      "bbox_px": [
+        682,
+        277,
+        986,
+        434
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#285F57",
+          "width": 8.9056,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0322.svg",
+    "png": "decor/FLOWER_0322.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0322.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0849",
+  "name": "一桌欢笑",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "弧势字块",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.5874,
+    0.3113,
+    0.1013
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    161,
+    24,
+    1089,
+    551
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一桌",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FCE8D7",
+      "stroke_px": 6.65,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 9.0,
+      "center_px": [
+        326.0,
+        359.5
+      ],
+      "bbox_px": [
+        161,
+        271,
+        491,
+        448
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 11.97,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "欢笑",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 190.23,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 6.1,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -10.0,
+      "center_px": [
+        814.0,
+        240.0
+      ],
+      "bbox_px": [
+        619,
+        130,
+        1009,
+        350
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0849.svg",
+    "png": "decor/FLOWER_0849.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0849.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

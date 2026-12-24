@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0210",
+  "name": "果味登场",
+  "category": "水果果香",
+  "semantic_use": "水果、果汁、果味",
+  "layout": "对角小字与居中主字",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F4EDCB",
+    "#32664A",
+    "#B6C96C"
+  ],
+  "original_ratio": [
+    0.5879,
+    0.3074,
+    0.1047
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    178,
+    76,
+    1115,
+    514
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "果味",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.69,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F4EDCB",
+      "stroke_px": 3.79,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        273.5,
+        147.0
+      ],
+      "bbox_px": [
+        178,
+        94,
+        369,
+        200
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#32664A",
+          "width": 7.19,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "登场",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 202.06,
+      "font_weight": 700,
+      "fill": "#F4EDCB",
+      "stroke": "#32664A",
+      "stroke_px": 7.26,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        652.0,
+        341.5
+      ],
+      "bbox_px": [
+        452,
+        238,
+        852,
+        445
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0210.svg",
+    "png": "decor/FLOWER_0210.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0210.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

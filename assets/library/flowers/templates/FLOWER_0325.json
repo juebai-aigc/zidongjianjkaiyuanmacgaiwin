@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0325",
+  "name": "鲜绿登场",
+  "category": "清淡素食",
+  "semantic_use": "蔬菜、沙拉、轻食、植物",
+  "layout": "横排大字下划",
+  "effect": "复古实心",
+  "palette": [
+    "#F0F9F2",
+    "#285F57"
+  ],
+  "original_ratio": [
+    0.6936,
+    0.3064
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    159,
+    41,
+    1095,
+    480
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "鲜绿登场",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 700,
+      "fill": "#F0F9F2",
+      "stroke": "#285F57",
+      "stroke_px": 7.51,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.5,
+        274.5
+      ],
+      "bbox_px": [
+        159,
+        161,
+        1046,
+        388
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#285F57",
+          "width": 10.14,
+          "transform": "translate(8.18 9.41)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0325.svg",
+    "png": "decor/FLOWER_0325.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0325.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0062",
+  "name": "烟火升腾",
+  "category": "香气锅气",
+  "semantic_use": "炒菜、烹饪、热锅、香味",
+  "layout": "左对齐层次",
+  "effect": "实心描边",
+  "palette": [
+    "#FFF2CF",
+    "#963B2E",
+    "#F4B752"
+  ],
+  "original_ratio": [
+    0.5976,
+    0.3007,
+    0.1017
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    100,
+    60,
+    1090,
+    512
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "烟火",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 150.3,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 6.93,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        450.0,
+        177.5
+      ],
+      "bbox_px": [
+        300,
+        104,
+        600,
+        251
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "升腾",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 201.97,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 9.31,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        557.0,
+        357.5
+      ],
+      "bbox_px": [
+        355,
+        258,
+        759,
+        457
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0062.svg",
+    "png": "decor/FLOWER_0062.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0062.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0478",
+  "name": "价格对比",
+  "category": "价格预算",
+  "semantic_use": "价格、实付、预算、菜单",
+  "layout": "偏心单行",
+  "effect": "双线描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C",
+    "#9DB5BE"
+  ],
+  "original_ratio": [
+    0.5906,
+    0.3064,
+    0.103
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    62,
+    95,
+    1119,
+    463
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "价格对比",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 6.27,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        663.0,
+        313.5
+      ],
+      "bbox_px": [
+        321,
+        209,
+        1005,
+        418
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 8.47,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0478.svg",
+    "png": "decor/FLOWER_0478.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0478.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

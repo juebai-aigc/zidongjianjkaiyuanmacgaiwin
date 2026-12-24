@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0476",
+  "name": "人均多少",
+  "category": "价格预算",
+  "semantic_use": "价格、实付、预算、菜单",
+  "layout": "主视觉横排",
+  "effect": "复古实心",
+  "palette": [
+    "#FFF2CF",
+    "#963B2E",
+    "#F4B752"
+  ],
+  "original_ratio": [
+    0.5946,
+    0.3042,
+    0.1012
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    40,
+    112,
+    1157,
+    535
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "人均多少",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 7.36,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        603.5,
+        294.5
+      ],
+      "bbox_px": [
+        189,
+        188,
+        1018,
+        401
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963B2E",
+          "width": 9.93,
+          "transform": "translate(7.65 8.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0476.svg",
+    "png": "decor/FLOWER_0476.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0476.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

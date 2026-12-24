@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0704",
+  "name": "留个收藏",
+  "category": "推荐回访",
+  "semantic_use": "推荐、回访、口碑、主观",
+  "layout": "小字引导大字强调",
+  "effect": "实心描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.692,
+    0.308
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    85,
+    117,
+    981,
+    571
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "留个",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 118.36,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.15,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        271.5,
+        215.5
+      ],
+      "bbox_px": [
+        156,
+        152,
+        387,
+        279
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "收藏",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 10.63,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        728.5,
+        315.5
+      ],
+      "bbox_px": [
+        487,
+        195,
+        970,
+        436
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0704.svg",
+    "png": "decor/FLOWER_0704.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0704.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0752",
+  "name": "记录这一餐",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "舞台上下反差",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5906,
+    0.3034,
+    0.106
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    40,
+    112,
+    1157,
+    535
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "记录",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F2E8D6",
+      "stroke_px": 4.88,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        580.5,
+        171.5
+      ],
+      "bbox_px": [
+        460,
+        112,
+        701,
+        231
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 6.97,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "这一餐",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 3.78,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        359.0
+      ],
+      "bbox_px": [
+        273,
+        254,
+        927,
+        464
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0752.svg",
+    "png": "decor/FLOWER_0752.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0752.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

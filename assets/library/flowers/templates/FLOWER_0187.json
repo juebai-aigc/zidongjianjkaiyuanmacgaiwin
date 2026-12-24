@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0187",
+  "name": "夏日来一杯",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "双字簇偏移",
+  "effect": "镂空线字",
+  "palette": [
+    "#E7F6FF",
+    "#36558D"
+  ],
+  "original_ratio": [
+    0.6881,
+    0.3119
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    164,
+    92,
+    1138,
+    542
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "夏日",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#E7F6FF",
+      "stroke_px": 7.22,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        333.5,
+        258.5
+      ],
+      "bbox_px": [
+        164,
+        166,
+        503,
+        351
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#36558D",
+          "width": 9.72,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "来一杯",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 127.19,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#E7F6FF",
+      "stroke_px": 5.09,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        856.5,
+        360.5
+      ],
+      "bbox_px": [
+        664,
+        290,
+        1049,
+        431
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#36558D",
+          "width": 7.09,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0187.svg",
+    "png": "decor/FLOWER_0187.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0187.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

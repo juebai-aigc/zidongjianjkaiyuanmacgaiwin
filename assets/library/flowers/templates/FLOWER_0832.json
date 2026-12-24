@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0832",
+  "name": "来点小食",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "偏心单行",
+  "effect": "复古实心",
+  "palette": [
+    "#FFF2E0",
+    "#886052",
+    "#E8B3A2"
+  ],
+  "original_ratio": [
+    0.5896,
+    0.3037,
+    0.1067
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    113,
+    44,
+    1123,
+    470
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "来点小食",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 3.93,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        667.5,
+        316.0
+      ],
+      "bbox_px": [
+        327,
+        212,
+        1008,
+        420
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 5.31,
+          "transform": "translate(6.35 7.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0832.svg",
+    "png": "decor/FLOWER_0832.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0832.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

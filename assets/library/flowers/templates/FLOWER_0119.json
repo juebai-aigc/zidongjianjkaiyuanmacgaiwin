@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0119",
+  "name": "辣而不苦",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "主副文字上下比例",
+  "effect": "错层投影",
+  "palette": [
+    "#FDE8DB",
+    "#9D383F"
+  ],
+  "original_ratio": [
+    0.6974,
+    0.3026
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    70,
+    81,
+    1095,
+    512
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "辣而",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "#FDE8DB",
+      "stroke": "#9D383F",
+      "stroke_px": 7.56,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        604.5,
+        199.5
+      ],
+      "bbox_px": [
+        376,
+        81,
+        833,
+        318
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D383F",
+          "width": 10.21,
+          "transform": "translate(8.48 9.75)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "不苦",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#FDE8DB",
+      "stroke": "#9D383F",
+      "stroke_px": 3.13,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.0,
+        419.5
+      ],
+      "bbox_px": [
+        507,
+        371,
+        695,
+        468
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D383F",
+          "width": 4.23,
+          "transform": "translate(3.51 4.04)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0119.svg",
+    "png": "decor/FLOWER_0119.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0119.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

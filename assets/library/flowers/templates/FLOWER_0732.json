@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0732",
+  "name": "说点实在的",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "双层居中",
+  "effect": "镂空线字",
+  "palette": [
+    "#F7F0E0",
+    "#40526C",
+    "#9DB5BE"
+  ],
+  "original_ratio": [
+    0.591,
+    0.3032,
+    0.1057
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    179,
+    73,
+    1136,
+    555
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "说点",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 167.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F7F0E0",
+      "stroke_px": 6.69,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        186.5
+      ],
+      "bbox_px": [
+        434,
+        103,
+        766,
+        270
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 10.03,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "实在的",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 178.48,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F7F0E0",
+      "stroke_px": 7.14,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        379.5
+      ],
+      "bbox_px": [
+        332,
+        290,
+        868,
+        469
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 10.7,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0732.svg",
+    "png": "decor/FLOWER_0732.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0732.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

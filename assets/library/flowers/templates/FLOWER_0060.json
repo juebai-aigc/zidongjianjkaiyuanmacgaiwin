@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0060",
+  "name": "闻着就馋",
+  "category": "香气锅气",
+  "semantic_use": "炒菜、烹饪、热锅、香味",
+  "layout": "左右留白字距",
+  "effect": "双线描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935",
+    "#E89C53"
+  ],
+  "original_ratio": [
+    0.5878,
+    0.3107,
+    0.1016
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    65,
+    83,
+    1112,
+    512
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "闻着",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.9,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        321.0,
+        307.0
+      ],
+      "bbox_px": [
+        145,
+        216,
+        497,
+        398
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 9.32,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "就馋",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.9,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        871.5,
+        308.0
+      ],
+      "bbox_px": [
+        687,
+        217,
+        1056,
+        399
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 9.32,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0060.svg",
+    "png": "decor/FLOWER_0060.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0060.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

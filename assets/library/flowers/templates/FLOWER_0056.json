@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0056",
+  "name": "锅边烟火",
+  "category": "香气锅气",
+  "semantic_use": "炒菜、烹饪、热锅、香味",
+  "layout": "纵向单列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FFF2CF",
+    "#963B2E"
+  ],
+  "original_ratio": [
+    0.695,
+    0.305
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    179,
+    81,
+    1036,
+    512
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "锅边烟火",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 2.78,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.5,
+        306.5
+      ],
+      "bbox_px": [
+        549,
+        104,
+        654,
+        509
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963B2E",
+          "width": 3.75,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0056.svg",
+    "png": "decor/FLOWER_0056.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0056.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

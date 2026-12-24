@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0860",
+  "name": "深夜小馆",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "双列竖排东方",
+  "effect": "镂空线字",
+  "palette": [
+    "#F1E9F8",
+    "#4C3B73",
+    "#E4B46A"
+  ],
+  "original_ratio": [
+    0.5902,
+    0.3084,
+    0.1014
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    92,
+    57,
+    980,
+    481
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "深夜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 166.7,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F1E9F8",
+      "stroke_px": 6.67,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        436.5,
+        302.5
+      ],
+      "bbox_px": [
+        353,
+        138,
+        520,
+        467
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C3B73",
+          "width": 10.75,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "小馆",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 175.47,
+      "font_weight": 400,
+      "fill": "none",
+      "stroke": "#F1E9F8",
+      "stroke_px": 7.02,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        760.5,
+        286.0
+      ],
+      "bbox_px": [
+        673,
+        114,
+        848,
+        458
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C3B73",
+          "width": 11.31,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0860.svg",
+    "png": "decor/FLOWER_0860.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0860.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

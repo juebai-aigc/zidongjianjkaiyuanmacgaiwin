@@ -1,0 +1,81 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0491",
+  "name": "套餐一览",
+  "category": "优惠套餐",
+  "semantic_use": "优惠、团购、套餐、活动",
+  "layout": "纵向单列",
+  "effect": "实心描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.6938,
+    0.3062
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    70,
+    77,
+    1120,
+    504
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "套餐一览",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 1.491,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        304.0
+      ],
+      "bbox_px": [
+        551,
+        104,
+        649,
+        504
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0491.svg",
+    "png": "decor/FLOWER_0491.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0491.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

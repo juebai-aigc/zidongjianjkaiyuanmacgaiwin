@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0751",
+  "name": "继续观察",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "偏心单行",
+  "effect": "复古实心",
+  "palette": [
+    "#FAEDD9",
+    "#3C4854"
+  ],
+  "original_ratio": [
+    0.6932,
+    0.3068
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    72,
+    121,
+    1110,
+    528
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "继续观察",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#FAEDD9",
+      "stroke": "#3C4854",
+      "stroke_px": 3.5,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        667.0,
+        314.5
+      ],
+      "bbox_px": [
+        322,
+        211,
+        1012,
+        418
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3C4854",
+          "width": 4.73,
+          "transform": "translate(6.35 7.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0751.svg",
+    "png": "decor/FLOWER_0751.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0751.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

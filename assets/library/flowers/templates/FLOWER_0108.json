@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0108",
+  "name": "红油诱惑",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "文字斜向并列",
+  "effect": "实心描边",
+  "palette": [
+    "#FEEDCC",
+    "#9D3029",
+    "#E7A03C"
+  ],
+  "original_ratio": [
+    0.589,
+    0.3089,
+    0.1021
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    152,
+    40,
+    1176,
+    537
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "红油",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 194.89,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 9.42,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        347.0,
+        313.0
+      ],
+      "bbox_px": [
+        152,
+        203,
+        542,
+        423
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "诱惑",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 193.66,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 9.36,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        849.5,
+        250.5
+      ],
+      "bbox_px": [
+        654,
+        143,
+        1045,
+        358
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0108.svg",
+    "png": "decor/FLOWER_0108.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0108.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

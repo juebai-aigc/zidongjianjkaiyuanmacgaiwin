@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0765",
+  "name": "一起开吃",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "大字主角右侧小字",
+  "effect": "轻量描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935"
+  ],
+  "original_ratio": [
+    0.6957,
+    0.3043
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    47,
+    169,
+    1032,
+    493
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一起",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 10.19,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        372.0,
+        295.5
+      ],
+      "bbox_px": [
+        119,
+        169,
+        625,
+        422
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "开吃",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 5.55,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        878.5,
+        306.5
+      ],
+      "bbox_px": [
+        741,
+        238,
+        1016,
+        375
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0765.svg",
+    "png": "decor/FLOWER_0765.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0765.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

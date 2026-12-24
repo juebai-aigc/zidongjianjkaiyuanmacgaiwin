@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0445",
+  "name": "清爽回甘",
+  "category": "口感层次",
+  "semantic_use": "试吃、评价、口感描述",
+  "layout": "左右留白字距",
+  "effect": "实心描边",
+  "palette": [
+    "#FDE8D0",
+    "#65427C",
+    "#E6A940"
+  ],
+  "original_ratio": [
+    0.5885,
+    0.3109,
+    0.1006
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    21,
+    94,
+    1152,
+    489
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "清爽",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 8.69,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        319.5,
+        308.0
+      ],
+      "bbox_px": [
+        137,
+        217,
+        502,
+        399
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "回甘",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 8.69,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        873.0,
+        308.5
+      ],
+      "bbox_px": [
+        695,
+        219,
+        1051,
+        398
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0445.svg",
+    "png": "decor/FLOWER_0445.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0445.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0423",
+  "name": "新鲜烘焙",
+  "category": "早餐烘焙",
+  "semantic_use": "面包、早餐、烘焙",
+  "layout": "双字簇偏移",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FFF2E0",
+    "#886052",
+    "#E8B3A2"
+  ],
+  "original_ratio": [
+    0.591,
+    0.3037,
+    0.1054
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    37,
+    56,
+    1137,
+    528
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "新鲜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF2E0",
+      "stroke_px": 7.22,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        342.0,
+        252.5
+      ],
+      "bbox_px": [
+        159,
+        155,
+        525,
+        350
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 11.35,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "烘焙",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 164.86,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 3.77,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        856.0,
+        358.5
+      ],
+      "bbox_px": [
+        690,
+        274,
+        1022,
+        443
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0423.svg",
+    "png": "decor/FLOWER_0423.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0423.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

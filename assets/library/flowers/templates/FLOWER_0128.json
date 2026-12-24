@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0128",
+  "name": "辣到停不下",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "左右留白字距",
+  "effect": "复古实心",
+  "palette": [
+    "#FDE8DB",
+    "#9D383F",
+    "#F6AD42"
+  ],
+  "original_ratio": [
+    0.5944,
+    0.3042,
+    0.1013
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    80,
+    217,
+    1086,
+    464
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "辣到",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FDE8DB",
+      "stroke": "#9D383F",
+      "stroke_px": 6.43,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        321.5,
+        312.0
+      ],
+      "bbox_px": [
+        141,
+        217,
+        502,
+        407
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D383F",
+          "width": 8.69,
+          "transform": "translate(6.78 7.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "停不下",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 124.61,
+      "font_weight": 700,
+      "fill": "#FDE8DB",
+      "stroke": "#9D383F",
+      "stroke_px": 4.38,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        871.0,
+        312.5
+      ],
+      "bbox_px": [
+        684,
+        248,
+        1058,
+        377
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D383F",
+          "width": 5.91,
+          "transform": "translate(4.61 5.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0128.svg",
+    "png": "decor/FLOWER_0128.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0128.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

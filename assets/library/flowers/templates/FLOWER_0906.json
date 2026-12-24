@@ -1,0 +1,81 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0906",
+  "name": "小小庆祝",
+  "category": "节日假期",
+  "semantic_use": "节日、假期、周末、庆祝",
+  "layout": "偏心单行",
+  "effect": "实心描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.6905,
+    0.3095
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    90,
+    113,
+    1118,
+    480
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "小小庆祝",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.77,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        667.5,
+        314.5
+      ],
+      "bbox_px": [
+        325,
+        214,
+        1010,
+        415
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0906.svg",
+    "png": "decor/FLOWER_0906.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0906.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0884",
+  "name": "周末逛吃",
+  "category": "节日假期",
+  "semantic_use": "节日、假期、周末、庆祝",
+  "layout": "窄纵横向右偏",
+  "effect": "实心重描边",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A",
+    "#EAB856"
+  ],
+  "original_ratio": [
+    0.5881,
+    0.311,
+    0.1009
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    209,
+    25,
+    1052,
+    593
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "周末",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 207.414,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 8.39,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        420.5,
+        298.0
+      ],
+      "bbox_px": [
+        209,
+        191,
+        632,
+        405
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 11.3252,
+          "transform": "translate(8.34 9.59)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "逛吃",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 125.111,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 5.06,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        880.0,
+        303.0
+      ],
+      "bbox_px": [
+        814,
+        177,
+        946,
+        429
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 6.8356,
+          "transform": "translate(5.03 5.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0884.svg",
+    "png": "decor/FLOWER_0884.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0884.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

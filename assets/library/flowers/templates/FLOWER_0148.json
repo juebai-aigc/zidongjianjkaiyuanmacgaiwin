@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0148",
+  "name": "奶香浓郁",
+  "category": "甜品奶油",
+  "semantic_use": "甜品、蛋糕、软糯、奶香",
+  "layout": "弧势字块",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FFF2E0",
+    "#A13F58"
+  ],
+  "original_ratio": [
+    0.6884,
+    0.3116
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    151,
+    51,
+    1122,
+    549
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "奶香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF2E0",
+      "stroke_px": 6.65,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 9.0,
+      "center_px": [
+        322.5,
+        343.0
+      ],
+      "bbox_px": [
+        151,
+        239,
+        494,
+        447
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 11.12,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "浓郁",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 190.23,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 5.12,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -10.0,
+      "center_px": [
+        813.0,
+        242.0
+      ],
+      "bbox_px": [
+        625,
+        131,
+        1001,
+        353
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0148.svg",
+    "png": "decor/FLOWER_0148.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0148.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

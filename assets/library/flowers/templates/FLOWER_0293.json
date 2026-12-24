@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0293",
+  "name": "鲜美可口",
+  "category": "海鲜水产",
+  "semantic_use": "海鲜、鱼虾蟹、鲜甜",
+  "layout": "大字主角右侧小字",
+  "effect": "轻量描边",
+  "palette": [
+    "#F0F9F2",
+    "#285F57"
+  ],
+  "original_ratio": [
+    0.6966,
+    0.3034
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    115,
+    72,
+    1113,
+    568
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "鲜美",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 700,
+      "fill": "#F0F9F2",
+      "stroke": "#285F57",
+      "stroke_px": 10.3,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        370.0,
+        293.5
+      ],
+      "bbox_px": [
+        115,
+        167,
+        625,
+        420
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "可口",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 700,
+      "fill": "#F0F9F2",
+      "stroke": "#285F57",
+      "stroke_px": 5.61,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        873.0,
+        311.0
+      ],
+      "bbox_px": [
+        742,
+        248,
+        1004,
+        374
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0293.svg",
+    "png": "decor/FLOWER_0293.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0293.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

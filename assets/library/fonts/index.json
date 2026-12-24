@@ -1,0 +1,255 @@
+{
+ "license_note": "标注 OFL 1.1 的字体依该许可使用；剪字原生为自研字体，按原字体包的授权范围使用。分发时保留本文件与字体原文件名。",
+ "items": [
+  {
+   "file": "ZCOOLKuaiLe-Regular.ttf",
+   "family": "ZCOOL KuaiLe",
+   "name": "站酷快乐体",
+   "license": "OFL 1.1",
+   "use": "活泼圆润，适合大排档、小吃、夜宵的花字和标题",
+   "bytes": 1514968,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf"
+  },
+  {
+   "file": "ZCOOLQingKeHuangYou-Regular.ttf",
+   "family": "ZCOOL QingKe HuangYou",
+   "name": "站酷庆科黄油体",
+   "license": "OFL 1.1",
+   "use": "粗壮醒目、综艺感强，适合招牌、价格类花字",
+   "bytes": 8328684,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf"
+  },
+  {
+   "file": "MaShanZheng-Regular.ttf",
+   "family": "Ma Shan Zheng",
+   "name": "马善政毛笔体",
+   "license": "OFL 1.1",
+   "use": "毛笔手写，适合国风、老字号、茶",
+   "bytes": 5857936,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf"
+  },
+  {
+   "file": "LXGWWenKai-Regular.ttf",
+   "family": "LXGW WenKai",
+   "name": "霞鹜文楷",
+   "license": "OFL 1.1",
+   "use": "手写温度的楷体，适合家常菜、民宿、生活方式",
+   "bytes": 25928940,
+   "source": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/main/fonts/TTF/LXGWWenKai-Regular.ttf"
+  },
+  {
+   "file": "NotoSansCJKsc-Bold.otf",
+   "family": "Noto Sans CJK SC",
+   "name": "思源黑体 Bold",
+   "license": "OFL 1.1",
+   "use": "通用最稳的字幕字体，清晰、无风格倾向",
+   "bytes": 17002248,
+   "source": "https://github.com/notofonts/noto-cjk"
+  },
+  {
+   "file": "ZCOOLXiaoWei-Regular.ttf",
+   "family": "ZCOOL XiaoWei",
+   "name": "站酷小薇体",
+   "license": "OFL 1.1",
+   "use": "温润宋楷，适合茶、民宿、慢节奏",
+   "bytes": 6313808,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf"
+  },
+  {
+   "file": "LongCang-Regular.ttf",
+   "family": "Long Cang",
+   "name": "龙藏体",
+   "license": "OFL 1.1",
+   "use": "手写行书，适合国风标题",
+   "bytes": 5162508,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/longcang/LongCang-Regular.ttf"
+  },
+  {
+   "file": "LiuJianMaoCao-Regular.ttf",
+   "family": "Liu Jian Mao Cao",
+   "name": "刘建毛草",
+   "license": "OFL 1.1",
+   "use": "狂草毛笔，适合爆点、氛围标题",
+   "bytes": 4951804,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/liujianmaocao/LiuJianMaoCao-Regular.ttf"
+  },
+  {
+   "file": "ZhiMangXing-Regular.ttf",
+   "family": "Zhi Mang Xing",
+   "name": "志莽行书",
+   "license": "OFL 1.1",
+   "use": "硬朗行书，适合国潮、烧烤",
+   "bytes": 4063532,
+   "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/zhimangxing/ZhiMangXing-Regular.ttf"
+  },
+  {
+   "file": "NotoSerifSC-Bold.otf",
+   "family": "Noto Serif SC",
+   "name": "思源宋体 Bold",
+   "license": "OFL 1.1",
+   "use": "传统正餐、老字号的字幕与标题",
+   "bytes": 25521460,
+   "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Bold.otf"
+  },
+  {
+   "file": "selfcut/01_清屏方圆_V0.9.4_Proof.ttf",
+   "family": "剪字原生01·清屏方圆",
+   "family_zh": "剪字原生01·清屏方圆",
+   "id": "CTH01",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/02_窄窗长锋_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生02·窄窗长锋",
+   "family_zh": "剪字原生02·窄窗长锋",
+   "id": "CTH02",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/03_几何构序_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生03·几何构序",
+   "family_zh": "剪字原生03·几何构序",
+   "id": "CTH03",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/04_纤锋纪事_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生04·纤锋纪事",
+   "family_zh": "剪字原生04·纤锋纪事",
+   "id": "CTH04",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/05_横屏舒展_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生05·横屏舒展",
+   "family_zh": "剪字原生05·横屏舒展",
+   "id": "CTH05",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/06_斜光微锋_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生06·斜光微锋",
+   "family_zh": "剪字原生06·斜光微锋",
+   "id": "CTH06",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/07_素墨间架_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生07·素墨间架",
+   "family_zh": "剪字原生07·素墨间架",
+   "id": "CTH07",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/08_柔糖小方_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生08·柔糖小方",
+   "family_zh": "剪字原生08·柔糖小方",
+   "id": "CTH08",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/09_精准切面_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生09·精准切面",
+   "family_zh": "剪字原生09·精准切面",
+   "id": "CTH09",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/10_小屏紧字_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生10·小屏紧字",
+   "family_zh": "剪字原生10·小屏紧字",
+   "id": "CTH10",
+   "kind": "subtitle",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/11_爆点冲锋_V0.9.4_Proof.ttf",
+   "family": "剪字原生11·爆点冲锋",
+   "family_zh": "剪字原生11·爆点冲锋",
+   "id": "CTH11",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/12_纸切爆炎_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生12·纸切爆炎",
+   "family_zh": "剪字原生12·纸切爆炎",
+   "id": "CTH12",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/13_复古招牌_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生13·复古招牌",
+   "family_zh": "剪字原生13·复古招牌",
+   "id": "CTH13",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/14_弹糖圆泡_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生14·弹糖圆泡",
+   "family_zh": "剪字原生14·弹糖圆泡",
+   "id": "CTH14",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/15_山野墨脊_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生15·山野墨脊",
+   "family_zh": "剪字原生15·山野墨脊",
+   "id": "CTH15",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/16_热浪曲线_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生16·热浪曲线",
+   "family_zh": "剪字原生16·热浪曲线",
+   "id": "CTH16",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/17_潮牌棱芯_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生17·潮牌棱芯",
+   "family_zh": "剪字原生17·潮牌棱芯",
+   "id": "CTH17",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/18_重锤价牌_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生18·重锤价牌",
+   "family_zh": "剪字原生18·重锤价牌",
+   "id": "CTH18",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/19_轻舞弧光_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生19·轻舞弧光",
+   "family_zh": "剪字原生19·轻舞弧光",
+   "id": "CTH19",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  },
+  {
+   "file": "selfcut/20_锋芒影刻_V0.9.5_ExpandedProof.ttf",
+   "family": "剪字原生20·锋芒影刻",
+   "family_zh": "剪字原生20·锋芒影刻",
+   "id": "CTH20",
+   "kind": "art",
+   "source": "剪字原生 V0.9.5 字体包（自研，内部试剪）"
+  }
+ ]
+}

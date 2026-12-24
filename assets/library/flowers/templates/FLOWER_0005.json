@@ -1,0 +1,159 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0005",
+  "name": "人均39元",
+  "category": "价格预算",
+  "semantic_use": "人均价格（39仅示例，需核实）",
+  "layout": "数字焦点｜复古促销",
+  "effect": "实心",
+  "palette": [
+    "#FDF0D0",
+    "#9C3029",
+    "#F2A634"
+  ],
+  "original_ratio": [
+    0.5944,
+    0.3004,
+    0.1052
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    173,
+    67,
+    1052,
+    490
+  ],
+  "slots": [
+    {
+      "slot": "a",
+      "text": "人均",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 126.0,
+      "font_weight": 700,
+      "fill": "#FDF0D0",
+      "stroke": "#9C3029",
+      "stroke_px": 5.95,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        296.5,
+        211.0
+      ],
+      "bbox_px": [
+        173,
+        149,
+        420,
+        273
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "b",
+      "text": "39",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 329.0,
+      "font_weight": 700,
+      "fill": "#FDF0D0",
+      "stroke": "#9C3029",
+      "stroke_px": 11.89,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        627.0,
+        310.0
+      ],
+      "bbox_px": [
+        430,
+        175,
+        824,
+        445
+      ],
+      "outer_effects": [
+        {
+          "stroke": null,
+          "width": 0,
+          "transform": "translate(4.16 5.95)"
+        }
+      ],
+      "skew_x": -8.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "c",
+      "text": "元",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 115.0,
+      "font_weight": 700,
+      "fill": "#FDF0D0",
+      "stroke": "#9C3029",
+      "stroke_px": 5.95,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        926.5,
+        353.0
+      ],
+      "bbox_px": [
+        870,
+        300,
+        983,
+        406
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0005.svg",
+    "png": "decor/FLOWER_0005.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0005.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0141",
+  "name": "甜点时间",
+  "category": "甜品奶油",
+  "semantic_use": "甜品、蛋糕、软糯、奶香",
+  "layout": "左右留白字距",
+  "effect": "双线描边",
+  "palette": [
+    "#FFF2E0",
+    "#886052"
+  ],
+  "original_ratio": [
+    0.6871,
+    0.3129
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    68,
+    218,
+    1170,
+    467
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "甜点",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 3.7,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        318.5,
+        307.5
+      ],
+      "bbox_px": [
+        139,
+        219,
+        498,
+        396
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 4.99,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "时间",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 3.7,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        871.0,
+        307.0
+      ],
+      "bbox_px": [
+        697,
+        218,
+        1045,
+        396
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 4.99,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0141.svg",
+    "png": "decor/FLOWER_0141.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0141.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

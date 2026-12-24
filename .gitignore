@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+.env
+.env.*
+*.log
+*.pem
+*.key
+/bin/
+/assets/stores/
+/assets/library/music/
+/assets/library/stickers/
+/assets/stickers/
+/assets/models/
+.editroom-cos-source

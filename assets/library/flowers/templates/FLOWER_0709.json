@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0709",
+  "name": "下次再见",
+  "category": "推荐回访",
+  "semantic_use": "推荐、回访、口碑、主观",
+  "layout": "主副文字上下比例",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#EFEBFF",
+    "#4C4083"
+  ],
+  "original_ratio": [
+    0.6886,
+    0.3114
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    241,
+    70,
+    1123,
+    526
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "下次",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#EFEBFF",
+      "stroke_px": 9.17,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        603.0,
+        196.0
+      ],
+      "bbox_px": [
+        376,
+        81,
+        830,
+        311
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C4083",
+          "width": 12.95,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "再见",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#EFEBFF",
+      "stroke": "#4C4083",
+      "stroke_px": 2.0,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.5,
+        419.5
+      ],
+      "bbox_px": [
+        507,
+        376,
+        692,
+        463
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0709.svg",
+    "png": "decor/FLOWER_0709.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0709.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

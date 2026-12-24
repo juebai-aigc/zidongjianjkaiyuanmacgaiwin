@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0910",
+  "name": "休息一下",
+  "category": "节日假期",
+  "semantic_use": "节日、假期、周末、庆祝",
+  "layout": "左右留白字距",
+  "effect": "复古实心",
+  "palette": [
+    "#FFEBCB",
+    "#A84935",
+    "#E89C53"
+  ],
+  "original_ratio": [
+    0.5939,
+    0.3012,
+    0.1049
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    57,
+    60,
+    1148,
+    473
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "休息",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.31,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        321.5,
+        311.5
+      ],
+      "bbox_px": [
+        136,
+        217,
+        507,
+        406
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 8.51,
+          "transform": "translate(6.78 7.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "一下",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.31,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        873.0,
+        318.5
+      ],
+      "bbox_px": [
+        691,
+        232,
+        1055,
+        405
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 8.51,
+          "transform": "translate(6.78 7.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0910.svg",
+    "png": "decor/FLOWER_0910.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0910.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

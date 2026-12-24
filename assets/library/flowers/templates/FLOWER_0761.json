@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0761",
+  "name": "今天吃什么",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "竖列与横排组合",
+  "effect": "错层投影",
+  "palette": [
+    "#FDE8D0",
+    "#65427C",
+    "#E6A940"
+  ],
+  "original_ratio": [
+    0.593,
+    0.3068,
+    0.1002
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    72,
+    35,
+    1136,
+    526
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "今天",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 4.48,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        303.5,
+        313.0
+      ],
+      "bbox_px": [
+        219,
+        149,
+        388,
+        477
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 6.05,
+          "transform": "translate(6.01 6.91)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "吃什么",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 5.71,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        724.5,
+        301.5
+      ],
+      "bbox_px": [
+        421,
+        196,
+        1028,
+        407
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 7.71,
+          "transform": "translate(7.65 8.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0761.svg",
+    "png": "decor/FLOWER_0761.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0761.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

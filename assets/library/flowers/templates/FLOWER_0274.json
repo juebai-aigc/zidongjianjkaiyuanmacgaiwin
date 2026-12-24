@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0274",
+  "name": "主食登场",
+  "category": "面饭主食",
+  "semantic_use": "米饭、面条、主食、饱腹",
+  "layout": "主副文字上下比例",
+  "effect": "轻量描边",
+  "palette": [
+    "#F8E3BB",
+    "#694A3C"
+  ],
+  "original_ratio": [
+    0.6947,
+    0.3053
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    51,
+    80,
+    1108,
+    526
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "主食",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "#F8E3BB",
+      "stroke": "#694A3C",
+      "stroke_px": 9.57,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        605.0,
+        193.5
+      ],
+      "bbox_px": [
+        378,
+        80,
+        832,
+        307
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "登场",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#F8E3BB",
+      "stroke": "#694A3C",
+      "stroke_px": 3.96,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.0,
+        417.0
+      ],
+      "bbox_px": [
+        505,
+        371,
+        693,
+        463
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0274.svg",
+    "png": "decor/FLOWER_0274.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0274.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

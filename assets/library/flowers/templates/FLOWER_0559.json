@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0559",
+  "name": "小店氛围",
+  "category": "门头空间",
+  "semantic_use": "环境、室内、店铺、装修",
+  "layout": "偏心单行",
+  "effect": "双线描边",
+  "palette": [
+    "#F2E8D1",
+    "#60513F"
+  ],
+  "original_ratio": [
+    0.69,
+    0.31
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    62,
+    48,
+    1052,
+    505
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "小店氛围",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#F2E8D1",
+      "stroke": "#60513F",
+      "stroke_px": 3.05,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        662.5,
+        311.0
+      ],
+      "bbox_px": [
+        327,
+        209,
+        998,
+        413
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#60513F",
+          "width": 4.12,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0559.svg",
+    "png": "decor/FLOWER_0559.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0559.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

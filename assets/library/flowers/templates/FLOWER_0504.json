@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0504",
+  "name": "菜品组合",
+  "category": "优惠套餐",
+  "semantic_use": "优惠、团购、套餐、活动",
+  "layout": "双字簇偏移",
+  "effect": "实心描边",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A"
+  ],
+  "original_ratio": [
+    0.6939,
+    0.3061
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    60,
+    164,
+    1112,
+    507
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "菜品",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 7.06,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        340.0,
+        255.0
+      ],
+      "bbox_px": [
+        163,
+        164,
+        517,
+        346
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "组合",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 164.86,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 6.44,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        858.5,
+        357.5
+      ],
+      "bbox_px": [
+        694,
+        270,
+        1023,
+        445
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0504.svg",
+    "png": "decor/FLOWER_0504.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0504.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

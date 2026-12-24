@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0728",
+  "name": "下次再探",
+  "category": "推荐回访",
+  "semantic_use": "推荐、回访、口碑、主观",
+  "layout": "文字斜向并列",
+  "effect": "实心描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.592,
+    0.3076,
+    0.1005
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    167,
+    21,
+    1097,
+    478
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "下次",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 194.89,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 9.22,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        356.0,
+        319.5
+      ],
+      "bbox_px": [
+        167,
+        216,
+        545,
+        423
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "再探",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 193.66,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 9.16,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        851.0,
+        255.0
+      ],
+      "bbox_px": [
+        657,
+        149,
+        1045,
+        361
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0728.svg",
+    "png": "decor/FLOWER_0728.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0728.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

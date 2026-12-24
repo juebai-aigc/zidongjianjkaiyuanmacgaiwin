@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0442",
+  "name": "酸甜平衡",
+  "category": "口感层次",
+  "semantic_use": "试吃、评价、口感描述",
+  "layout": "舞台上下反差",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FDE8D0",
+    "#65427C",
+    "#E6A940"
+  ],
+  "original_ratio": [
+    0.59,
+    0.3095,
+    0.1005
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    31,
+    109,
+    1161,
+    549
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "酸甜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FDE8D0",
+      "stroke_px": 4.88,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        581.5,
+        170.5
+      ],
+      "bbox_px": [
+        458,
+        109,
+        705,
+        232
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 8.05,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "平衡",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 5.75,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.5,
+        357.0
+      ],
+      "bbox_px": [
+        382,
+        250,
+        821,
+        464
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0442.svg",
+    "png": "decor/FLOWER_0442.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0442.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

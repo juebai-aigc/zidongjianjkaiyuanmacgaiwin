@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0390",
+  "name": "炭香入味",
+  "category": "烧烤烟火",
+  "semantic_use": "烧烤、串串、碳火、夜摊",
+  "layout": "右上引导左下重心",
+  "effect": "轻量描边",
+  "palette": [
+    "#FEEDCC",
+    "#9D3029"
+  ],
+  "original_ratio": [
+    0.6935,
+    0.3065
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    114,
+    78,
+    1056,
+    559
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "炭香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 101.45,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 3.97,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        784.5,
+        165.5
+      ],
+      "bbox_px": [
+        683,
+        111,
+        886,
+        220
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "入味",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 196.99,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 7.71,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        499.0,
+        347.5
+      ],
+      "bbox_px": [
+        304,
+        245,
+        694,
+        450
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0390.svg",
+    "png": "decor/FLOWER_0390.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0390.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

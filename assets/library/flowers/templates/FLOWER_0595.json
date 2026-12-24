@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0595",
+  "name": "排队有序",
+  "category": "排队等候",
+  "semantic_use": "等待、营业、取餐、流程",
+  "layout": "双字簇偏移",
+  "effect": "轻量描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C",
+    "#9DB5BE"
+  ],
+  "original_ratio": [
+    0.5903,
+    0.3077,
+    0.102
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    161,
+    42,
+    1090,
+    557
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "排队",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 8.67,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        343.5,
+        253.5
+      ],
+      "bbox_px": [
+        161,
+        158,
+        526,
+        349
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "有序",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 164.86,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 7.92,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        857.0,
+        358.0
+      ],
+      "bbox_px": [
+        692,
+        272,
+        1022,
+        444
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0595.svg",
+    "png": "decor/FLOWER_0595.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0595.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

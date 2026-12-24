@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0475",
+  "name": "别忘看账单",
+  "category": "价格预算",
+  "semantic_use": "价格、实付、预算、菜单",
+  "layout": "中置上下分栏",
+  "effect": "错层投影",
+  "palette": [
+    "#F7F0E0",
+    "#40526C"
+  ],
+  "original_ratio": [
+    0.6913,
+    0.3087
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    85,
+    51,
+    902,
+    546
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "别忘",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 157.82,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 4.84,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        622.5,
+        183.0
+      ],
+      "bbox_px": [
+        463,
+        102,
+        782,
+        264
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 6.53,
+          "transform": "translate(5.84 6.72)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "看账单",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 185.06,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 5.68,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        622.0,
+        384.0
+      ],
+      "bbox_px": [
+        344,
+        290,
+        900,
+        478
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 7.66,
+          "transform": "translate(6.85 7.87)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0475.svg",
+    "png": "decor/FLOWER_0475.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0475.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

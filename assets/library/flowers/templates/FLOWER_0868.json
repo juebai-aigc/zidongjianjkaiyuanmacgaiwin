@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0868",
+  "name": "晚风与美食",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "双字簇偏移",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FBE8C8",
+    "#A53C67",
+    "#DF86B6"
+  ],
+  "original_ratio": [
+    0.5886,
+    0.3038,
+    0.1077
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    117,
+    96,
+    1108,
+    567
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "晚风",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FBE8C8",
+      "stroke_px": 7.22,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        344.0,
+        253.0
+      ],
+      "bbox_px": [
+        163,
+        156,
+        525,
+        350
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A53C67",
+          "width": 10.66,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "与美食",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 127.19,
+      "font_weight": 700,
+      "fill": "#FBE8C8",
+      "stroke": "#A53C67",
+      "stroke_px": 2.43,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        858.0,
+        359.5
+      ],
+      "bbox_px": [
+        669,
+        291,
+        1047,
+        428
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0868.svg",
+    "png": "decor/FLOWER_0868.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0868.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

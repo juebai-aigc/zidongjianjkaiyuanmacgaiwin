@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0050",
+  "name": "炉火正旺",
+  "category": "香气锅气",
+  "semantic_use": "炒菜、烹饪、热锅、香味",
+  "layout": "偏心单行",
+  "effect": "复古实心",
+  "palette": [
+    "#FFF2CF",
+    "#963B2E",
+    "#F4B752"
+  ],
+  "original_ratio": [
+    0.5941,
+    0.3043,
+    0.1016
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    91,
+    61,
+    1022,
+    519
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "炉火正旺",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 5.77,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        670.5,
+        320.0
+      ],
+      "bbox_px": [
+        324,
+        215,
+        1017,
+        425
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963B2E",
+          "width": 7.79,
+          "transform": "translate(6.35 7.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0050.svg",
+    "png": "decor/FLOWER_0050.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0050.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

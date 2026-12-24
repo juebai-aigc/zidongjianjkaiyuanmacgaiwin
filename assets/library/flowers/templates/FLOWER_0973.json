@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0973",
+  "name": "下次见",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "斜轴跳跃",
+  "effect": "实心重描边",
+  "palette": [
+    "#EFEBFF",
+    "#4C4083"
+  ],
+  "original_ratio": [
+    0.6902,
+    0.3098
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    52,
+    167,
+    1017,
+    449
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "下",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 158.95,
+      "font_weight": 700,
+      "fill": "#EFEBFF",
+      "stroke": "#4C4083",
+      "stroke_px": 4.38,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -11.0,
+      "center_px": [
+        344.5,
+        300.0
+      ],
+      "bbox_px": [
+        265,
+        219,
+        424,
+        381
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C4083",
+          "width": 5.92,
+          "transform": "translate(5.88 6.76)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "次见",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 184.63,
+      "font_weight": 700,
+      "fill": "#EFEBFF",
+      "stroke": "#4C4083",
+      "stroke_px": 5.09,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 8.0,
+      "center_px": [
+        827.5,
+        275.5
+      ],
+      "bbox_px": [
+        644,
+        167,
+        1011,
+        384
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C4083",
+          "width": 6.87,
+          "transform": "translate(6.83 7.86)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0973.svg",
+    "png": "decor/FLOWER_0973.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0973.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0795",
+  "name": "下一道菜",
+  "category": "转场章节",
+  "semantic_use": "转场、章节、节奏、段落",
+  "layout": "偏心单行",
+  "effect": "实心重描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C",
+    "#9DB5BE"
+  ],
+  "original_ratio": [
+    0.5909,
+    0.3044,
+    0.1047
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    82,
+    94,
+    1103,
+    532
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "下一道菜",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 5.78,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        670.0,
+        314.0
+      ],
+      "bbox_px": [
+        323,
+        207,
+        1017,
+        421
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 7.81,
+          "transform": "translate(6.35 7.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0795.svg",
+    "png": "decor/FLOWER_0795.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0795.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

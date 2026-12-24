@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0211",
+  "name": "果香蔓延",
+  "category": "水果果香",
+  "semantic_use": "水果、果汁、果味",
+  "layout": "纵向单列",
+  "effect": "双线描边",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A"
+  ],
+  "original_ratio": [
+    0.6901,
+    0.3099
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    135,
+    109,
+    1079,
+    505
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "果香蔓延",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 2.0,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        307.0
+      ],
+      "bbox_px": [
+        550,
+        109,
+        650,
+        505
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#963A4A",
+          "width": 2.7,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0211.svg",
+    "png": "decor/FLOWER_0211.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0211.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

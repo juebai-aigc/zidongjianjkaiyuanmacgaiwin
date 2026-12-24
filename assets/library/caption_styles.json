@@ -1,0 +1,2563 @@
+{
+ "note": "从用户提供的「剪映430款口播字幕动态排版」预设包里提取的排版参数（字体名、字色、描边、阴影、字距行距、对齐、重点字配色）。只取参数，不复制任何剪映素材文件。",
+ "license_note": "参数为通用排版数值，可自由参考使用；字体文件未随包提供（预设只存了剪映缓存路径），如需用到对应字体请自行获取商用授权。模板里的贴纸/图片同样只是缓存路径，未随包分发。",
+ "source": "D:\\自动剪辑2\\Windows\\build\\jianying\\raw",
+ "stats": {
+  "drafts": 433,
+  "text_materials": 1038,
+  "style_presets": 578,
+  "categories": {
+   "IP简介": 10,
+   "卡片类": 36,
+   "带插图类": 8,
+   "带数字类排版": 19,
+   "段落章节标题": 28,
+   "贴纸类": 58,
+   "通用高级感字幕": 274
+  }
+ },
+ "fonts": [
+  {
+   "name": "研宋体",
+   "hits": 314
+  },
+  {
+   "name": "思源粗宋",
+   "hits": 126
+  },
+  {
+   "name": "金陵体",
+   "hits": 65
+  },
+  {
+   "name": "新青年体",
+   "hits": 53
+  },
+  {
+   "name": "油漆体",
+   "hits": 51
+  },
+  {
+   "name": "俊雅体",
+   "hits": 50
+  },
+  {
+   "name": "景天体",
+   "hits": 44
+  },
+  {
+   "name": "古印宋简",
+   "hits": 36
+  },
+  {
+   "name": "zh-hans",
+   "hits": 29
+  },
+  {
+   "name": "港风繁体",
+   "hits": 16
+  },
+  {
+   "name": "综艺体",
+   "hits": 16
+  },
+  {
+   "name": "台北黑体-Bold",
+   "hits": 15
+  },
+  {
+   "name": "山林体",
+   "hits": 15
+  },
+  {
+   "name": "优设标题圆",
+   "hits": 15
+  },
+  {
+   "name": "细体",
+   "hits": 12
+  },
+  {
+   "name": "宋体",
+   "hits": 11
+  },
+  {
+   "name": "JYruantang",
+   "hits": 10
+  },
+  {
+   "name": "字由美玲体",
+   "hits": 10
+  },
+  {
+   "name": "陈森田",
+   "hits": 8
+  },
+  {
+   "name": "FZCuJinLJW",
+   "hits": 7
+  },
+  {
+   "name": "字语文刻体",
+   "hits": 7
+  },
+  {
+   "name": "后现代体",
+   "hits": 7
+  },
+  {
+   "name": "思源中宋",
+   "hits": 6
+  },
+  {
+   "name": "嘉木体",
+   "hits": 6
+  },
+  {
+   "name": "字由小可爱",
+   "hits": 6
+  },
+  {
+   "name": "菱心经典-常规",
+   "hits": 5
+  },
+  {
+   "name": "特黑体",
+   "hits": 5
+  },
+  {
+   "name": "台北黑体-Regular",
+   "hits": 5
+  },
+  {
+   "name": "妙如体",
+   "hits": 5
+  },
+  {
+   "name": "呆牛手写体 ",
+   "hits": 5
+  },
+  {
+   "name": "得意黑",
+   "hits": 4
+  },
+  {
+   "name": "优设标题黑",
+   "hits": 4
+  },
+  {
+   "name": "烟波宋",
+   "hits": 4
+  },
+  {
+   "name": "汉仪英雄体",
+   "hits": 4
+  },
+  {
+   "name": "景曜体",
+   "hits": 4
+  },
+  {
+   "name": "点宋体",
+   "hits": 3
+  },
+  {
+   "name": "造字侠昊仔简繁",
+   "hits": 3
+  },
+  {
+   "name": "黎首体",
+   "hits": 3
+  },
+  {
+   "name": "SourceHanSansCN-Regular",
+   "hits": 3
+  },
+  {
+   "name": "仓耳体",
+   "hits": 3
+  }
+ ],
+ "presets": [
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版2",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 49,
+   "categories": [
+    "带数字类排版",
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-001"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "孽徒-带数字类排版1",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.6970587968826294,
+    "distance": 4.411764621734619,
+    "angle": -45.0,
+    "smoothing": 0.2470588255673647
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 29,
+   "categories": [
+    "带数字类排版",
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-002"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题2",
+   "font": "油漆体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 28,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-003"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版音乐排版4",
+   "font": "新青年体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0278,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.453874528408051,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.099630997516215
+   },
+   "background": {
+    "style": 1,
+    "color": "#5B5252",
+    "alpha": 0.6309963099631
+   },
+   "highlights": [],
+   "hits": 22,
+   "categories": [
+    "带插图类"
+   ],
+   "id": "jy-004"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介8",
+   "font": "金陵体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.5370919704437256,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.38768545165658
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 18,
+   "categories": [
+    "IP简介",
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-005"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0205孽徒更新10",
+   "font": "新青年体",
+   "fill": "#FFF9B7",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.10555556137114765
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 18,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-006"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "0205孽徒-卡片类3",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.6474999785423279,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.11250000167638063
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 15,
+   "categories": [
+    "卡片类",
+    "带数字类排版",
+    "通用高级感字幕"
+   ],
+   "id": "jy-007"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题4",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7588235139846802,
+    "distance": 2.058823585510254,
+    "angle": -45.0,
+    "smoothing": 0.13235294166952372
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 14,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-008"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版1",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 11,
+   "categories": [
+    "带数字类排版",
+    "通用高级感字幕"
+   ],
+   "id": "jy-009"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介1",
+   "font": "zh-hans",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": {
+    "style": 1,
+    "color": "#000000",
+    "alpha": 0.13130563798219586
+   },
+   "highlights": [],
+   "hits": 9,
+   "categories": [
+    "IP简介",
+    "通用高级感字幕"
+   ],
+   "id": "jy-010"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介7",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [
+    "#BA0000"
+   ],
+   "hits": 9,
+   "categories": [
+    "IP简介",
+    "通用高级感字幕"
+   ],
+   "id": "jy-011"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版4",
+   "font": "俊雅体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 9,
+   "categories": [
+    "带数字类排版",
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-012"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版1",
+   "font": "金陵体",
+   "fill": "#FFF059",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7257839441299438,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 8,
+   "categories": [
+    "带插图类",
+    "段落章节标题"
+   ],
+   "id": "jy-013"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0205孽徒更新1",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.06538462406024337
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 8,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-014"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介7",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.15,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 7,
+   "categories": [
+    "IP简介",
+    "通用高级感字幕"
+   ],
+   "id": "jy-015"
+  },
+  {
+   "source": "剪映预设/贴纸类",
+   "template": "孽徒-带贴纸类10",
+   "font": "景天体",
+   "fill": "#FF639D",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 7,
+   "categories": [
+    "贴纸类"
+   ],
+   "id": "jy-016"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介3",
+   "font": "zh-hans",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "IP简介",
+    "卡片类"
+   ],
+   "id": "jy-017"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "孽徒-带数字类排版10",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.1,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.3849785029888153,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.1796137411147356
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "带数字类排版",
+    "通用高级感字幕"
+   ],
+   "id": "jy-018"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1102-孽徒更新27",
+   "font": "俊雅体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 1.0,
+    "distance": 3.118908405303955,
+    "angle": -45.0,
+    "smoothing": 0.1812865510582924
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-019"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1106-孽徒更新17",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 0,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.5780051350593567,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.08439897559583187
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-020"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1119孽徒-逐个变字",
+   "font": "研宋体",
+   "fill": "#D21C1C",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 4.619565010070801,
+    "angle": -45.0,
+    "smoothing": 0.0913043562322855
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-021"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1214孽徒更新41",
+   "font": "金陵体",
+   "fill": "#FFA7BF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8296296000480652,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.29629628732800484
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 6,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-022"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题1",
+   "font": "古印宋简",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 5,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-023"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0205孽徒更新12",
+   "font": "呆牛手写体 ",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.4597015082836151,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.21268656849861145
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 5,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-024"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1106-孽徒更新8",
+   "font": "山林体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 5,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-025"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "孽徒-带数字类排版7",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "#000000",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.08,
+   "line_spacing": 0.1,
+   "alignment": 2,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.0
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "带数字类排版",
+    "通用高级感字幕"
+   ],
+   "id": "jy-026"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题5",
+   "font": "油漆体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 0,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": {
+    "style": 1,
+    "color": "#626EDB",
+    "alpha": 1.0
+   },
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "段落章节标题"
+   ],
+   "id": "jy-027"
+  },
+  {
+   "source": "剪映预设/贴纸类",
+   "template": "孽徒-带贴纸类27",
+   "font": "港风繁体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "贴纸类"
+   ],
+   "id": "jy-028"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0205孽徒更新33",
+   "font": "妙如体",
+   "fill": "#FFA84A",
+   "stroke": "#000000",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-029"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1102-孽徒更新10",
+   "font": "优设标题圆",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.081232786178589,
+    "angle": -45.0,
+    "smoothing": 0.19327731616795063
+   },
+   "background": null,
+   "highlights": [
+    "#1DA7FF"
+   ],
+   "hits": 4,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-030"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1102-孽徒更新12",
+   "font": "优设标题圆",
+   "fill": "#FF6904",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.081232786178589,
+    "angle": -45.0,
+    "smoothing": 0.19327731616795063
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-031"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1121孽徒-标签",
+   "font": "景天体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": {
+    "style": 1,
+    "color": "#FFFFFF",
+    "alpha": 0.2560646900269542
+   },
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-032"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "孽徒-两段文字排版3",
+   "font": "字由美玲体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.770588219165802,
+    "distance": 2.6470589637756348,
+    "angle": -45.0,
+    "smoothing": 0.158823536708951
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 4,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-033"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "0205孽徒-IP简介2",
+   "font": "思源中宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "IP简介"
+   ],
+   "id": "jy-034"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介4",
+   "font": "金陵体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7575667500495911,
+    "distance": 3.8575668334960938,
+    "angle": -45.0,
+    "smoothing": 0.3382789269089699
+   },
+   "background": {
+    "style": 1,
+    "color": "#000000",
+    "alpha": 1.0
+   },
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "IP简介"
+   ],
+   "id": "jy-035"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介5",
+   "font": "宋体",
+   "fill": "#FFFFFF",
+   "stroke": "#000000",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.21364985406398773,
+    "distance": 15.13353157043457,
+    "angle": -45.0,
+    "smoothing": 0.12462907657027245
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "IP简介"
+   ],
+   "id": "jy-036"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类27",
+   "font": "特黑体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0088,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-037"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类28",
+   "font": "嘉木体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-038"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类28",
+   "font": "嘉木体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-039"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版2",
+   "font": "金陵体",
+   "fill": "#FF0000",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7257839441299438,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "带插图类",
+    "段落章节标题"
+   ],
+   "id": "jy-040"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版7",
+   "font": "金陵体",
+   "fill": "#FFF371",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 0,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7862876057624817,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.2909698896110058
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "带插图类"
+   ],
+   "id": "jy-041"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版8",
+   "font": "FZCuJinLJW",
+   "fill": "#FFF489",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.7835366129875183,
+    "distance": 4.946861267089844,
+    "angle": -45.0,
+    "smoothing": 0.21036585420370102
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "带插图类"
+   ],
+   "id": "jy-042"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版4",
+   "font": "俊雅体",
+   "fill": "#A90404",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.940000057220459,
+    "distance": 1.1194031238555908,
+    "angle": -45.0,
+    "smoothing": 0.04074627114459872
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "带数字类排版"
+   ],
+   "id": "jy-043"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "0205孽徒-段落章节标题2",
+   "font": "台北黑体-Bold",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": {
+    "style": 1,
+    "color": "#171717",
+    "alpha": 0.4776119402985074
+   },
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-044"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "0205孽徒-段落章节标题3",
+   "font": "景天体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": -0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.06289308238774538
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题"
+   ],
+   "id": "jy-045"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "0205孽徒-段落章节标题4",
+   "font": "俊雅体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 1.0,
+    "distance": 4.253730773925781,
+    "angle": -45.0,
+    "smoothing": 0.10298508312553167
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-046"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "0205孽徒-段落章节标题7",
+   "font": "陈森田",
+   "fill": "#FFF25B",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": -0.1,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 1.0,
+    "distance": 2.9035632610321045,
+    "angle": -45.0,
+    "smoothing": 0.22641508653759956
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题"
+   ],
+   "id": "jy-047"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题1",
+   "font": "zh-hans",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-048"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题13",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-049"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题15",
+   "font": "细体",
+   "fill": "#000000",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题"
+   ],
+   "id": "jy-050"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题6",
+   "font": "俊雅体",
+   "fill": "#FFE745",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.6147058606147766,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.22058823890984058
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题"
+   ],
+   "id": "jy-051"
+  },
+  {
+   "source": "剪映预设/段落章节标题",
+   "template": "孽徒-段落章节标题7",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "#000000",
+   "stroke_width": 0.08,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": "#000000",
+    "alpha": 0.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "段落章节标题",
+    "通用高级感字幕"
+   ],
+   "id": "jy-052"
+  },
+  {
+   "source": "剪映预设/贴纸类",
+   "template": "孽徒-带贴纸类20",
+   "font": "油漆体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.07593517284840345
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "贴纸类",
+    "通用高级感字幕"
+   ],
+   "id": "jy-053"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0115孽徒-三句排版1",
+   "font": "思源粗宋",
+   "fill": "#FFFFFF",
+   "stroke": "#000000",
+   "stroke_width": 0.08,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-054"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "0205孽徒更新17",
+   "font": "研宋体",
+   "fill": "#FFFC5D",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.829104483127594,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.2238806001842022
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-055"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1102-孽徒更新10",
+   "font": "优设标题圆",
+   "fill": "#FF6802",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.081232786178589,
+    "angle": -45.0,
+    "smoothing": 0.19327731616795063
+   },
+   "background": null,
+   "highlights": [
+    "#1DA7FF"
+   ],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-056"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1102-孽徒更新22",
+   "font": "研宋体",
+   "fill": "#B70000",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": -0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.6836256980895996,
+    "distance": 2.5341131687164307,
+    "angle": -45.0,
+    "smoothing": 0.07017543911933899
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-057"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1106-孽徒更新10",
+   "font": "研宋体",
+   "fill": "#E31C1C",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-058"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1108-孽徒更新1",
+   "font": "研宋体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.1,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-059"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1108-孽徒更新16",
+   "font": "古印宋简",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 1.0,
+    "distance": 6.431534767150879,
+    "angle": -45.0,
+    "smoothing": 0.09336099866777658
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-060"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1119孽徒-多字叠加",
+   "font": "研宋体",
+   "fill": "#FFC522",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.7406485080718994,
+    "angle": -45.0,
+    "smoothing": 0.16458852589130402
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-061"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1214孽徒更新13",
+   "font": "研宋体",
+   "fill": "#FF5603",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-062"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "1214孽徒更新23",
+   "font": "俊雅体",
+   "fill": "#D50605",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.275861978530884,
+    "angle": -45.0,
+    "smoothing": 0.0
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-063"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "孽徒-3行字幕弹出",
+   "font": "后现代体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 3.2352938652038574,
+    "angle": -45.0,
+    "smoothing": 0.10588235501199961
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-064"
+  },
+  {
+   "source": "剪映预设/通用高级感字幕",
+   "template": "孽徒-两段文字排版2",
+   "font": "景天体",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8529411554336548,
+    "distance": 3.2352938652038574,
+    "angle": -45.0,
+    "smoothing": 0.21176471002399921
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 3,
+   "categories": [
+    "通用高级感字幕"
+   ],
+   "id": "jy-065"
+  },
+  {
+   "source": "剪映预设/IP简介",
+   "template": "孽徒-IP简介2",
+   "font": "三极宋黑体超粗",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.5578634738922119,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45000001788139343
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "IP简介"
+   ],
+   "id": "jy-066"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "0205孽徒-卡片类1",
+   "font": "菱心摩登-X",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0088,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.699999988079071,
+    "distance": 4.999999523162842,
+    "angle": -45.0,
+    "smoothing": 0.0
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-067"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "0205孽徒-卡片类2",
+   "font": "研宋体",
+   "fill": "#252424",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": true,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-068"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "0205孽徒-卡片类2",
+   "font": "zh-hans",
+   "fill": "#5B5C5E",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-069"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类25",
+   "font": "优设标题黑",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0088,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-070"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类30",
+   "font": "特黑体",
+   "fill": "#9D1616",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": "#404040",
+    "alpha": 1.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.119318185374141
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-071"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类30",
+   "font": "优设标题黑",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": "#404040",
+    "alpha": 1.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.119318185374141
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-072"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类30",
+   "font": "字语叙黑体-常规",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": "#404040",
+    "alpha": 1.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.119318185374141
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-073"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类30",
+   "font": "励字志向黑简 特粗",
+   "fill": "#169D19",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0131,
+   "shadow": {
+    "on": false,
+    "color": "#404040",
+    "alpha": 1.0,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.119318185374141
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-074"
+  },
+  {
+   "source": "剪映预设/卡片类",
+   "template": "孽徒-卡片类6",
+   "font": "菱心经典-常规",
+   "fill": "#FFFFFF",
+   "stroke": "#000000",
+   "stroke_width": 0.08,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.012,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "卡片类"
+   ],
+   "id": "jy-075"
+  },
+  {
+   "source": "剪映预设/带插图类",
+   "template": "孽徒-带插图排版8",
+   "font": "金陵体",
+   "fill": "#FF1D1D",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": -0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": null,
+    "alpha": 0.704878032207489,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "带插图类",
+    "通用高级感字幕"
+   ],
+   "id": "jy-076"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版3",
+   "font": "思源粗宋",
+   "fill": "#B80000",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": -0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "带数字类排版"
+   ],
+   "id": "jy-077"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "0205孽徒-带数字类排版5",
+   "font": "字语文刻体",
+   "fill": "#FFFC5B",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": -0.1,
+   "line_spacing": -0.08,
+   "alignment": 2,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "带数字类排版"
+   ],
+   "id": "jy-078"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "孽徒-带数字类排版12",
+   "font": "研宋体",
+   "fill": "#B8191C",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.05,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": true,
+    "color": "#000000",
+    "alpha": 0.8999999761581421,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.06366047915071249
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "带数字类排版"
+   ],
+   "id": "jy-079"
+  },
+  {
+   "source": "剪映预设/带数字类排版",
+   "template": "孽徒-带数字类排版8",
+   "font": "烟波宋",
+   "fill": "#FFFFFF",
+   "stroke": "",
+   "stroke_width": 0.0,
+   "bold": false,
+   "letter_spacing": 0.0,
+   "line_spacing": 0.02,
+   "alignment": 1,
+   "size": 30.0,
+   "size_ratio": 0.0156,
+   "shadow": {
+    "on": false,
+    "color": null,
+    "alpha": 0.9,
+    "distance": 5.0,
+    "angle": -45.0,
+    "smoothing": 0.45
+   },
+   "background": null,
+   "highlights": [],
+   "hits": 2,
+   "categories": [
+    "带数字类排版",
+    "贴纸类"
+   ],
+   "id": "jy-080"
+  }
+ ]
+}

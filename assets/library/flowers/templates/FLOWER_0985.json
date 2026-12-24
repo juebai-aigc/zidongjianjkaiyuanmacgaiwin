@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0985",
+  "name": "下次吃哪家",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "主视觉横排",
+  "effect": "双线描边",
+  "palette": [
+    "#EFEBFF",
+    "#4C4083"
+  ],
+  "original_ratio": [
+    0.6861,
+    0.3139
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    34,
+    73,
+    1126,
+    467
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "下次吃哪家",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 165.94,
+      "font_weight": 700,
+      "fill": "#EFEBFF",
+      "stroke": "#4C4083",
+      "stroke_px": 4.87,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.5,
+        291.0
+      ],
+      "bbox_px": [
+        190,
+        208,
+        1015,
+        374
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4C4083",
+          "width": 6.58,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0985.svg",
+    "png": "decor/FLOWER_0985.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0985.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

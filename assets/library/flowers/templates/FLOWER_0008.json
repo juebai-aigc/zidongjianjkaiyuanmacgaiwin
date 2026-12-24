@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0008",
+  "name": "深夜食堂",
+  "category": "夜宵生活",
+  "semantic_use": "夜宵、夜市、夜景",
+  "layout": "霓虹线字｜夜市复古",
+  "effect": "含镂空",
+  "palette": [
+    "#FBE8C8",
+    "#C64C78"
+  ],
+  "original_ratio": [
+    0.7062,
+    0.2938
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    117,
+    68,
+    1067,
+    480
+  ],
+  "slots": [
+    {
+      "slot": "a",
+      "text": "深夜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 232.0,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FBE8C8",
+      "stroke_px": 11.04,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        415.0,
+        234.5
+      ],
+      "bbox_px": [
+        181,
+        118,
+        649,
+        351
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#C64C78",
+          "width": 13.51,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "b",
+      "text": "食堂",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 163.0,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FBE8C8",
+      "stroke_px": 6.72,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        842.5,
+        346.5
+      ],
+      "bbox_px": [
+        680,
+        266,
+        1005,
+        427
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#C64C78",
+          "width": 8.22,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0008.svg",
+    "png": "decor/FLOWER_0008.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0008.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

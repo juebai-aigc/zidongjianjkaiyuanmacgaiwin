@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0940",
+  "name": "一点甜意",
+  "category": "生活治愈",
+  "semantic_use": "治愈、慢生活、日常、放松",
+  "layout": "中置上下分栏",
+  "effect": "轻量描边",
+  "palette": [
+    "#FFF2E0",
+    "#886052"
+  ],
+  "original_ratio": [
+    0.6893,
+    0.3107
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    66,
+    54,
+    932,
+    546
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一点",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 157.82,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 5.49,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        620.0,
+        179.5
+      ],
+      "bbox_px": [
+        465,
+        103,
+        775,
+        256
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "甜意",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 185.06,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 6.44,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        617.0,
+        377.5
+      ],
+      "bbox_px": [
+        436,
+        286,
+        798,
+        469
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0940.svg",
+    "png": "decor/FLOWER_0940.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0940.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

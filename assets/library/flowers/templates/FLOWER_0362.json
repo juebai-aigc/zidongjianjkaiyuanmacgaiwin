@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0362",
+  "name": "汤香扑鼻",
+  "category": "汤羹炖煮",
+  "semantic_use": "汤、水煮、炖菜、暖胃",
+  "layout": "横排大字下划",
+  "effect": "双线描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935",
+    "#E89C53"
+  ],
+  "original_ratio": [
+    0.5899,
+    0.3034,
+    0.1067
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    163,
+    27,
+    1086,
+    578
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "汤香扑鼻",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 400,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 3.36,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.5,
+        268.5
+      ],
+      "bbox_px": [
+        163,
+        164,
+        1036,
+        373
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 4.54,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0362.svg",
+    "png": "decor/FLOWER_0362.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0362.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0123",
+  "name": "一口上瘾",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "双字簇偏移",
+  "effect": "轻量描边",
+  "palette": [
+    "#FEEDCC",
+    "#9D3029",
+    "#E7A03C"
+  ],
+  "original_ratio": [
+    0.5915,
+    0.3067,
+    0.1018
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    164,
+    32,
+    1084,
+    585
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一口",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 3.91,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        334.5,
+        253.0
+      ],
+      "bbox_px": [
+        164,
+        174,
+        505,
+        332
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "上瘾",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 164.86,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 3.57,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        857.5,
+        358.5
+      ],
+      "bbox_px": [
+        693,
+        277,
+        1022,
+        440
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0123.svg",
+    "png": "decor/FLOWER_0123.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0123.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0285",
+  "name": "鱼肉细嫩",
+  "category": "海鲜水产",
+  "semantic_use": "海鲜、鱼虾蟹、鲜甜",
+  "layout": "双字簇偏移",
+  "effect": "轻量描边",
+  "palette": [
+    "#F8F4E1",
+    "#264E55",
+    "#C5A763"
+  ],
+  "original_ratio": [
+    0.5862,
+    0.3094,
+    0.1043
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    195,
+    34,
+    1095,
+    563
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "鱼肉",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.088,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 7.756,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        357.5,
+        256.0
+      ],
+      "bbox_px": [
+        195,
+        171,
+        520,
+        341
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "细嫩",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 151.671,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 7.084,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        836.5,
+        354.5
+      ],
+      "bbox_px": [
+        684,
+        273,
+        989,
+        436
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0285.svg",
+    "png": "decor/FLOWER_0285.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0285.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0055",
+  "name": "火候到位",
+  "category": "香气锅气",
+  "semantic_use": "炒菜、烹饪、热锅、香味",
+  "layout": "对角小字与居中主字",
+  "effect": "镂空线字",
+  "palette": [
+    "#FFF0CF",
+    "#70271F",
+    "#F06C33"
+  ],
+  "original_ratio": [
+    0.588,
+    0.3077,
+    0.1042
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    180,
+    57,
+    1084,
+    521
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "火候",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.69,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF0CF",
+      "stroke_px": 3.79,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        275.0,
+        149.5
+      ],
+      "bbox_px": [
+        180,
+        97,
+        370,
+        202
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 5.79,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "到位",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 202.06,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF0CF",
+      "stroke_px": 8.08,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        651.0,
+        341.5
+      ],
+      "bbox_px": [
+        453,
+        240,
+        849,
+        443
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 11.34,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0055.svg",
+    "png": "decor/FLOWER_0055.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0055.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

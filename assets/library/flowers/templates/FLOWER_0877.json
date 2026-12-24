@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0877",
+  "name": "夜间觅食",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "窄纵横向右偏",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FBE8C8",
+    "#A53C67"
+  ],
+  "original_ratio": [
+    0.6889,
+    0.3111
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    113,
+    120,
+    1110,
+    573
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "夜间",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 225.45,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FBE8C8",
+      "stroke_px": 9.02,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        397.0,
+        290.5
+      ],
+      "bbox_px": [
+        175,
+        177,
+        619,
+        404
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A53C67",
+          "width": 13.18,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "觅食",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 135.99,
+      "font_weight": 700,
+      "fill": "#FBE8C8",
+      "stroke": "#A53C67",
+      "stroke_px": 2.51,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        902.0,
+        299.5
+      ],
+      "bbox_px": [
+        837,
+        166,
+        967,
+        433
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0877.svg",
+    "png": "decor/FLOWER_0877.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0877.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

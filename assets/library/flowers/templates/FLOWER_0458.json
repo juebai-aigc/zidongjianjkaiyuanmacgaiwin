@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0458",
+  "name": "滋味丰富",
+  "category": "口感层次",
+  "semantic_use": "试吃、评价、口感描述",
+  "layout": "弧势字块",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.6867,
+    0.3133
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    154,
+    22,
+    1140,
+    534
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "滋味",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FCE8D7",
+      "stroke_px": 6.65,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 9.0,
+      "center_px": [
+        323.5,
+        342.0
+      ],
+      "bbox_px": [
+        154,
+        240,
+        493,
+        444
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 11.05,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "丰富",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 190.23,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.04,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -10.0,
+      "center_px": [
+        812.0,
+        239.5
+      ],
+      "bbox_px": [
+        628,
+        130,
+        996,
+        349
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0458.svg",
+    "png": "decor/FLOWER_0458.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0458.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

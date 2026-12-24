@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0646",
+  "name": "看看用料",
+  "category": "食材记录",
+  "semantic_use": "食材、配料、切面、观察",
+  "layout": "纵向单列",
+  "effect": "复古实心",
+  "palette": [
+    "#F5E9D6",
+    "#4E5B46"
+  ],
+  "original_ratio": [
+    0.6899,
+    0.3101
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    69,
+    61,
+    1136,
+    509
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "看看用料",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#F5E9D6",
+      "stroke": "#4E5B46",
+      "stroke_px": 2.57,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.0,
+        306.5
+      ],
+      "bbox_px": [
+        550,
+        104,
+        654,
+        509
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#4E5B46",
+          "width": 3.48,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0646.svg",
+    "png": "decor/FLOWER_0646.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0646.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

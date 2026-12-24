@@ -1,0 +1,83 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0631",
+  "name": "料理过程",
+  "category": "制作过程",
+  "semantic_use": "工序、现做、烹饪、手作",
+  "layout": "主视觉横排",
+  "effect": "实心描边",
+  "palette": [
+    "#F8F4E1",
+    "#264E55",
+    "#C5A763"
+  ],
+  "original_ratio": [
+    0.5926,
+    0.3069,
+    0.1005
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    36,
+    78,
+    1172,
+    525
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "料理过程",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 9.92,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.0,
+        290.0
+      ],
+      "bbox_px": [
+        186,
+        188,
+        1012,
+        392
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0631.svg",
+    "png": "decor/FLOWER_0631.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0631.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

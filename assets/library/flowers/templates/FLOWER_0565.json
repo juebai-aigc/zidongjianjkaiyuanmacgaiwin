@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0565",
+  "name": "布置用心",
+  "category": "门头空间",
+  "semantic_use": "环境、室内、店铺、装修",
+  "layout": "纵向单列",
+  "effect": "复古实心",
+  "palette": [
+    "#F2E8D1",
+    "#60513F",
+    "#B9A98B"
+  ],
+  "original_ratio": [
+    0.5868,
+    0.2997,
+    0.1135
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    119,
+    72,
+    1089,
+    504
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "布置用心",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#F2E8D1",
+      "stroke": "#60513F",
+      "stroke_px": 2.487,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.5,
+        304.0
+      ],
+      "bbox_px": [
+        551,
+        104,
+        654,
+        504
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#60513F",
+          "width": 3.3629603303855435,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0565.svg",
+    "png": "decor/FLOWER_0565.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0565.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

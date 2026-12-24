@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0684",
+  "name": "试吃记录",
+  "category": "试吃反应",
+  "semantic_use": "试吃、感受、主观评价",
+  "layout": "大字主角右侧小字",
+  "effect": "轻量描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.5908,
+    0.3098,
+    0.0994
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    47,
+    76,
+    1124,
+    498
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "试吃",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 12.24,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        373.5,
+        293.0
+      ],
+      "bbox_px": [
+        121,
+        168,
+        626,
+        418
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "记录",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 6.67,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        876.5,
+        308.0
+      ],
+      "bbox_px": [
+        740,
+        240,
+        1013,
+        376
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0684.svg",
+    "png": "decor/FLOWER_0684.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0684.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

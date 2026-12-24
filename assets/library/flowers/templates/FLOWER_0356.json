@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0356",
+  "name": "滚烫鲜汤",
+  "category": "汤羹炖煮",
+  "semantic_use": "汤、水煮、炖菜、暖胃",
+  "layout": "突出首字",
+  "effect": "实心描边",
+  "palette": [
+    "#FFEBCB",
+    "#A84935"
+  ],
+  "original_ratio": [
+    0.6892,
+    0.3108
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    119,
+    57,
+    1103,
+    491
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "滚烫",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 147.71,
+      "font_weight": 400,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 2.0,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -6.0,
+      "center_px": [
+        266.5,
+        305.5
+      ],
+      "bbox_px": [
+        119,
+        226,
+        414,
+        385
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "鲜汤",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 181.3,
+      "font_weight": 400,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 2.17,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        725.5,
+        303.0
+      ],
+      "bbox_px": [
+        550,
+        219,
+        901,
+        387
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0356.svg",
+    "png": "decor/FLOWER_0356.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0356.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

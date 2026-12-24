@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0663",
+  "name": "份量展示",
+  "category": "食材记录",
+  "semantic_use": "食材、配料、切面、观察",
+  "layout": "右上引导左下重心",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F4E5C8",
+    "#314E40",
+    "#B5A063"
+  ],
+  "original_ratio": [
+    0.5888,
+    0.3063,
+    0.1049
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    210,
+    30,
+    1084,
+    576
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "份量",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 101.45,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F4E5C8",
+      "stroke_px": 4.06,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        784.0,
+        164.5
+      ],
+      "bbox_px": [
+        683,
+        109,
+        885,
+        220
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#314E40",
+          "width": 6.2,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "展示",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 196.99,
+      "font_weight": 700,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 4.17,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        496.0,
+        350.5
+      ],
+      "bbox_px": [
+        305,
+        250,
+        687,
+        451
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0663.svg",
+    "png": "decor/FLOWER_0663.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0663.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

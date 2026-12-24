@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0742",
+  "name": "实话实说",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "双列竖排东方",
+  "effect": "错层投影",
+  "palette": [
+    "#FAEDD9",
+    "#3C4854",
+    "#C5935E"
+  ],
+  "original_ratio": [
+    0.5907,
+    0.3007,
+    0.1086
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    63,
+    113,
+    1110,
+    536
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "实话",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 166.7,
+      "font_weight": 700,
+      "fill": "#FAEDD9",
+      "stroke": "#3C4854",
+      "stroke_px": 4.59,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        439.5,
+        305.0
+      ],
+      "bbox_px": [
+        354,
+        137,
+        525,
+        473
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3C4854",
+          "width": 6.2,
+          "transform": "translate(6.17 7.09)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "实说",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 175.47,
+      "font_weight": 700,
+      "fill": "#FAEDD9",
+      "stroke": "#3C4854",
+      "stroke_px": 4.83,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        763.5,
+        289.5
+      ],
+      "bbox_px": [
+        675,
+        113,
+        852,
+        466
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3C4854",
+          "width": 6.52,
+          "transform": "translate(6.49 7.47)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0742.svg",
+    "png": "decor/FLOWER_0742.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0742.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

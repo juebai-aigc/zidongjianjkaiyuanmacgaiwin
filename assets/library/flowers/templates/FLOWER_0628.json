@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0628",
+  "name": "翻面看看",
+  "category": "制作过程",
+  "semantic_use": "工序、现做、烹饪、手作",
+  "layout": "主副文字上下比例",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F8F4E1",
+    "#264E55",
+    "#C5A763"
+  ],
+  "original_ratio": [
+    0.5901,
+    0.3064,
+    0.1035
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    62,
+    81,
+    1145,
+    526
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "翻面",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F8F4E1",
+      "stroke_px": 9.17,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        597.5,
+        195.5
+      ],
+      "bbox_px": [
+        369,
+        81,
+        826,
+        310
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#264E55",
+          "width": 14.14,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "看看",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 2.06,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        598.5,
+        417.5
+      ],
+      "bbox_px": [
+        506,
+        372,
+        691,
+        463
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0628.svg",
+    "png": "decor/FLOWER_0628.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0628.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

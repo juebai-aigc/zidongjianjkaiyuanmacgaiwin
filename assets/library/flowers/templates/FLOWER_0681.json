@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0681",
+  "name": "我的第一口",
+  "category": "试吃反应",
+  "semantic_use": "试吃、感受、主观评价",
+  "layout": "左右留白字距",
+  "effect": "复古实心",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.5909,
+    0.3066,
+    0.1026
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    56,
+    220,
+    1157,
+    459
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "我的",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.06,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        324.0,
+        312.5
+      ],
+      "bbox_px": [
+        140,
+        220,
+        508,
+        405
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 6.83,
+          "transform": "translate(6.78 7.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "第一口",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 124.61,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 3.44,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        869.5,
+        313.0
+      ],
+      "bbox_px": [
+        685,
+        250,
+        1054,
+        376
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 4.64,
+          "transform": "translate(4.61 5.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0681.svg",
+    "png": "decor/FLOWER_0681.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0681.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

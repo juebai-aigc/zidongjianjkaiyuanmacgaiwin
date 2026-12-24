@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0605",
+  "name": "入座啦",
+  "category": "排队等候",
+  "semantic_use": "等待、营业、取餐、流程",
+  "layout": "突出末字",
+  "effect": "实心描边",
+  "palette": [
+    "#F8F4E1",
+    "#264E55",
+    "#C5A763"
+  ],
+  "original_ratio": [
+    0.5934,
+    0.3055,
+    0.1011
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    65,
+    72,
+    1079,
+    500
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "入座",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 181.3,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 7.5,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        475.0,
+        301.0
+      ],
+      "bbox_px": [
+        296,
+        212,
+        654,
+        390
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "啦",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.56,
+      "font_weight": 700,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 9.16,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 7.0,
+      "center_px": [
+        933.0,
+        302.5
+      ],
+      "bbox_px": [
+        822,
+        191,
+        1044,
+        414
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0605.svg",
+    "png": "decor/FLOWER_0605.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0605.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

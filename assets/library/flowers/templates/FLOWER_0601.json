@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0601",
+  "name": "到号了吗",
+  "category": "排队等候",
+  "semantic_use": "等待、营业、取餐、流程",
+  "layout": "对角小字与居中主字",
+  "effect": "实心描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C"
+  ],
+  "original_ratio": [
+    0.6899,
+    0.3101
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    177,
+    53,
+    962,
+    549
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "到号",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.69,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 3.35,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        269.5,
+        147.5
+      ],
+      "bbox_px": [
+        177,
+        98,
+        362,
+        197
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "了吗",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 202.06,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 7.14,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        659.5,
+        345.5
+      ],
+      "bbox_px": [
+        470,
+        246,
+        849,
+        445
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0601.svg",
+    "png": "decor/FLOWER_0601.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0601.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0158",
+  "name": "软糯小点",
+  "category": "甜品奶油",
+  "semantic_use": "甜品、蛋糕、软糯、奶香",
+  "layout": "中置上下分栏",
+  "effect": "轻量描边",
+  "palette": [
+    "#FFF3E2",
+    "#89515E"
+  ],
+  "original_ratio": [
+    0.6916,
+    0.3084
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    193,
+    80,
+    1083,
+    524
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "软糯",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 157.82,
+      "font_weight": 700,
+      "fill": "#FFF3E2",
+      "stroke": "#89515E",
+      "stroke_px": 5.58,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        619.5,
+        180.0
+      ],
+      "bbox_px": [
+        464,
+        103,
+        775,
+        257
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "小点",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 185.06,
+      "font_weight": 700,
+      "fill": "#FFF3E2",
+      "stroke": "#89515E",
+      "stroke_px": 6.54,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        619.0,
+        378.0
+      ],
+      "bbox_px": [
+        436,
+        288,
+        802,
+        468
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0158.svg",
+    "png": "decor/FLOWER_0158.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0158.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

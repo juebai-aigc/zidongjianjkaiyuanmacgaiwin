@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0717",
+  "name": "我先收藏",
+  "category": "推荐回访",
+  "semantic_use": "推荐、回访、口碑、主观",
+  "layout": "竖列与横排组合",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FDE8D0",
+    "#65427C"
+  ],
+  "original_ratio": [
+    0.6932,
+    0.3068
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    96,
+    50,
+    1130,
+    529
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "我先",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FDE8D0",
+      "stroke_px": 6.49,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        301.0,
+        311.0
+      ],
+      "bbox_px": [
+        219,
+        148,
+        383,
+        474
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 10.72,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "收藏",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 5.39,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        723.0,
+        298.0
+      ],
+      "bbox_px": [
+        521,
+        198,
+        925,
+        398
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0717.svg",
+    "png": "decor/FLOWER_0717.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0717.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

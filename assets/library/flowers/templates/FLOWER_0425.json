@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0425",
+  "name": "烘焙香香",
+  "category": "早餐烘焙",
+  "semantic_use": "面包、早餐、烘焙",
+  "layout": "双列竖排东方",
+  "effect": "轻量描边",
+  "palette": [
+    "#F6E6C5",
+    "#6C5138",
+    "#C69259"
+  ],
+  "original_ratio": [
+    0.59,
+    0.3112,
+    0.0988
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    108,
+    29,
+    1091,
+    466
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "烘焙",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.7,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 7.81,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        434.5,
+        301.5
+      ],
+      "bbox_px": [
+        352,
+        137,
+        517,
+        466
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "香香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 175.47,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 8.22,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        760.0,
+        285.0
+      ],
+      "bbox_px": [
+        672,
+        111,
+        848,
+        459
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0425.svg",
+    "png": "decor/FLOWER_0425.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0425.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

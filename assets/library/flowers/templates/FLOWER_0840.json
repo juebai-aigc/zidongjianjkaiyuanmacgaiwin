@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0840",
+  "name": "一起尝鲜",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "窄纵横向右偏",
+  "effect": "复古实心",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66"
+  ],
+  "original_ratio": [
+    0.6961,
+    0.3039
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    180,
+    15,
+    974,
+    513
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一起",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 225.45,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 6.82,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        407.0,
+        298.0
+      ],
+      "bbox_px": [
+        180,
+        182,
+        634,
+        414
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 9.2,
+          "transform": "translate(8.34 9.59)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "尝鲜",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 135.99,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 4.11,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        904.5,
+        303.5
+      ],
+      "bbox_px": [
+        835,
+        166,
+        974,
+        441
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 5.55,
+          "transform": "translate(5.03 5.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0840.svg",
+    "png": "decor/FLOWER_0840.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0840.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

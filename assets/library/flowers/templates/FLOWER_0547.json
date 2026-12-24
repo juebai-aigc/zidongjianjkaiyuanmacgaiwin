@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0547",
+  "name": "街头发现",
+  "category": "位置导航",
+  "semantic_use": "地点、进店、街道、导航",
+  "layout": "主副文字上下比例",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5863,
+    0.3099,
+    0.1039
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    49,
+    80,
+    1161,
+    533
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "街头",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F2E8D6",
+      "stroke_px": 9.17,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        598.5,
+        194.5
+      ],
+      "bbox_px": [
+        367,
+        80,
+        830,
+        309
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 14.14,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "发现",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 2.06,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.5,
+        417.5
+      ],
+      "bbox_px": [
+        507,
+        372,
+        694,
+        463
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0547.svg",
+    "png": "decor/FLOWER_0547.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0547.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

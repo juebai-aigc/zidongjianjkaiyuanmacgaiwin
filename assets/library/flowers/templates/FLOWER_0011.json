@@ -1,0 +1,83 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0011",
+  "name": "一咬喷汁",
+  "category": "爆汁肉食",
+  "semantic_use": "爆汁、鲜嫩、肉类、切面",
+  "layout": "主视觉横排",
+  "effect": "实心描边",
+  "palette": [
+    "#FFF0CF",
+    "#70271F",
+    "#F06C33"
+  ],
+  "original_ratio": [
+    0.5861,
+    0.3119,
+    0.102
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    28,
+    92,
+    1176,
+    484
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一咬喷汁",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 6.23,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.5,
+        289.5
+      ],
+      "bbox_px": [
+        191,
+        189,
+        1012,
+        390
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0011.svg",
+    "png": "decor/FLOWER_0011.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0011.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

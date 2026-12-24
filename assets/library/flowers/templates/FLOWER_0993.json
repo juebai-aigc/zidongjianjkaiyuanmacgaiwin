@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0993",
+  "name": "今日小结",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "纵向单列",
+  "effect": "双线描边",
+  "palette": [
+    "#FDE8D0",
+    "#65427C"
+  ],
+  "original_ratio": [
+    0.6914,
+    0.3086
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    77,
+    59,
+    650,
+    504
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "今日小结",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 1.434,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        303.5
+      ],
+      "bbox_px": [
+        550,
+        103,
+        650,
+        504
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 1.9359564979891406,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0993.svg",
+    "png": "decor/FLOWER_0993.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0993.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

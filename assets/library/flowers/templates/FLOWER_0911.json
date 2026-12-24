@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0911",
+  "name": "好好吃饭",
+  "category": "生活治愈",
+  "semantic_use": "治愈、慢生活、日常、放松",
+  "layout": "主视觉横排",
+  "effect": "实心重描边",
+  "palette": [
+    "#F4E5C8",
+    "#314E40",
+    "#B5A063"
+  ],
+  "original_ratio": [
+    0.5941,
+    0.3033,
+    0.1025
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    75,
+    190,
+    1067,
+    459
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "好好吃饭",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 5.73,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        603.5,
+        295.0
+      ],
+      "bbox_px": [
+        188,
+        190,
+        1019,
+        400
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#314E40",
+          "width": 7.74,
+          "transform": "translate(7.65 8.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0911.svg",
+    "png": "decor/FLOWER_0911.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0911.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

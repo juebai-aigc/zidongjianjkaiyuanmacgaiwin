@@ -1,0 +1,165 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0003",
+  "name": "这也太香",
+  "category": "试吃反应",
+  "semantic_use": "品尝、喜悦、香气",
+  "layout": "香气弹跳｜可爱手绘",
+  "effect": "实心",
+  "palette": [
+    "#FFF2E0",
+    "#A13F58",
+    "#F3A740"
+  ],
+  "original_ratio": [
+    0.5932,
+    0.3041,
+    0.1027
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    111,
+    7,
+    1037,
+    485
+  ],
+  "slots": [
+    {
+      "slot": "a",
+      "text": "这也",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 151.0,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 9.13,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -9.0,
+      "center_px": [
+        278.0,
+        202.5
+      ],
+      "bbox_px": [
+        123,
+        111,
+        433,
+        294
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "b",
+      "text": "太",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 241.0,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 10.66,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 7.0,
+      "center_px": [
+        552.5,
+        332.0
+      ],
+      "bbox_px": [
+        426,
+        204,
+        679,
+        460
+      ],
+      "outer_effects": [
+        {
+          "stroke": null,
+          "width": 0,
+          "transform": "translate(4.26 6.09)"
+        }
+      ],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "c",
+      "text": "香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 237.0,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 10.66,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -7.0,
+      "center_px": [
+        800.0,
+        294.5
+      ],
+      "bbox_px": [
+        679,
+        168,
+        921,
+        421
+      ],
+      "outer_effects": [
+        {
+          "stroke": null,
+          "width": 0,
+          "transform": "translate(4.26 6.09)"
+        }
+      ],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0003.svg",
+    "png": "decor/FLOWER_0003.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0003.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0166",
+  "name": "夏日微风",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "主视觉横排",
+  "effect": "复古实心",
+  "palette": [
+    "#E7F6FF",
+    "#36558D",
+    "#73C6DE"
+  ],
+  "original_ratio": [
+    0.5954,
+    0.3034,
+    0.1012
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    62,
+    70,
+    1173,
+    481
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "夏日微风",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#E7F6FF",
+      "stroke": "#36558D",
+      "stroke_px": 7.88,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        605.5,
+        295.5
+      ],
+      "bbox_px": [
+        188,
+        189,
+        1023,
+        402
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#36558D",
+          "width": 10.64,
+          "transform": "translate(7.65 8.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0166.svg",
+    "png": "decor/FLOWER_0166.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0166.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0348",
+  "name": "鲜汤滚滚",
+  "category": "汤羹炖煮",
+  "semantic_use": "汤、水煮、炖菜、暖胃",
+  "layout": "大字跨列小字收尾",
+  "effect": "实心描边",
+  "palette": [
+    "#F6E6C5",
+    "#6C5138",
+    "#C69259"
+  ],
+  "original_ratio": [
+    0.5878,
+    0.3081,
+    0.1041
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    100,
+    118,
+    1111,
+    548
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "鲜汤",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 7.34,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        490.5,
+        280.5
+      ],
+      "bbox_px": [
+        248,
+        162,
+        733,
+        399
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "滚滚",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 108.03,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 3.25,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        923.5,
+        431.5
+      ],
+      "bbox_px": [
+        816,
+        379,
+        1031,
+        484
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0348.svg",
+    "png": "decor/FLOWER_0348.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0348.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

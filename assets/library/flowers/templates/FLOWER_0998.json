@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0998",
+  "name": "今天很开心",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "双层居中",
+  "effect": "错层投影",
+  "palette": [
+    "#F0E9F5",
+    "#574A76"
+  ],
+  "original_ratio": [
+    0.6954,
+    0.3046
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    330,
+    45,
+    1016,
+    565
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "今天",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 167.21,
+      "font_weight": 700,
+      "fill": "#F0E9F5",
+      "stroke": "#574A76",
+      "stroke_px": 5.2,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        604.0,
+        189.5
+      ],
+      "bbox_px": [
+        434,
+        103,
+        774,
+        276
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#574A76",
+          "width": 7.02,
+          "transform": "translate(6.19 7.11)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "很开心",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 178.48,
+      "font_weight": 700,
+      "fill": "#F0E9F5",
+      "stroke": "#574A76",
+      "stroke_px": 5.55,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        603.5,
+        385.0
+      ],
+      "bbox_px": [
+        333,
+        294,
+        874,
+        476
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#574A76",
+          "width": 7.49,
+          "transform": "translate(6.60 7.59)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0998.svg",
+    "png": "decor/FLOWER_0998.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0998.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

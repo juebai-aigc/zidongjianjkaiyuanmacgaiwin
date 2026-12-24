@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0220",
+  "name": "满口果香",
+  "category": "水果果香",
+  "semantic_use": "水果、果汁、果味",
+  "layout": "对比大小双轴",
+  "effect": "轻量描边",
+  "palette": [
+    "#FCE8D0",
+    "#963A4A",
+    "#EAB856"
+  ],
+  "original_ratio": [
+    0.5864,
+    0.31,
+    0.1036
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    111,
+    136,
+    1089,
+    492
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "满口",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 202.91,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 9.25,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        374.5,
+        282.5
+      ],
+      "bbox_px": [
+        177,
+        180,
+        572,
+        385
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "果香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 133.58,
+      "font_weight": 700,
+      "fill": "#FCE8D0",
+      "stroke": "#963A4A",
+      "stroke_px": 6.09,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        898.5,
+        352.5
+      ],
+      "bbox_px": [
+        763,
+        281,
+        1034,
+        424
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0220.svg",
+    "png": "decor/FLOWER_0220.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0220.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

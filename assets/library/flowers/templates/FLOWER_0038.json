@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0038",
+  "name": "越嚼越香",
+  "category": "爆汁肉食",
+  "semantic_use": "爆汁、鲜嫩、肉类、切面",
+  "layout": "主副文字上下比例",
+  "effect": "错层投影",
+  "palette": [
+    "#FFF0CF",
+    "#70271F",
+    "#F06C33"
+  ],
+  "original_ratio": [
+    0.5931,
+    0.3062,
+    0.1008
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    37,
+    74,
+    1166,
+    512
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "越嚼",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 229.21,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 9.54,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.0,
+        201.5
+      ],
+      "bbox_px": [
+        369,
+        82,
+        835,
+        321
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 12.88,
+          "transform": "translate(8.48 9.75)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "越香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.88,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 3.95,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.5,
+        419.5
+      ],
+      "bbox_px": [
+        504,
+        371,
+        699,
+        468
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 5.33,
+          "transform": "translate(3.51 4.04)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0038.svg",
+    "png": "decor/FLOWER_0038.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0038.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

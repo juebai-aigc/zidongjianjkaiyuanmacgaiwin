@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0636",
+  "name": "片刻出锅",
+  "category": "制作过程",
+  "semantic_use": "工序、现做、烹饪、手作",
+  "layout": "竖列与横排组合",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F8E3BB",
+    "#694A3C",
+    "#D49756"
+  ],
+  "original_ratio": [
+    0.5872,
+    0.3092,
+    0.1036
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    84,
+    80,
+    1113,
+    533
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "片刻",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 162.31,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F8E3BB",
+      "stroke_px": 6.49,
+      "hollow": true,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        297.5,
+        310.5
+      ],
+      "bbox_px": [
+        217,
+        147,
+        378,
+        474
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#694A3C",
+          "width": 11.97,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "出锅",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 206.67,
+      "font_weight": 700,
+      "fill": "#F8E3BB",
+      "stroke": "#694A3C",
+      "stroke_px": 6.97,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        723.0,
+        298.0
+      ],
+      "bbox_px": [
+        527,
+        197,
+        919,
+        399
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0636.svg",
+    "png": "decor/FLOWER_0636.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0636.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

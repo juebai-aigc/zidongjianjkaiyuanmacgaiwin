@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0541",
+  "name": "跟着路标",
+  "category": "位置导航",
+  "semantic_use": "地点、进店、街道、导航",
+  "layout": "双字簇偏移",
+  "effect": "轻量描边",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5924,
+    0.3046,
+    0.1029
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    165,
+    86,
+    1125,
+    556
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "跟着",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 180.53,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 5.31,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        340.5,
+        253.0
+      ],
+      "bbox_px": [
+        165,
+        159,
+        516,
+        347
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "路标",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 164.86,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 4.85,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        855.0,
+        359.0
+      ],
+      "bbox_px": [
+        690,
+        275,
+        1020,
+        443
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0541.svg",
+    "png": "decor/FLOWER_0541.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0541.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

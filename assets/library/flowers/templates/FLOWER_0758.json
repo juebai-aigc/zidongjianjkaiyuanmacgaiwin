@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0758",
+  "name": "随口聊聊",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "大字主角右侧小字",
+  "effect": "错层投影",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E"
+  ],
+  "original_ratio": [
+    0.6882,
+    0.3118
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    133,
+    111,
+    1132,
+    549
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "随口",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 255.29,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 4.63,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        372.5,
+        300.0
+      ],
+      "bbox_px": [
+        133,
+        175,
+        612,
+        425
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 6.25,
+          "transform": "translate(9.45 10.86)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "聊聊",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 139.03,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 2.52,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        880.0,
+        310.0
+      ],
+      "bbox_px": [
+        741,
+        242,
+        1019,
+        378
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 3.4,
+          "transform": "translate(5.14 5.92)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0758.svg",
+    "png": "decor/FLOWER_0758.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0758.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

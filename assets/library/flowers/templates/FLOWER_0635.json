@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0635",
+  "name": "制作实拍",
+  "category": "制作过程",
+  "semantic_use": "工序、现做、烹饪、手作",
+  "layout": "横排大字下划",
+  "effect": "复古实心",
+  "palette": [
+    "#FFEBCB",
+    "#A84935"
+  ],
+  "original_ratio": [
+    0.6928,
+    0.3072
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    194,
+    30,
+    1081,
+    517
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "制作实拍",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 203.412,
+      "font_weight": 700,
+      "fill": "#FFEBCB",
+      "stroke": "#A84935",
+      "stroke_px": 6.385,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        598.5,
+        276.0
+      ],
+      "bbox_px": [
+        194,
+        171,
+        1003,
+        381
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A84935",
+          "width": 8.6204,
+          "transform": "translate(8.18 9.41)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0635.svg",
+    "png": "decor/FLOWER_0635.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0635.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

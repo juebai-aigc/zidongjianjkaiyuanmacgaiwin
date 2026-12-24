@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0838",
+  "name": "一桌满足",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "纵向单列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FFF2E0",
+    "#886052"
+  ],
+  "original_ratio": [
+    0.689,
+    0.311
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    84,
+    55,
+    653,
+    516
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一桌满足",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 2.52,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.0,
+        326.0
+      ],
+      "bbox_px": [
+        551,
+        144,
+        653,
+        508
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 3.4,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0838.svg",
+    "png": "decor/FLOWER_0838.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0838.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

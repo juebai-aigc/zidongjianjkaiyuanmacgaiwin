@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0520",
+  "name": "以门店为准",
+  "category": "优惠套餐",
+  "semantic_use": "优惠、团购、套餐、活动",
+  "layout": "对角小字与居中主字",
+  "effect": "实心描边",
+  "palette": [
+    "#FFF2CF",
+    "#963B2E",
+    "#F4B752"
+  ],
+  "original_ratio": [
+    0.5874,
+    0.3084,
+    0.1043
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    230,
+    67,
+    1149,
+    508
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "以",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 94.69,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 4.3,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        275.5,
+        148.0
+      ],
+      "bbox_px": [
+        230,
+        102,
+        321,
+        194
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "门店为准",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "#FFF2CF",
+      "stroke": "#963B2E",
+      "stroke_px": 7.54,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        655.5,
+        339.5
+      ],
+      "bbox_px": [
+        327,
+        243,
+        984,
+        436
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0520.svg",
+    "png": "decor/FLOWER_0520.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0520.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0833",
+  "name": "一起慢慢吃",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "舞台上下反差",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FFF2E0",
+    "#A13F58"
+  ],
+  "original_ratio": [
+    0.6946,
+    0.3054
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    268,
+    95,
+    1114,
+    531
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一起",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF2E0",
+      "stroke_px": 4.88,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        581.0,
+        172.5
+      ],
+      "bbox_px": [
+        458,
+        110,
+        704,
+        235
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 8.98,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "慢慢吃",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 7.43,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        357.0
+      ],
+      "bbox_px": [
+        268,
+        249,
+        932,
+        465
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0833.svg",
+    "png": "decor/FLOWER_0833.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0833.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,186 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0004",
+  "name": "鲜切现做",
+  "category": "制作过程",
+  "semantic_use": "制作、鲜切（需事实支持）",
+  "layout": "鲜食标记｜日系菜单",
+  "effect": "实心",
+  "palette": [
+    "#FDF4CF",
+    "#286253"
+  ],
+  "original_ratio": [
+    0.702,
+    0.298
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    170,
+    64,
+    1049,
+    467
+  ],
+  "slots": [
+    {
+      "slot": "a",
+      "text": "鲜",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 282.0,
+      "font_weight": 700,
+      "fill": "#FDF4CF",
+      "stroke": "#286253",
+      "stroke_px": 7.92,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        330.0,
+        293.0
+      ],
+      "bbox_px": [
+        192,
+        156,
+        468,
+        430
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "b",
+      "text": "切",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 245.0,
+      "font_weight": 700,
+      "fill": "#FDF4CF",
+      "stroke": "#286253",
+      "stroke_px": 6.34,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        589.0,
+        306.5
+      ],
+      "bbox_px": [
+        472,
+        193,
+        706,
+        420
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "c",
+      "text": "现",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 108.0,
+      "font_weight": 700,
+      "fill": "#FDF4CF",
+      "stroke": "#286253",
+      "stroke_px": 2.64,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        842.5,
+        204.5
+      ],
+      "bbox_px": [
+        790,
+        155,
+        895,
+        254
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "d",
+      "text": "做",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 108.0,
+      "font_weight": 700,
+      "fill": "#FDF4CF",
+      "stroke": "#286253",
+      "stroke_px": 2.64,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        842.0,
+        324.0
+      ],
+      "bbox_px": [
+        789,
+        272,
+        895,
+        376
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0004.svg",
+    "png": "decor/FLOWER_0004.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0004.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

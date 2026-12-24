@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0574",
+  "name": "一隅小店",
+  "category": "门头空间",
+  "semantic_use": "环境、室内、店铺、装修",
+  "layout": "对比大小双轴",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F2E8D1",
+    "#60513F"
+  ],
+  "original_ratio": [
+    0.6866,
+    0.3134
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    95,
+    66,
+    1094,
+    532
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一隅",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 202.91,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F2E8D1",
+      "stroke_px": 8.12,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        381.5,
+        271.5
+      ],
+      "bbox_px": [
+        178,
+        166,
+        585,
+        377
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#60513F",
+          "width": 11.87,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "小店",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 133.58,
+      "font_weight": 700,
+      "fill": "#F2E8D1",
+      "stroke": "#60513F",
+      "stroke_px": 2.47,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        900.5,
+        351.5
+      ],
+      "bbox_px": [
+        767,
+        282,
+        1034,
+        421
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0574.svg",
+    "png": "decor/FLOWER_0574.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0574.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

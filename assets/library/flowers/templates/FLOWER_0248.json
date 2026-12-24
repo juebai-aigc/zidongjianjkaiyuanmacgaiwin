@@ -1,0 +1,81 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0248",
+  "name": "咖啡漫游",
+  "category": "咖啡茶饮",
+  "semantic_use": "咖啡、茶饮、杯子、下午茶",
+  "layout": "纵向单列",
+  "effect": "实心描边",
+  "palette": [
+    "#F4E5C8",
+    "#314E40"
+  ],
+  "original_ratio": [
+    0.6933,
+    0.3067
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    108,
+    53,
+    1050,
+    503
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "咖啡漫游",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 400,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 1.406,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.5,
+        305.5
+      ],
+      "bbox_px": [
+        553,
+        108,
+        648,
+        503
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0248.svg",
+    "png": "decor/FLOWER_0248.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0248.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

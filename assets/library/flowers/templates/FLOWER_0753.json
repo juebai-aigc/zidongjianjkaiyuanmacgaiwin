@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0753",
+  "name": "先看分量",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "横排大字下划",
+  "effect": "双线描边",
+  "palette": [
+    "#F7F0E0",
+    "#40526C"
+  ],
+  "original_ratio": [
+    0.6923,
+    0.3077
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    95,
+    115,
+    1102,
+    547
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "先看分量",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 700,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 4.01,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.0,
+        268.5
+      ],
+      "bbox_px": [
+        161,
+        161,
+        1037,
+        376
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 5.42,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0753.svg",
+    "png": "decor/FLOWER_0753.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0753.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

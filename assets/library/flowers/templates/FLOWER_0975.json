@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0975",
+  "name": "你喜欢哪道",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "大字跨列小字收尾",
+  "effect": "复古实心",
+  "palette": [
+    "#FDE8D0",
+    "#65427C"
+  ],
+  "original_ratio": [
+    0.6941,
+    0.3059
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    77,
+    63,
+    1052,
+    541
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "你喜欢哪",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 175.51,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 5.48,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        491.5,
+        287.5
+      ],
+      "bbox_px": [
+        138,
+        198,
+        845,
+        377
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 7.4,
+          "transform": "translate(6.49 7.47)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "道",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 108.03,
+      "font_weight": 700,
+      "fill": "#FDE8D0",
+      "stroke": "#65427C",
+      "stroke_px": 3.37,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        925.0,
+        434.0
+      ],
+      "bbox_px": [
+        870,
+        378,
+        980,
+        490
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#65427C",
+          "width": 4.55,
+          "transform": "translate(4.00 4.60)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0975.svg",
+    "png": "decor/FLOWER_0975.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0975.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

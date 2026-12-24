@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0787",
+  "name": "今日寻味",
+  "category": "开场钩子",
+  "semantic_use": "探店开场、悬念、镜头入口",
+  "layout": "双字簇偏移",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FFF0CF",
+    "#70271F"
+  ],
+  "original_ratio": [
+    0.6903,
+    0.3097
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    194,
+    51,
+    985,
+    585
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "今日",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 166.088,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FFF0CF",
+      "stroke_px": 6.642,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -3.0,
+      "center_px": [
+        353.0,
+        261.0
+      ],
+      "bbox_px": [
+        194,
+        177,
+        512,
+        345
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#70271F",
+          "width": 10.304,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "寻味",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 151.671,
+      "font_weight": 700,
+      "fill": "#FFF0CF",
+      "stroke": "#70271F",
+      "stroke_px": 3.349,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        838.5,
+        357.5
+      ],
+      "bbox_px": [
+        692,
+        282,
+        985,
+        433
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0787.svg",
+    "png": "decor/FLOWER_0787.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0787.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

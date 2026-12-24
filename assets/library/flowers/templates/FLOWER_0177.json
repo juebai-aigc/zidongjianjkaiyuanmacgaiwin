@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0177",
+  "name": "冰爽到位",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "突出末字",
+  "effect": "轻量描边",
+  "palette": [
+    "#C9F7F5",
+    "#22516F"
+  ],
+  "original_ratio": [
+    0.6914,
+    0.3086
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    73,
+    77,
+    1108,
+    453
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "冰爽",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 181.3,
+      "font_weight": 700,
+      "fill": "#C9F7F5",
+      "stroke": "#22516F",
+      "stroke_px": 6.45,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        475.0,
+        303.0
+      ],
+      "bbox_px": [
+        296,
+        214,
+        654,
+        392
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "到位",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 147.71,
+      "font_weight": 700,
+      "fill": "#C9F7F5",
+      "stroke": "#22516F",
+      "stroke_px": 5.25,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 7.0,
+      "center_px": [
+        928.5,
+        305.5
+      ],
+      "bbox_px": [
+        783,
+        224,
+        1074,
+        387
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0177.svg",
+    "png": "decor/FLOWER_0177.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0177.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

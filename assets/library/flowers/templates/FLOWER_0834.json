@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0834",
+  "name": "边吃边聊",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "横排大字下划",
+  "effect": "双线描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.591,
+    0.3086,
+    0.1005
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    154,
+    47,
+    1095,
+    481
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "边吃边聊",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 8.19,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        594.5,
+        270.5
+      ],
+      "bbox_px": [
+        154,
+        160,
+        1035,
+        381
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 11.06,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0834.svg",
+    "png": "decor/FLOWER_0834.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0834.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

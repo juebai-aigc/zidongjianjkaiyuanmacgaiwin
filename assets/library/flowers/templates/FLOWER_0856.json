@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0856",
+  "name": "夜里寻味",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "弧势字块",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FBE8C8",
+    "#A53C67",
+    "#DF86B6"
+  ],
+  "original_ratio": [
+    0.5869,
+    0.3074,
+    0.1057
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    148,
+    22,
+    1133,
+    564
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "夜里",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 166.17,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FBE8C8",
+      "stroke_px": 6.65,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 9.0,
+      "center_px": [
+        323.0,
+        343.5
+      ],
+      "bbox_px": [
+        159,
+        244,
+        487,
+        443
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A53C67",
+          "width": 10.66,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "寻味",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 190.23,
+      "font_weight": 700,
+      "fill": "#FBE8C8",
+      "stroke": "#A53C67",
+      "stroke_px": 4.6,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -10.0,
+      "center_px": [
+        822.5,
+        237.5
+      ],
+      "bbox_px": [
+        635,
+        131,
+        1010,
+        344
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0856.svg",
+    "png": "decor/FLOWER_0856.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0856.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

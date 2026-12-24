@@ -1,0 +1,83 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0952",
+  "name": "镜头里的味道",
+  "category": "菜品特写",
+  "semantic_use": "特写、视觉、镜头、摆盘",
+  "layout": "横排大字下划",
+  "effect": "实心描边",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.587,
+    0.3073,
+    0.1058
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    70,
+    102,
+    1041,
+    587
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "镜头里的味道",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 147.4,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 4.54,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        272.0
+      ],
+      "bbox_px": [
+        159,
+        200,
+        1041,
+        344
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0952.svg",
+    "png": "decor/FLOWER_0952.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0952.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

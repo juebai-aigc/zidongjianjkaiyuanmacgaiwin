@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0809",
+  "name": "一会再见",
+  "category": "转场章节",
+  "semantic_use": "转场、章节、节奏、段落",
+  "layout": "文字斜向并列",
+  "effect": "实心描边",
+  "palette": [
+    "#FBF2D7",
+    "#3A6470"
+  ],
+  "original_ratio": [
+    0.688,
+    0.312
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    159,
+    19,
+    1041,
+    581
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一会",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 194.89,
+      "font_weight": 700,
+      "fill": "#FBF2D7",
+      "stroke": "#3A6470",
+      "stroke_px": 8.5,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        353.0,
+        323.5
+      ],
+      "bbox_px": [
+        159,
+        225,
+        547,
+        422
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "再见",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 193.66,
+      "font_weight": 700,
+      "fill": "#FBF2D7",
+      "stroke": "#3A6470",
+      "stroke_px": 8.45,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        849.0,
+        256.0
+      ],
+      "bbox_px": [
+        657,
+        151,
+        1041,
+        361
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0809.svg",
+    "png": "decor/FLOWER_0809.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0809.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

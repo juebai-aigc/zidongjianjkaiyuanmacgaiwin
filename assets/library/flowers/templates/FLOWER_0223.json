@@ -1,0 +1,116 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0223",
+  "name": "一杯慢饮",
+  "category": "咖啡茶饮",
+  "semantic_use": "咖啡、茶饮、杯子、下午茶",
+  "layout": "双层居中",
+  "effect": "轻量描边",
+  "palette": [
+    "#F6E6C5",
+    "#6C5138"
+  ],
+  "original_ratio": [
+    0.6895,
+    0.3105
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    330,
+    45,
+    1091,
+    544
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一杯",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 167.21,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 3.55,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        601.0,
+        186.5
+      ],
+      "bbox_px": [
+        437,
+        106,
+        765,
+        267
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "慢饮",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 178.48,
+      "font_weight": 700,
+      "fill": "#F6E6C5",
+      "stroke": "#6C5138",
+      "stroke_px": 3.78,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        599.5,
+        379.5
+      ],
+      "bbox_px": [
+        423,
+        294,
+        776,
+        465
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0223.svg",
+    "png": "decor/FLOWER_0223.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0223.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

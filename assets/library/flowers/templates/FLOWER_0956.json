@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0956",
+  "name": "盘中风景",
+  "category": "菜品特写",
+  "semantic_use": "特写、视觉、镜头、摆盘",
+  "layout": "纵向单列",
+  "effect": "复古实心",
+  "palette": [
+    "#F8F4E1",
+    "#264E55"
+  ],
+  "original_ratio": [
+    0.6925,
+    0.3075
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    80,
+    58,
+    1104,
+    507
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "盘中风景",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 400,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 1.374,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.5,
+        306.5
+      ],
+      "bbox_px": [
+        553,
+        106,
+        652,
+        507
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#264E55",
+          "width": 1.8551683366409204,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0956.svg",
+    "png": "decor/FLOWER_0956.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0956.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

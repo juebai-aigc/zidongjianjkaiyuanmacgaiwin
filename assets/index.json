@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "file": "LongCang-Regular.ttf",
+      "family": "Long Cang",
+      "ok": true,
+      "probe_width": 391.5,
+      "size_mb": 4.9
+    },
+    {
+      "file": "MaShanZheng-Regular.ttf",
+      "family": "Ma Shan Zheng",
+      "ok": true,
+      "probe_width": 388.2,
+      "size_mb": 5.6
+    },
+    {
+      "file": "ZCOOLKuaiLe-Regular.ttf",
+      "family": "ZCOOL KuaiLe",
+      "ok": true,
+      "probe_width": 361.1,
+      "size_mb": 1.4
+    },
+    {
+      "file": "ZCOOLQingKeHuangYou-Regular.ttf",
+      "family": "ZCOOL QingKe HuangYou",
+      "ok": true,
+      "probe_width": 294.6,
+      "size_mb": 7.9
+    },
+    {
+      "file": "ZCOOLXiaoWei-Regular.ttf",
+      "family": "?????",
+      "ok": true,
+      "probe_width": 384.8,
+      "size_mb": 6.0
+    }
+  ],
+  "stickers": {
+    "arrow": {
+      "count": 5,
+      "files": [
+        "弯箭头.png",
+        "箭上.png",
+        "箭下.png",
+        "箭右.png",
+        "箭左.png"
+      ]
+    },
+    "emotion": {
+      "count": 30,
+      "files": [
+        "发财.png",
+        "喇叭.png",
+        "奖牌.png",
+        "好吃.png",
+        "庆祝.png",
+        "彩带.png",
+        "微笑.png",
+        "惊讶.png",
+        "感叹.png",
+        "撒花.png",
+        "星.png",
+        "流汗.png",
+        "满赞.png",
+        "火.png",
+        "爆炸.png",
+        "爱了.png",
+        "爱心.png",
+        "疑问.png",
+        "皇冠.png",
+        "看一眼.png",
+        "胜利.png",
+        "酷.png",
+        "钞票.png",
+        "钱.png",
+        "铃铛.png",
+        "闪.png",
+        "闹钟.png",
+        "震惊.png",
+        "震惊2.png",
+        "馋.png"
+      ]
+    },
+    "food": {
+      "count": 30,
+      "files": [
+        "串.png",
+        "啤酒.png",
+        "土豆.png",
+        "排骨.png",
+        "汤.png",
+        "汤圆.png",
+        "火锅.png",
+        "牛.png",
+        "猪.png",
+        "玉米.png",
+        "盘子.png",
+        "筷子.png",
+        "米饭.png",
+        "红薯.png",
+        "肉.png",
+        "胡萝卜.png",
+        "菜刀.png",
+        "蘑菇.png",
+        "虾.png",
+        "蛋.png",
+        "蟹.png",
+        "辣椒.png",
+        "锅.png",
+        "青菜.png",
+        "面条.png",
+        "饮料.png",
+        "饺子.png",
+        "鱼.png",
+        "鸡.png",
+        "鸡腿.png"
+      ]
+    },
+    "gesture": {
+      "count": 15,
+      "files": [
+        "OK.png",
+        "举手.png",
+        "倒赞.png",
+        "写.png",
+        "加油.png",
+        "打call.png",
+        "招手.png",
+        "指上.png",
+        "指下.png",
+        "指右.png",
+        "指左.png",
+        "握手.png",
+        "比耶.png",
+        "点赞.png",
+        "鼓掌.png"
+      ]
+    },
+    "label": {
+      "count": 5,
+      "files": [
+        "标签橙.png",
+        "标签红.png",
+        "标签绿.png",
+        "标签蓝.png",
+        "标签黄.png"
+      ]
+    },
+    "place": {
+      "count": 10,
+      "files": [
+        "喷雾.png",
+        "太阳.png",
+        "定位.png",
+        "店铺.png",
+        "房子.png",
+        "时钟.png",
+        "水.png",
+        "火苗.png",
+        "路上.png",
+        "闪电.png"
+      ]
+    }
+  },
+  "decorations": [
+    "arrow_520.png",
+    "box_520.png",
+    "cloud_420.png",
+    "line_520.png",
+    "ring_460.png",
+    "sparkle_300.png"
+  ],
+  "flower_styles": [
+    "price",
+    "category",
+    "food",
+    "emotion"
+  ],
+  "usage": {
+    "price": "花字 price 模板 + sparkle/line 装饰 + 钱币贴纸",
+    "category": "花字 category 模板 + ring 虚线圈 + 点赞手势",
+    "food": "花字 food 模板 + cloud 云朵 + 食材 emoji",
+    "emotion": "花字 emotion 模板 + sparkle 星芒"
+  }
+}

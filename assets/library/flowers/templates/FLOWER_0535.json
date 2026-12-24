@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0535",
+  "name": "顺路来看看",
+  "category": "位置导航",
+  "semantic_use": "地点、进店、街道、导航",
+  "layout": "左上右下错层",
+  "effect": "镂空线字",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E"
+  ],
+  "original_ratio": [
+    0.6896,
+    0.3104
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    74,
+    118,
+    1098,
+    522
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "顺路",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 147.95,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F2E8D6",
+      "stroke_px": 5.92,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        367.0,
+        201.5
+      ],
+      "bbox_px": [
+        220,
+        118,
+        514,
+        285
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 8.77,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "来看看",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 161.38,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F2E8D6",
+      "stroke_px": 6.46,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        778.0,
+        377.0
+      ],
+      "bbox_px": [
+        533,
+        284,
+        1023,
+        470
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 9.57,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0535.svg",
+    "png": "decor/FLOWER_0535.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0535.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

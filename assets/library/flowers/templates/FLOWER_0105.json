@@ -1,0 +1,124 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0105",
+  "name": "热辣滚烫",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "双层居中",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#FEEDCC",
+    "#9D3029",
+    "#E7A03C"
+  ],
+  "original_ratio": [
+    0.5867,
+    0.3095,
+    0.1039
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    352,
+    32,
+    1089,
+    580
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "热辣",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 167.21,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#FEEDCC",
+      "stroke_px": 6.69,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.0,
+        185.5
+      ],
+      "bbox_px": [
+        433,
+        100,
+        771,
+        271
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D3029",
+          "width": 11.61,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "滚烫",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 178.48,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 5.26,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        379.0
+      ],
+      "bbox_px": [
+        424,
+        292,
+        776,
+        466
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0105.svg",
+    "png": "decor/FLOWER_0105.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0105.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0931",
+  "name": "小小快乐",
+  "category": "生活治愈",
+  "semantic_use": "治愈、慢生活、日常、放松",
+  "layout": "大字跨列小字收尾",
+  "effect": "双线描边",
+  "palette": [
+    "#FFF2E0",
+    "#886052",
+    "#E8B3A2"
+  ],
+  "original_ratio": [
+    0.5923,
+    0.3057,
+    0.102
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    70,
+    52,
+    1052,
+    560
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "小小",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 4.9,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        487.5,
+        282.0
+      ],
+      "bbox_px": [
+        248,
+        166,
+        727,
+        398
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 6.61,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "快乐",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 108.03,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#886052",
+      "stroke_px": 2.17,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        922.0,
+        431.5
+      ],
+      "bbox_px": [
+        816,
+        379,
+        1028,
+        484
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#886052",
+          "width": 2.92,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0931.svg",
+    "png": "decor/FLOWER_0931.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0931.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

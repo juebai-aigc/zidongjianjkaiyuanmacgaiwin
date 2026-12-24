@@ -1,0 +1,87 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0373",
+  "name": "一口烤香",
+  "category": "烧烤烟火",
+  "semantic_use": "烧烤、串串、碳火、夜摊",
+  "layout": "纵向单列",
+  "effect": "双线描边",
+  "palette": [
+    "#FFF3D7",
+    "#603648"
+  ],
+  "original_ratio": [
+    0.6946,
+    0.3054
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    95,
+    65,
+    650,
+    520
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "一口烤香",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#FFF3D7",
+      "stroke": "#603648",
+      "stroke_px": 2.24,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        600.0,
+        324.0
+      ],
+      "bbox_px": [
+        550,
+        144,
+        650,
+        504
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#603648",
+          "width": 3.03,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0373.svg",
+    "png": "decor/FLOWER_0373.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0373.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

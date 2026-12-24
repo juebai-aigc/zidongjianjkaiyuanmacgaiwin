@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0236",
+  "name": "微苦回甘",
+  "category": "咖啡茶饮",
+  "semantic_use": "咖啡、茶饮、杯子、下午茶",
+  "layout": "左上右下错层",
+  "effect": "复古实心",
+  "palette": [
+    "#F4E5C8",
+    "#314E40",
+    "#B5A063"
+  ],
+  "original_ratio": [
+    0.5901,
+    0.2982,
+    0.1118
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    85,
+    57,
+    961,
+    517
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "微苦",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 147.95,
+      "font_weight": 400,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 2.593,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        365.5,
+        203.5
+      ],
+      "bbox_px": [
+        219,
+        122,
+        512,
+        285
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#314E40",
+          "width": 3.494300849995113,
+          "transform": "translate(5.47 6.30)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "回甘",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 177.55,
+      "font_weight": 400,
+      "fill": "#F4E5C8",
+      "stroke": "#314E40",
+      "stroke_px": 3.104,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        788.5,
+        380.5
+      ],
+      "bbox_px": [
+        616,
+        288,
+        961,
+        473
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#314E40",
+          "width": 4.1951634846646195,
+          "transform": "translate(6.57 7.55)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0236.svg",
+    "png": "decor/FLOWER_0236.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0236.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

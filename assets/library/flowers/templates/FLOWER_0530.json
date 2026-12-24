@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0530",
+  "name": "路线参考",
+  "category": "位置导航",
+  "semantic_use": "地点、进店、街道、导航",
+  "layout": "窄纵横向右偏",
+  "effect": "复古实心",
+  "palette": [
+    "#F7F0E0",
+    "#40526C"
+  ],
+  "original_ratio": [
+    0.6934,
+    0.3066
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    179,
+    23,
+    1022,
+    578
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "路线",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 225.45,
+      "font_weight": 400,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 3.6,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        404.5,
+        296.5
+      ],
+      "bbox_px": [
+        179,
+        186,
+        630,
+        407
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 4.86,
+          "transform": "translate(8.34 9.59)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "参考",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 135.99,
+      "font_weight": 400,
+      "fill": "#F7F0E0",
+      "stroke": "#40526C",
+      "stroke_px": 2.17,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        905.0,
+        303.5
+      ],
+      "bbox_px": [
+        837,
+        169,
+        973,
+        438
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#40526C",
+          "width": 2.93,
+          "transform": "translate(5.03 5.79)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0530.svg",
+    "png": "decor/FLOWER_0530.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0530.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

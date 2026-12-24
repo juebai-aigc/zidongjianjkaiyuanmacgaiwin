@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0145",
+  "name": "甜到心里",
+  "category": "甜品奶油",
+  "semantic_use": "甜品、蛋糕、软糯、奶香",
+  "layout": "文字斜向并列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FFF2E0",
+    "#A13F58",
+    "#F3A740"
+  ],
+  "original_ratio": [
+    0.588,
+    0.3123,
+    0.0997
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    193,
+    40,
+    1053,
+    594
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "甜到",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 179.299,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 6.918,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        374.0,
+        317.5
+      ],
+      "bbox_px": [
+        193,
+        216,
+        555,
+        419
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 9.3472,
+          "transform": "translate(7.21 8.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "心里",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 178.167,
+      "font_weight": 700,
+      "fill": "#FFF2E0",
+      "stroke": "#A13F58",
+      "stroke_px": 6.882,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        836.5,
+        259.0
+      ],
+      "bbox_px": [
+        657,
+        162,
+        1016,
+        356
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#A13F58",
+          "width": 9.2828,
+          "transform": "translate(7.17 8.24)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0145.svg",
+    "png": "decor/FLOWER_0145.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0145.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0950",
+  "name": "菜品近景",
+  "category": "菜品特写",
+  "semantic_use": "特写、视觉、镜头、摆盘",
+  "layout": "偏心单行",
+  "effect": "双线描边",
+  "palette": [
+    "#F8F4E1",
+    "#264E55",
+    "#C5A763"
+  ],
+  "original_ratio": [
+    0.5944,
+    0.3043,
+    0.1013
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    72,
+    83,
+    1080,
+    461
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "菜品近景",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 400,
+      "fill": "#F8F4E1",
+      "stroke": "#264E55",
+      "stroke_px": 1.886,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        660.5,
+        311.5
+      ],
+      "bbox_px": [
+        323,
+        213,
+        998,
+        410
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#264E55",
+          "width": 2.546607047475649,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0950.svg",
+    "png": "decor/FLOWER_0950.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0950.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

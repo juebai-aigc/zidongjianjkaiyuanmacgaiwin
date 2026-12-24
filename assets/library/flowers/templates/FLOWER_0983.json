@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0983",
+  "name": "这次打卡完毕",
+  "category": "结束互动",
+  "semantic_use": "收尾、互动、收藏、评论",
+  "layout": "突出首字",
+  "effect": "复古实心",
+  "palette": [
+    "#F0E9F5",
+    "#574A76"
+  ],
+  "original_ratio": [
+    0.6885,
+    0.3115
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    74,
+    120,
+    1082,
+    585
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "这",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.56,
+      "font_weight": 700,
+      "fill": "#F0E9F5",
+      "stroke": "#574A76",
+      "stroke_px": 5.96,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -6.0,
+      "center_px": [
+        270.0,
+        308.0
+      ],
+      "bbox_px": [
+        152,
+        190,
+        388,
+        426
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#574A76",
+          "width": 8.05,
+          "transform": "translate(8.20 9.43)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "次打卡完毕",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 117.62,
+      "font_weight": 700,
+      "fill": "#F0E9F5",
+      "stroke": "#574A76",
+      "stroke_px": 3.17,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        729.0,
+        308.0
+      ],
+      "bbox_px": [
+        435,
+        247,
+        1023,
+        369
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#574A76",
+          "width": 4.27,
+          "transform": "translate(4.35 5.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0983.svg",
+    "png": "decor/FLOWER_0983.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0983.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

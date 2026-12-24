@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0846",
+  "name": "跟朋友吃",
+  "category": "饮食社交",
+  "semantic_use": "朋友、聚餐、约会、分享",
+  "layout": "文字斜向并列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.595,
+    0.3048,
+    0.1002
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    109,
+    78,
+    1129,
+    560
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "跟朋",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 194.89,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.77,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        353.0,
+        319.0
+      ],
+      "bbox_px": [
+        153,
+        208,
+        553,
+        430
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 7.79,
+          "transform": "translate(7.21 8.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "友吃",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 193.66,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 5.73,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        855.0,
+        258.0
+      ],
+      "bbox_px": [
+        656,
+        149,
+        1054,
+        367
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 7.74,
+          "transform": "translate(7.17 8.24)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0846.svg",
+    "png": "decor/FLOWER_0846.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0846.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

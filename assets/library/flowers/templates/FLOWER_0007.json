@@ -1,0 +1,153 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0007",
+  "name": "软糯拉丝",
+  "category": "甜品奶油",
+  "semantic_use": "软糯、拉丝、甜品",
+  "layout": "奶油曲线｜甜品俏皮",
+  "effect": "实心",
+  "palette": [
+    "#FFF1DD",
+    "#835247",
+    "#DB8DA0"
+  ],
+  "original_ratio": [
+    0.5956,
+    0.3022,
+    0.1022
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    146,
+    68,
+    1036,
+    497
+  ],
+  "slots": [
+    {
+      "slot": "a",
+      "text": "软糯",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 210.0,
+      "font_weight": 700,
+      "fill": "#FFF1DD",
+      "stroke": "#835247",
+      "stroke_px": 10.07,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        356.5,
+        204.0
+      ],
+      "bbox_px": [
+        146,
+        90,
+        567,
+        318
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "b",
+      "text": "拉",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 222.0,
+      "font_weight": 700,
+      "fill": "#FFF1DD",
+      "stroke": "#835247",
+      "stroke_px": 11.75,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 3.0,
+      "center_px": [
+        709.0,
+        315.0
+      ],
+      "bbox_px": [
+        599,
+        205,
+        819,
+        425
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "c",
+      "text": "丝",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 204.0,
+      "font_weight": 700,
+      "fill": "#FFF1DD",
+      "stroke": "#835247",
+      "stroke_px": 10.07,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 10.0,
+      "center_px": [
+        908.0,
+        369.0
+      ],
+      "bbox_px": [
+        800,
+        262,
+        1016,
+        476
+      ],
+      "outer_effects": [],
+      "skew_x": 0.0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0007.svg",
+    "png": "decor/FLOWER_0007.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0007.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

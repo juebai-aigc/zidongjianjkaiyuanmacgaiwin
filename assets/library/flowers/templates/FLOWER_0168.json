@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0168",
+  "name": "冰凉入喉",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "偏心单行",
+  "effect": "双线描边",
+  "palette": [
+    "#C9F7F5",
+    "#22516F",
+    "#48C4C9"
+  ],
+  "original_ratio": [
+    0.5882,
+    0.308,
+    0.1038
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    75,
+    77,
+    1116,
+    456
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "冰凉入喉",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 171.63,
+      "font_weight": 700,
+      "fill": "#C9F7F5",
+      "stroke": "#22516F",
+      "stroke_px": 5.92,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        666.5,
+        311.5
+      ],
+      "bbox_px": [
+        320,
+        210,
+        1013,
+        413
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#22516F",
+          "width": 7.99,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0168.svg",
+    "png": "decor/FLOWER_0168.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0168.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

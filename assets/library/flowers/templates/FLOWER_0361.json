@@ -1,0 +1,122 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0361",
+  "name": "暖胃时刻",
+  "category": "汤羹炖煮",
+  "semantic_use": "汤、水煮、炖菜、暖胃",
+  "layout": "舞台上下反差",
+  "effect": "实心与镂空混排",
+  "palette": [
+    "#F8E3BB",
+    "#694A3C"
+  ],
+  "original_ratio": [
+    0.6871,
+    0.3129
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    72,
+    68,
+    1088,
+    537
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "暖胃",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 122.12,
+      "font_weight": 700,
+      "fill": "none",
+      "stroke": "#F8E3BB",
+      "stroke_px": 4.88,
+      "hollow": true,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        578.5,
+        171.0
+      ],
+      "bbox_px": [
+        462,
+        109,
+        695,
+        233
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#694A3C",
+          "width": 8.3,
+          "transform": ""
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "时刻",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 221.7,
+      "font_weight": 700,
+      "fill": "#F8E3BB",
+      "stroke": "#694A3C",
+      "stroke_px": 6.2,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        603.5,
+        357.5
+      ],
+      "bbox_px": [
+        390,
+        250,
+        817,
+        465
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0361.svg",
+    "png": "decor/FLOWER_0361.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0361.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

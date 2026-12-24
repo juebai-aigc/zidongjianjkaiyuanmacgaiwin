@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0174",
+  "name": "冰饮上线",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "纵向单列",
+  "effect": "复古实心",
+  "palette": [
+    "#C9F7F5",
+    "#22516F",
+    "#48C4C9"
+  ],
+  "original_ratio": [
+    0.5867,
+    0.3003,
+    0.113
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    54,
+    50,
+    862,
+    509
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "冰饮上线",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 100.9,
+      "font_weight": 700,
+      "fill": "#C9F7F5",
+      "stroke": "#22516F",
+      "stroke_px": 2.8,
+      "hollow": false,
+      "vertical": true,
+      "rotation_deg": 0.0,
+      "center_px": [
+        602.5,
+        306.5
+      ],
+      "bbox_px": [
+        550,
+        104,
+        655,
+        509
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#22516F",
+          "width": 3.78,
+          "transform": "translate(3.73 4.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0174.svg",
+    "png": "decor/FLOWER_0174.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0174.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

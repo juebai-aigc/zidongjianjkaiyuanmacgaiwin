@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0455",
+  "name": "软嫩弹牙",
+  "category": "口感层次",
+  "semantic_use": "试吃、评价、口感描述",
+  "layout": "文字斜向并列",
+  "effect": "实心重描边",
+  "palette": [
+    "#FCE8D7",
+    "#9C4D66",
+    "#E6A64D"
+  ],
+  "original_ratio": [
+    0.5907,
+    0.3115,
+    0.0978
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    154,
+    17,
+    1094,
+    598
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "软嫩",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 194.89,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 7.8,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 5.0,
+      "center_px": [
+        355.0,
+        319.5
+      ],
+      "bbox_px": [
+        154,
+        205,
+        556,
+        434
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 10.53,
+          "transform": "translate(7.21 8.29)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "弹牙",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 193.66,
+      "font_weight": 700,
+      "fill": "#FCE8D7",
+      "stroke": "#9C4D66",
+      "stroke_px": 7.75,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        848.5,
+        259.0
+      ],
+      "bbox_px": [
+        654,
+        150,
+        1043,
+        368
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9C4D66",
+          "width": 10.46,
+          "transform": "translate(7.17 8.24)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0455.svg",
+    "png": "decor/FLOWER_0455.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0455.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

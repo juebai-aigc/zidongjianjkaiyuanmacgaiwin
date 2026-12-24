@@ -1,0 +1,118 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0178",
+  "name": "冷饮时间",
+  "category": "冰饮夏日",
+  "semantic_use": "饮品、冰块、清凉、夏天",
+  "layout": "左右留白字距",
+  "effect": "实心描边",
+  "palette": [
+    "#E7F6FF",
+    "#36558D",
+    "#73C6DE"
+  ],
+  "original_ratio": [
+    0.589,
+    0.3072,
+    0.1038
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    137,
+    94,
+    1152,
+    536
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "冷饮",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#E7F6FF",
+      "stroke": "#36558D",
+      "stroke_px": 8.23,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        321.0,
+        308.0
+      ],
+      "bbox_px": [
+        137,
+        217,
+        505,
+        399
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "时间",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 183.18,
+      "font_weight": 700,
+      "fill": "#E7F6FF",
+      "stroke": "#36558D",
+      "stroke_px": 8.23,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        870.5,
+        308.5
+      ],
+      "bbox_px": [
+        695,
+        219,
+        1046,
+        398
+      ],
+      "outer_effects": [],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0178.svg",
+    "png": "decor/FLOWER_0178.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0178.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

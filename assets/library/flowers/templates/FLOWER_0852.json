@@ -1,0 +1,128 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0852",
+  "name": "晚风微凉",
+  "category": "夜宵生活",
+  "semantic_use": "夜间、宵夜、城市、微醺氛围",
+  "layout": "左上右下错层",
+  "effect": "双线描边",
+  "palette": [
+    "#FFF3D7",
+    "#603648"
+  ],
+  "original_ratio": [
+    0.692,
+    0.308
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    51,
+    62,
+    1173,
+    532
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "晚风",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 147.95,
+      "font_weight": 700,
+      "fill": "#FFF3D7",
+      "stroke": "#603648",
+      "stroke_px": 2.38,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -5.0,
+      "center_px": [
+        367.5,
+        199.5
+      ],
+      "bbox_px": [
+        220,
+        119,
+        515,
+        280
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#603648",
+          "width": 3.22,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "微凉",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 177.55,
+      "font_weight": 700,
+      "fill": "#FFF3D7",
+      "stroke": "#603648",
+      "stroke_px": 2.86,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 4.0,
+      "center_px": [
+        781.0,
+        374.5
+      ],
+      "bbox_px": [
+        603,
+        281,
+        959,
+        468
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#603648",
+          "width": 3.86,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0852.svg",
+    "png": "decor/FLOWER_0852.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0852.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

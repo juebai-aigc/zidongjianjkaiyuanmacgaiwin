@@ -1,0 +1,89 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0126",
+  "name": "越吃越辣",
+  "category": "麻辣重口",
+  "semantic_use": "辣味、麻辣、火锅、刺激",
+  "layout": "横排大字下划",
+  "effect": "实心重描边",
+  "palette": [
+    "#FEEDCC",
+    "#9D3029",
+    "#E7A03C"
+  ],
+  "original_ratio": [
+    0.5907,
+    0.3121,
+    0.0972
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    144,
+    50,
+    1170,
+    537
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "越吃越辣",
+      "font_family": "Noto Sans CJK SC",
+      "font_size_px": 221.1,
+      "font_weight": 700,
+      "fill": "#FEEDCC",
+      "stroke": "#9D3029",
+      "stroke_px": 9.54,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        605.0,
+        274.5
+      ],
+      "bbox_px": [
+        156,
+        159,
+        1054,
+        390
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#9D3029",
+          "width": 12.88,
+          "transform": "translate(8.18 9.41)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0126.svg",
+    "png": "decor/FLOWER_0126.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0126.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

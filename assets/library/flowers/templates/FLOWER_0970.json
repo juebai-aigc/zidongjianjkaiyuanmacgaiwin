@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0970",
+  "name": "空镜之后",
+  "category": "菜品特写",
+  "semantic_use": "特写、视觉、镜头、摆盘",
+  "layout": "小字引导大字强调",
+  "effect": "实心重描边",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5893,
+    0.3059,
+    0.1048
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    68,
+    89,
+    1022,
+    566
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "空镜",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 118.36,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 2.86,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -4.0,
+      "center_px": [
+        274.0,
+        214.5
+      ],
+      "bbox_px": [
+        153,
+        152,
+        395,
+        277
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 3.86,
+          "transform": "translate(4.38 5.04)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "之后",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 244.24,
+      "font_weight": 700,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 5.91,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 0.0,
+      "center_px": [
+        729.0,
+        320.5
+      ],
+      "bbox_px": [
+        483,
+        197,
+        975,
+        444
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 7.97,
+          "transform": "translate(9.04 10.39)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0970.svg",
+    "png": "decor/FLOWER_0970.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0970.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}

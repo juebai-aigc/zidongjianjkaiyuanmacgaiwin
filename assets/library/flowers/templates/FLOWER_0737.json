@@ -1,0 +1,130 @@
+{
+  "schema": "flower-native/v1",
+  "asset_id": "FLOWER_0737",
+  "name": "个人感受而已",
+  "category": "诚恳测评",
+  "semantic_use": "避坑、中立、对比、真实体验",
+  "layout": "斜轴跳跃",
+  "effect": "双线描边",
+  "palette": [
+    "#F2E8D6",
+    "#3D554E",
+    "#BFA775"
+  ],
+  "original_ratio": [
+    0.5899,
+    0.2994,
+    0.1107
+  ],
+  "canvas": [
+    1200,
+    620
+  ],
+  "content_bbox": [
+    46,
+    63,
+    1081,
+    511
+  ],
+  "slots": [
+    {
+      "slot": "t1",
+      "text": "个人感",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 124.46,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 1.327,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": -11.0,
+      "center_px": [
+        352.0,
+        296.5
+      ],
+      "bbox_px": [
+        170,
+        213,
+        534,
+        380
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 1.7908610034967472,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    },
+    {
+      "slot": "t2",
+      "text": "受而已",
+      "font_family": "Noto Serif CJK SC",
+      "font_size_px": 123.09,
+      "font_weight": 400,
+      "fill": "#F2E8D6",
+      "stroke": "#3D554E",
+      "stroke_px": 1.327,
+      "hollow": false,
+      "vertical": false,
+      "rotation_deg": 8.0,
+      "center_px": [
+        825.0,
+        275.0
+      ],
+      "bbox_px": [
+        647,
+        203,
+        1003,
+        347
+      ],
+      "outer_effects": [
+        {
+          "stroke": "#3D554E",
+          "width": 1.7908610034967472,
+          "transform": "translate(0.00 0.00)"
+        }
+      ],
+      "skew_x": 0,
+      "editable": [
+        "text",
+        "font_family",
+        "font_size_px",
+        "fill",
+        "stroke",
+        "stroke_px",
+        "center_px",
+        "rotation_deg"
+      ]
+    }
+  ],
+  "decoration": {
+    "svg": "decor/FLOWER_0737.svg",
+    "png": "decor/FLOWER_0737.png",
+    "contains_text": false
+  },
+  "openfilm": {
+    "page": "openfilm/pages/FLOWER_0737.html",
+    "selector_prefix": "#slot-",
+    "representation": "live DOM text + inline vector decoration"
+  },
+  "jianying": {
+    "representation": "native TextSegment per slot + independent decoration only clip",
+    "font_strategy": "target-local approved font mapping",
+    "hollow": "native fill alpha + border; target version check required",
+    "complex_outline": "single native outline approximation, no duplicated text or baked text"
+  },
+  "acceptance": "artifact_generated_target_gui_not_verified"
+}
