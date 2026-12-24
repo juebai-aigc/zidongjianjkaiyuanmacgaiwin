@@ -1,0 +1,142 @@
+# Windows 自动剪辑版 安装包发布说明
+
+- **版本标识**：`8edfe78`（`8edfe78a14886789be38fdb2a0761e7154808a9c`）
+- **发布日期**：2026-12-24
+- **适用系统**：Windows 10 / Windows 11（64 位）
+- **仓库地址**：https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin
+- **分支**：`main`
+- **已验证环境**：Windows 64 位、Python 3.12.10
+
+---
+
+## 一、安装包说明
+
+本安装包不是单个离线 `.exe`，而是「仓库源码 + BAT 一键安装脚本」的交付方式：
+
+- 程序代码、花字库、字体、内置贴纸、配乐等随 GitHub 仓库一起发布。
+- FFmpeg、扩展贴纸库、人脸模型、语音识别模型由 `install.bat` 在首次安装时自动下载并放到程序实际读取的目录。
+- 仓库不包含任何个人 API 密钥、中转站配置、门店私有档案或本机绝对路径。
+
+---
+
+## 二、环境要求
+
+| 项目 | 要求 |
+|---|---|
+| 操作系统 | Windows 10 / 11 64 位 |
+| Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
+| 网络 | 首次安装需访问 GitHub、PyPI、腾讯云 COS、gyan.dev（FFmpeg） |
+| 磁盘空间 | 建议预留 8 GB 以上（安装过程需要临时存放压缩包） |
+| 其他 | 无需单独安装 FFmpeg，安装脚本会自动准备 |
+
+---
+
+## 三、安装步骤
+
+1. 下载或克隆仓库：
+
+   ```powershell
+   git clone https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin.git
+   ```
+
+   也可以在 GitHub 页面点击 `Code → Download ZIP` 后解压。
+
+2. 进入项目目录，双击运行 `install.bat`。
+
+   脚本会依次完成：
+   - 检测 Python 并创建独立虚拟环境 `.venv`；
+   - 升级 pip 并安装 `requirements.txt` 中的依赖；
+   - 检查 PySide6 是否可正常导入；
+   - 下载并校验 FFmpeg、FFprobe；
+   - 从项目 COS 下载贴纸库与模型，解压到程序读取路径；
+   - 校验资源完整性后输出 `Editroom Windows Core is ready.`。
+
+3. 安装完成后，双击 `start.bat` 启动程序。
+
+4. 如需使用 AI 花字、贴纸、字幕纠错等联网能力，在程序设置中填写自己的 OpenAI 兼容接口地址、API Key 与模型名；不填写时程序自动使用本地规则，不影响基础剪辑与导出。
+
+---
+
+## 四、安装脚本会自动准备的内容
+
+| 资源 | 安装后位置 | 数量 / 说明 |
+|---|---|---|
+| FFmpeg / FFprobe | `bin/ffmpeg.exe`、`bin/ffprobe.exe` | 来自 gyan.dev essentials 构建，下载时做 SHA256 校验并验证可执行 |
+| 扩展贴纸库 | `assets/library/stickers/` | 1500 张贴纸及 `metadata/catalog.json`，解压后逐条校验文件存在 |
+| 人脸检测模型 | `assets/models/face_detection_yunet_2023mar.onnx` 等 | YuNet 模型，供花字、贴纸避让人脸使用 |
+| 本地语音识别模型 | `assets/models/faster-whisper-small/` | `model.bin`、`config.json`、`tokenizer.json`、`vocabulary.txt` |
+| Python 依赖 | `.venv/` | PySide6、OpenCV 4.x、faster-whisper、PyAV 16.x、onnxruntime |
+
+安装脚本支持重复运行：已完成的资源会通过标记文件跳过下载，不会每次重装都重新下载大文件。
+
+---
+
+## 五、随仓库内置的资源
+
+| 资源 | 位置 | 数量 / 说明 |
+|---|---|---|
+| 花字库 | `assets/library/flowers/` | 1000 套排版模板、装饰笔画及索引 |
+| 花字语义配置 | `assets/flower/templates.json` | 语义到样式、配色、字体的映射 |
+| 自研「剪字原生」字体 | `assets/library/fonts/selfcut/`、`cth01–cth20.ttf` | 20 款，字幕与花字使用 |
+| 开源字体 | `assets/library/fonts/`、`assets/fonts/` | 站酷系列、马善政、龙藏、霞鹜文楷、思源黑体等 |
+| 内置贴纸 | `assets/stickers/` | 96 个文件（Twemoji CC-BY 4.0 与自绘），含 `index.json` |
+| 配乐 | `assets/library/music/` | 20 首 CC0 1.0 曲目及索引，来源记录在 `index.json` |
+| 装饰元素 | `assets/decorations/` | 箭头、云朵、线框、星芒等 PNG |
+| 字幕排版参考 | `assets/library/caption_styles.json` | 字幕描边、阴影、字距等参数 |
+
+---
+
+## 六、本次更新内容（相对 `fa5a4a1`）
+
+- 修复贴纸库下载后程序识别不到的问题：按 COS 压缩包实际目录映射到 `assets/library/stickers`，1500 张贴纸可被贴纸检索模块读取。
+- 内置贴纸（96 个文件）纳入仓库，保证其他电脑无需额外下载即可使用内置贴纸与模型贴纸名单。
+- 移除与现有花字索引格式不兼容的 COS 花字包解压逻辑，避免覆盖仓库自带的 1000 套花字库。
+- 不再解压缺少程序索引的 COS 音频包，改为将 20 首 CC0 配乐及 `index.json` 纳入仓库。
+- 新增本地 faster-whisper 模型下载与接入：存在本地模型时优先使用，缺失时仍按原逻辑回退。
+- 安装脚本增强：下载完整性校验、临时文件清理、压缩包路径穿越拦截、FFmpeg SHA256 校验、可执行验证、重复运行跳过下载、贴纸索引完整性检查。
+- `requirements.txt` 将 `opencv-python-headless` 限制在 5.0 以下，避免 OpenCV 5 移除级联分类器导致人脸检测异常。
+- `install.bat` 增加 Python 缺失提示与 PySide6 导入检查，失败时明确报错退出。
+
+---
+
+## 七、本次发布前的实际验证
+
+以下项目均已在发布副本中实际执行并通过：
+
+- 全部 69 个 Python 文件语法编译检查通过。
+- 真实运行 `install.bat`：创建虚拟环境、安装依赖、下载并解压 1517 个贴纸文件与模型、下载 FFmpeg，全流程成功。
+- 重复运行资源安装脚本：全部跳过下载并正常退出。
+- 运行时资源加载检查：
+  - 30 款字体注册成功，默认字幕字体为思源黑体；
+  - 1000 套花字索引与模板加载成功，并实际渲染出花字 PNG；
+  - 贴纸检索模块读取 1500 张贴纸、10 个分类；
+  - 贴纸总表识别 1720 个名称，模型可选贴纸名单 90 个；
+  - 配乐索引命中并返回存在的音频文件；
+  - YuNet 人脸模型可创建检测器；
+  - 本地 faster-whisper-small 模型可正常加载；
+  - 主程序离屏启动 12 秒保持运行，无崩溃。
+- 敏感信息扫描：未发现 API Key、本机管理员路径、云服务密钥等；个人 API 配置与门店私有档案未提交。
+
+---
+
+## 八、已知说明与限制
+
+- 本次验证在开发机的发布副本中完成，未在第二台物理电脑上重复执行完整安装。
+- 图形界面只做了离屏启动验证，未逐项人工点选界面功能。
+- 联网 AI 功能需要用户自行配置接口与密钥；未配置时自动回退到本地规则。
+- 扩展贴纸库来自项目 COS 资源包，其授权信息以资源包内 `metadata` 说明为准；如需公开再分发，请先核对对应授权。
+- FFmpeg 使用 gyan.dev essentials 构建，许可与分发条款遵循其上游说明。
+- 本安装包不生成示例视频，也不包含任何视频素材。
+
+---
+
+## 九、常见问题
+
+| 现象 | 处理方式 |
+|---|---|
+| 提示 `Python 3.10 or newer is required` | 安装 Python 3.10+ 并勾选 `Add python.exe to PATH`，重新运行 `install.bat` |
+| 依赖安装失败 | 检查网络与 PyPI 访问，确认磁盘空间后重新运行 `install.bat` |
+| FFmpeg 下载或校验失败 | 检查 gyan.dev 网络连通性；必要时设置环境变量 `EDITROOM_FFMPEG_URL` 与 `EDITROOM_FFMPEG_SHA256` 后重试 |
+| COS 资源下载失败 | 检查腾讯云 COS 域名连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
+| 启动时提示 `Please run install.bat first` | 先完整执行 `install.bat`，确认出现 `Editroom Windows Core is ready.` |
+| 安装中途断开 | 直接重新运行 `install.bat`，已完成的资源会自动跳过 |
