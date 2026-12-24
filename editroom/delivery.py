@@ -935,30 +935,19 @@ def build(
             cue.text = cue.text.replace('无限许用','无限享用').replace('随便哪','随便拿')
     if calibrated:
         notes.append('校准字幕 ' + '；'.join(list(calibrated.values())[:3]))
-    # 逐句复核是「加强」不是「闸门」：接口不可用、某句没过，都保留已经落地的纠错字幕继续出片。
-    try:
-        checked = writer.review_subtitles([c.text for c in cues], facts, remote)
-    except Exception as error:  # noqa: BLE001 - 核对失败不该让整条片子出不来
-        checked = None
-        notes.append(f"AI 逐句核对未完成（{str(error)[:40]}），保留已有纠错字幕")
-    if checked:
-        passed = 0
-        for number, (cue, base, text) in enumerate(zip(cues, trusted, checked), 1):
-            text = _simple(text).strip()
-            if not text:
-                continue
-            if amounts.findall(base) != amounts.findall(text) or _price_tokens(base) != _price_tokens(text):
-                notes.append(f'第{number}句核对改动了数字，保留原字幕')
-                continue
-            if abs(len(text) - len(cue.text)) > 3:
-                notes.append(f'第{number}句核对字数差太多，保留原字幕')
-                continue
-            if xingyi and '在心仪想开' in base and '在兴义' not in text:
-                notes.append(f'第{number}句地名核对不一致，保留原字幕')
-                continue
-            cue.text = text
-            passed += 1
-        notes.append(f'AI 逐句核对通过 {passed} 条')
+    checked = writer.review_subtitles([c.text for c in cues], facts, remote)
+    if not checked or len(checked) != len(cues) or len(trusted) != len(cues):
+        raise ValueError('AI 未完整核对字幕，已停止导出')
+    for number, (cue, base, text) in enumerate(zip(cues, trusted, checked), 1):
+        text = _simple(text).strip()
+        if not text or abs(len(text) - len(cue.text)) > 3:
+            raise ValueError(f'第{number}句核对文本无效')
+        if amounts.findall(base) != amounts.findall(text) or _price_tokens(base) != _price_tokens(text):
+            raise ValueError(f'第{number}句金额或数字不一致')
+        if xingyi and ('在心仪想开' in base or '在兴义想开' in base) and '在兴义' not in text:
+            raise ValueError(f'第{number}句地名核对不一致')
+        cue.text = text
+    notes.append(f'AI 逐句核对通过 {len(checked)} 条')
     suspect = suspect_cues(cues)
     if suspect:
         notes.append("可疑字幕：" + "；".join(suspect[:3]))

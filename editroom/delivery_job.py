@@ -39,7 +39,8 @@ def main(argv: list[str]) -> int:
         target = folder / f"{Path(path).stem}_成片.mp4"
         try:
             report = delivery.deliver(
-                path, target, seconds=seconds, remote=remote, script=script, store=store
+                path, target, seconds=seconds, remote=remote, script=script, store=store,
+                omit_sentences=tuple(asset.get('omit_sentences') or ())
             )
         except Exception as error:  # noqa: BLE001 - 一条失败不该拖住整批
             print(f"FAIL\t{name}\t" + json.dumps({"error": str(error)}, ensure_ascii=False), flush=True)
