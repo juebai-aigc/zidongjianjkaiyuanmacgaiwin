@@ -1,9 +1,15 @@
 PySide6>=6.8,<7
-# 可选：数人脸用（未安装时分析照常，faces 记 0）
-opencv-python-headless>=4.8,<5
+# 人脸检测与画面分析（固定在 4.x：OpenCV 5 移除了 CascadeClassifier）
+opencv-python>=4.10,<5
 # 可选：一句话生成字幕（Magic 里说「生成字幕」时用到）
 faster-whisper>=1.2
 # faster-whisper 依赖 PyAV；av 19 去掉了 metadata_errors，转写会报 TypeError，固定在 16
 av>=16,<17
 # 可选：本地美学模型（把 .onnx 放到 ~/.editroom/aesthetic.onnx）
 onnxruntime>=1.17
+# 字幕字号测量与花字/贴纸图片处理
+Pillow>=10
+# 繁简转换：字幕、花字、标签统一输出简体
+zhconv>=1.4
+# 本地 OCR 字幕交叉校对（RapidOCR，CPU 版 ONNX Runtime）
+rapidocr-onnxruntime>=1.4

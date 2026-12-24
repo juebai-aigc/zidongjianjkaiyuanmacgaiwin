@@ -102,10 +102,13 @@
 Python 依赖见 [requirements.txt](requirements.txt)：
 
 - `PySide6>=6.8,<7`
-- `opencv-python-headless>=4.8,<5`
+- `opencv-python>=4.10,<5`（固定在 4.x：OpenCV 5 移除了级联分类器）
 - `faster-whisper>=1.2`
 - `av>=16,<17`（固定在 16，避免新版 PyAV 导致转写参数报错）
 - `onnxruntime>=1.17`
+- `Pillow>=10`（字幕字号测量与图片处理）
+- `zhconv>=1.4`（繁简转换）
+- `rapidocr-onnxruntime>=1.4`（本地 OCR 字幕交叉校对）
 
 ---
 
@@ -295,6 +298,7 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 - 运行时验证：30 款字体注册、1000 套花字索引与模板加载、花字实际渲染出 PNG、1500 张贴纸入库、配乐索引命中、YuNet 人脸模型加载、本地 faster-whisper 模型加载。
 - 主程序离屏启动保持运行，无崩溃。
 - **从 GitHub 下载仓库 ZIP 到全新目录复测**：在该目录重新执行 `install.bat` 成功，运行时资源加载验证全部通过，主程序离屏启动 10 秒保持运行。
+- **两条真实探店样片出片测试**：第一条 19.1 秒、验收 16/16；第二条 19.9 秒、验收 14/16（未通过「花字 4–6 个」「字幕无可疑句」）。
 - 敏感信息扫描未发现 API Key、本机管理员路径或云服务密钥。
 
 未验证或需注意：
