@@ -1,5 +1,10 @@
 # Editroom Windows 架构说明
 
+## 资源安装更新（assets-v1）
+
+贴纸和模型优先读取 `offline_assets` 中的原始 ZIP，缺包时从 [GitHub Releases](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1) 下载，按源码固定摘要校验。详见[安装指引](../README.md)。
+
+
 本文档说明 Windows 自动剪辑版的整体架构、模块职责、自动成片数据流、资源加载方式与扩展点，方便二次开发与问题定位。
 
 - 仓库：https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin
@@ -192,10 +197,10 @@
 | 字幕/花字字体 | `assets/library/fonts/index.json` 与字体文件 | 仓库内置（含 20 款自研字体） |
 | 花字专用字体 | `assets/fonts/` | 仓库内置 |
 | 内置贴纸 | `assets/stickers/index.json` 与图片 | 仓库内置 |
-| 扩展贴纸库 | `assets/library/stickers/metadata/catalog.json` | 安装脚本从 COS 下载 |
+| 扩展贴纸库 | `assets/library/stickers/metadata/catalog.json` | 安装脚本从 GitHub Releases 下载 |
 | 配乐 | `assets/library/music/index.json` 与音频 | 仓库内置（20 首 CC0） |
-| 人脸模型 | `assets/models/face_detection_yunet_2023mar.onnx` | 安装脚本从 COS 下载 |
-| 本地语音模型 | `assets/models/faster-whisper-small/` | 安装脚本从 COS 下载 |
+| 人脸模型 | `assets/models/face_detection_yunet_2023mar.onnx` | 安装脚本从 GitHub Releases 下载 |
+| 本地语音模型 | `assets/models/faster-whisper-small/` | 安装脚本从 GitHub Releases 下载 |
 | FFmpeg / FFprobe | `bin/ffmpeg.exe`、`bin/ffprobe.exe` | 安装脚本下载并校验 |
 | 门店档案 | `assets/stores/*.json` | 本地私有，未入库，缺失自动跳过 |
 | 商用素材库 | `commercial_assets/` | 可选外部目录，缺失自动跳过 |

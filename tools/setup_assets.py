@@ -1,6 +1,6 @@
 """安装时准备运行资源：FFmpeg、贴纸库、人脸与语音模型。
 
-花字库、字体和内置素材随仓库一起发布；大体积的贴纸库和模型从公有读 COS 下载。
+花字库、字体和内置素材随仓库一起发布；大体积的贴纸库和模型优先从离线包读取，缺失时从 GitHub Releases 下载。
 所有资源都解压到程序实际读取的路径，重复运行会跳过已完成的下载。
 """
 
@@ -18,8 +18,9 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
-COS = "https://bangfu-assets-1313240594.cos.ap-guangzhou.myqcloud.com"
-MARKER = ".editroom-cos-source"
+RELEASE_BASE = 'https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1'
+MARKER = ".editroom-assets-source"
+SHA256 = {'bangfu-stickers.zip': '0384f5da0051060527ab4f49000372ca6c23200759b2d60af98873bf5b80db7a', 'bangfu-models.zip': 'ec089514dd3eb58218582bb774c81af26ecbc60b163a8394e6e3d7215de9c25b'}
 FFMPEG_URL = "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
 USER_AGENT = "Editroom-Windows-Setup/1.0"
 
@@ -89,9 +90,21 @@ def extract_packages(url: str, jobs: list[tuple[Path, str, tuple[str, ...]]]) ->
     if not pending:
         return
     with tempfile.TemporaryDirectory(prefix="editroom-assets-") as temporary:
-        archive = Path(temporary) / "assets.zip"
-        print(f"下载 {url.rsplit('/', 1)[-1]}")
-        download(url, archive)
+        name = url.rsplit('/', 1)[-1]
+        expected = SHA256[name]
+        archive = ROOT / 'offline_assets' / name
+        if archive.is_file():
+            print(f'校验离线资源：{name}')
+            digest = hashlib.sha256()
+            with archive.open('rb') as stream:
+                for block in iter(lambda: stream.read(4194304), b''):
+                    digest.update(block)
+            if digest.hexdigest() != expected:
+                raise RuntimeError(f'离线包校验失败，请替换或移走后重试：{archive}')
+        else:
+            archive = Path(temporary) / name
+            print(f'从 GitHub Releases 下载：{name}')
+            download(url, archive, expected_sha256=expected)
         with zipfile.ZipFile(archive) as bundle:
             entries = [entry for entry in bundle.infolist() if not entry.is_dir()]
             for target, prefix, required, marker, stamp in pending:
@@ -193,11 +206,11 @@ def main() -> int:
                 raise RuntimeError(f"发布副本缺少资源：{path.relative_to(ROOT)}")
         setup_ffmpeg()
         stickers = library / "stickers"
-        extract_packages(f"{COS}/bangfu-stickers.zip", [(stickers, "stickers/", ("metadata/catalog.json",))])
+        extract_packages(f"{RELEASE_BASE}/bangfu-stickers.zip", [(stickers, "stickers/", ("metadata/catalog.json",))])
         _check_sticker_catalog(stickers)
         models = ROOT / "assets" / "models"
         extract_packages(
-            f"{COS}/bangfu-models.zip",
+            f"{RELEASE_BASE}/bangfu-models.zip",
             [
                 (models, "models/face/", ("face_detection_yunet_2023mar.onnx",)),
                 (

@@ -1,5 +1,10 @@
 # Windows 自动剪辑版 安装包发布说明
 
+## 资源安装更新（assets-v1）
+
+贴纸和模型优先读取 `offline_assets` 中的原始 ZIP，缺包时从 [GitHub Releases](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1) 下载，按源码固定摘要校验。详见[安装指引](README.md)。
+
+
 - **版本标识**：`8edfe78`（`8edfe78a14886789be38fdb2a0761e7154808a9c`）
 - **发布日期**：2026-12-24
 - **适用系统**：Windows 10 / Windows 11（64 位）
@@ -25,7 +30,7 @@
 |---|---|
 | 操作系统 | Windows 10 / 11 64 位 |
 | Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
-| 网络 | 首次安装需访问 GitHub、PyPI、腾讯云 COS、gyan.dev（FFmpeg） |
+| 网络 | 首次安装需访问 GitHub、PyPI、GitHub Releases、gyan.dev（FFmpeg） |
 | 磁盘空间 | 建议预留 8 GB 以上（安装过程需要临时存放压缩包） |
 | 其他 | 无需单独安装 FFmpeg，安装脚本会自动准备 |
 
@@ -48,7 +53,7 @@
    - 升级 pip 并安装 `requirements.txt` 中的依赖；
    - 检查 PySide6 是否可正常导入；
    - 下载并校验 FFmpeg、FFprobe；
-   - 从项目 COS 下载贴纸库与模型，解压到程序读取路径；
+   - 从项目 GitHub Releases 下载贴纸库与模型，解压到程序读取路径；
    - 校验资源完整性后输出 `Editroom Windows Core is ready.`。
 
 3. 安装完成后，双击 `start.bat` 启动程序。
@@ -88,10 +93,10 @@
 
 ## 六、本次更新内容（相对 `fa5a4a1`）
 
-- 修复贴纸库下载后程序识别不到的问题：按 COS 压缩包实际目录映射到 `assets/library/stickers`，1500 张贴纸可被贴纸检索模块读取。
+- 修复贴纸库下载后程序识别不到的问题：按 GitHub Releases 压缩包实际目录映射到 `assets/library/stickers`，1500 张贴纸可被贴纸检索模块读取。
 - 内置贴纸（96 个文件）纳入仓库，保证其他电脑无需额外下载即可使用内置贴纸与模型贴纸名单。
-- 移除与现有花字索引格式不兼容的 COS 花字包解压逻辑，避免覆盖仓库自带的 1000 套花字库。
-- 不再解压缺少程序索引的 COS 音频包，改为将 20 首 CC0 配乐及 `index.json` 纳入仓库。
+- 移除与现有花字索引格式不兼容的 GitHub Releases 花字包解压逻辑，避免覆盖仓库自带的 1000 套花字库。
+- 不再解压缺少程序索引的 GitHub Releases 音频包，改为将 20 首 CC0 配乐及 `index.json` 纳入仓库。
 - 新增本地 faster-whisper 模型下载与接入：存在本地模型时优先使用，缺失时仍按原逻辑回退。
 - 安装脚本增强：下载完整性校验、临时文件清理、压缩包路径穿越拦截、FFmpeg SHA256 校验、可执行验证、重复运行跳过下载、贴纸索引完整性检查。
 - `requirements.txt` 补全运行所需依赖：新增 `Pillow`、`zhconv`、`rapidocr-onnxruntime`，并将 OpenCV 统一为 `opencv-python>=4.10,<5`，避免 OpenCV 5 移除级联分类器以及缺少 Pillow 导致出片失败。
@@ -128,7 +133,7 @@
 - 本次验证在开发机及全新解压目录中完成，未在第二台物理电脑上重复执行完整安装。
 - 图形界面只做了离屏启动验证，未逐项人工点选界面功能。
 - 联网 AI 功能需要用户自行配置接口与密钥；未配置时自动回退到本地规则。
-- 扩展贴纸库来自项目 COS 资源包，其授权信息以资源包内 `metadata` 说明为准；如需公开再分发，请先核对对应授权。
+- 扩展贴纸库来自项目 GitHub Releases 资源包，其授权信息以资源包内 `metadata` 说明为准；如需公开再分发，请先核对对应授权。
 - FFmpeg 使用 gyan.dev essentials 构建，许可与分发条款遵循其上游说明。
 - 本安装包不生成示例视频，也不包含任何视频素材。
 
@@ -141,6 +146,6 @@
 | 提示 `Python 3.10 or newer is required` | 安装 Python 3.10+ 并勾选 `Add python.exe to PATH`，重新运行 `install.bat` |
 | 依赖安装失败 | 检查网络与 PyPI 访问，确认磁盘空间后重新运行 `install.bat` |
 | FFmpeg 下载或校验失败 | 检查 gyan.dev 网络连通性；必要时设置环境变量 `EDITROOM_FFMPEG_URL` 与 `EDITROOM_FFMPEG_SHA256` 后重试 |
-| COS 资源下载失败 | 检查腾讯云 COS 域名连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
+| GitHub Releases 资源下载失败 | 检查GitHub Releases 域名连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
 | 启动时提示 `Please run install.bat first` | 先完整执行 `install.bat`，确认出现 `Editroom Windows Core is ready.` |
 | 安装中途断开 | 直接重新运行 `install.bat`，已完成的资源会自动跳过 |

@@ -1,5 +1,17 @@
 # Editroom Windows 自动剪辑版
 
+## Windows 安装与资源下载（assets-v1）
+
+**在线安装**：下载[主分支源码 ZIP](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip)，完整解压。安装 Python 后双击 `install.bat`，成功后双击 `start.bat`。自动成片前请在设置中配置自己的 AI 接口，字幕复核未通过时不会导出。
+
+**预下载贴纸和模型**：从[资源发行页](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1)下载以下两个 ZIP，保持原名，不要解压。将它们放在与 `install.bat` 同级的 `offline_assets` 文件夹内，再运行安装程序。
+
+- [扩展贴纸库，约 1.27 GB](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-stickers.zip)
+- [人脸检测及语音识别模型，约 457 MB](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-models.zip)
+
+安装程序先检查已安装资源，缺失时优先使用本地 ZIP，再从 GitHub Releases 下载缺少的包。首次升级旧版可能重新安装资源。压缩包必须通过源码内固定的 SHA256 校验；本地包损坏时请替换或移走后重试。预下载仅覆盖贴纸和模型，首次安装 Python 依赖及 FFmpeg 仍可能需要联网。
+
+
 基于原 Editroom 开源项目移植的 Windows 桌面视频剪辑软件，并加入面向探店、口播短视频的自动成片与包装能力。
 
 - 技术栈：Python + PySide6 + FFmpeg
@@ -95,7 +107,7 @@
 |---|---|
 | 操作系统 | Windows 10 / 11 64 位 |
 | Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
-| 网络 | 首次安装需要访问 GitHub、PyPI、腾讯云 COS、gyan.dev |
+| 网络 | 首次安装需要访问 GitHub、PyPI、GitHub Releases、gyan.dev |
 | 磁盘空间 | 建议预留 8 GB 以上 |
 | FFmpeg | 无需手动安装，`install.bat` 会自动准备 |
 
@@ -147,8 +159,8 @@ Editroom Windows Core is ready. Run start.bat to launch it.
    - 使用 HTTPS 下载；
    - 下载 `.sha256` 校验文件并核对哈希；
    - 解压后验证两个可执行文件都能正常运行。
-5. 从项目 COS 下载扩展贴纸库并解压到 `assets/library/stickers/`，随后逐条校验 `metadata/catalog.json` 引用的文件是否存在。
-6. 从项目 COS 下载模型包，分别解压到：
+5. 从项目 GitHub Releases 下载扩展贴纸库并解压到 `assets/library/stickers/`，随后逐条校验 `metadata/catalog.json` 引用的文件是否存在。
+6. 从项目 GitHub Releases 下载模型包，分别解压到：
    - `assets/models/`：YuNet 人脸检测模型等；
    - `assets/models/faster-whisper-small/`：本地语音识别模型。
 7. 任意步骤失败都会输出失败原因并以非零状态码退出，不会虚假提示成功。
@@ -196,8 +208,8 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 | 花字库 | `assets/library/flowers/` | 1000 套排版模板与装饰笔画，随仓库发布 |
 | 内置贴纸 | `assets/stickers/` | Twemoji（CC-BY 4.0）与自绘，来源记录在 `assets/stickers/index.json` |
 | 配乐 | `assets/library/music/` | 20 首 OpenGameArt 标注 CC0 1.0 的曲目，来源与授权记录在 `index.json` |
-| 扩展贴纸库（安装时下载） | `assets/library/stickers/` | 来自项目 COS 资源包，授权信息以资源包内 `metadata` 说明为准；公开再分发前请先核对 |
-| 人脸与语音模型（安装时下载） | `assets/models/` | 来自项目 COS 资源包，遵循各模型上游许可 |
+| 扩展贴纸库（安装时下载） | `assets/library/stickers/` | 来自项目 GitHub Releases 资源包，授权信息以资源包内 `metadata` 说明为准；公开再分发前请先核对 |
+| 人脸与语音模型（安装时下载） | `assets/models/` | 来自项目 GitHub Releases 资源包，遵循各模型上游许可 |
 | FFmpeg（安装时下载） | `bin/` | gyan.dev essentials 构建，许可与分发条款遵循其上游说明 |
 
 说明：
@@ -280,7 +292,7 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 | 提示 `Python 3.10 or newer is required` | 安装 Python 3.10+ 并勾选 `Add python.exe to PATH`，重新运行 `install.bat` |
 | 依赖安装失败 | 检查网络与 PyPI 访问，确认磁盘空间后重新运行 `install.bat` |
 | FFmpeg 下载或校验失败 | 检查 gyan.dev 连通性；必要时设置 `EDITROOM_FFMPEG_URL` 与 `EDITROOM_FFMPEG_SHA256` 后重试 |
-| COS 资源下载失败 | 检查腾讯云 COS 连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
+| GitHub Releases 资源下载失败 | 检查GitHub Releases 连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
 | 启动提示 `Please run install.bat first` | 先完整执行 `install.bat` |
 | 安装中途断开 | 直接重新运行 `install.bat`，已完成资源会跳过 |
 | 自动转写无法使用 | 确认已安装 faster-whisper 与本地模型目录，或直接导入 SRT / VTT 字幕 |
