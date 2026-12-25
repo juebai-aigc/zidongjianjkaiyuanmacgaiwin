@@ -23,7 +23,9 @@ if errorlevel 1 goto error
 if errorlevel 1 goto error
 ".venv\Scripts\python.exe" -m pip install -r requirements.txt
 if errorlevel 1 goto error
-".venv\Scripts\python.exe" -c "import PySide6"
+".venv\Scripts\python.exe" -m pip check
+if errorlevel 1 goto error
+".venv\Scripts\python.exe" -c "from PySide6 import QtWidgets; import cv2, av, PIL, faster_whisper, onnxruntime, rapidocr_onnxruntime, zhconv"
 if errorlevel 1 goto error
 ".venv\Scripts\python.exe" tools\setup_assets.py
 if errorlevel 1 goto error

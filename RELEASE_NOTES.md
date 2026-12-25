@@ -5,7 +5,7 @@
 贴纸和模型优先读取 `offline_assets` 中的原始 ZIP，缺包时从 [GitHub Releases](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1) 下载，按源码固定摘要校验。详见[安装指引](README.md)。
 
 
-- **版本标识**：`8edfe78`（`8edfe78a14886789be38fdb2a0761e7154808a9c`）
+- **原版发布提交**：`8edfe78`。新安装请使用[最新 main 源码](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip)，不要使用资源标签附带的旧源码快照。
 - **发布日期**：2026-12-24
 - **适用系统**：Windows 10 / Windows 11（64 位）
 - **仓库地址**：https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin
@@ -30,8 +30,8 @@
 |---|---|
 | 操作系统 | Windows 10 / 11 64 位 |
 | Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
-| 网络 | 首次安装需访问 GitHub、PyPI、GitHub Releases、gyan.dev（FFmpeg） |
-| 磁盘空间 | 建议预留 8 GB 以上（安装过程需要临时存放压缩包） |
+| 网络 | 首次安装需访问 PyPI 和 gyan.dev（FFmpeg）；缺少离线资源包时还需访问 GitHub Releases |
+| 磁盘空间 | 项目盘和系统临时目录合计建议预留至少 10 GB，素材和导出另计 |
 | 其他 | 无需单独安装 FFmpeg，安装脚本会自动准备 |
 
 ---
@@ -51,9 +51,9 @@
    脚本会依次完成：
    - 检测 Python 并创建独立虚拟环境 `.venv`；
    - 升级 pip 并安装 `requirements.txt` 中的依赖；
-   - 检查 PySide6 是否可正常导入；
+   - 执行 `pip check`，并验证界面、媒体处理、语音识别、OCR 和字幕处理模块能否导入；
    - 下载并校验 FFmpeg、FFprobe；
-   - 从项目 GitHub Releases 下载贴纸库与模型，解压到程序读取路径；
+   - 优先读取 `offline_assets` 中的贴纸和模型包，仅从 GitHub Releases 下载缺少的包，校验 SHA256 后解压；
    - 校验资源完整性后输出 `Editroom Windows Core is ready.`。
 
 3. 安装完成后，双击 `start.bat` 启动程序。
@@ -132,7 +132,7 @@
 
 - 本次验证在开发机及全新解压目录中完成，未在第二台物理电脑上重复执行完整安装。
 - 图形界面只做了离屏启动验证，未逐项人工点选界面功能。
-- 联网 AI 功能需要用户自行配置接口与密钥；未配置时自动回退到本地规则。
+- 自动成片需要自行配置 AI 接口、模型和密钥。无法完成逐句字幕复核时，该条视频不导出。
 - 扩展贴纸库来自项目 GitHub Releases 资源包，其授权信息以资源包内 `metadata` 说明为准；如需公开再分发，请先核对对应授权。
 - FFmpeg 使用 gyan.dev essentials 构建，许可与分发条款遵循其上游说明。
 - 本安装包不生成示例视频，也不包含任何视频素材。
@@ -146,6 +146,6 @@
 | 提示 `Python 3.10 or newer is required` | 安装 Python 3.10+ 并勾选 `Add python.exe to PATH`，重新运行 `install.bat` |
 | 依赖安装失败 | 检查网络与 PyPI 访问，确认磁盘空间后重新运行 `install.bat` |
 | FFmpeg 下载或校验失败 | 检查 gyan.dev 网络连通性；必要时设置环境变量 `EDITROOM_FFMPEG_URL` 与 `EDITROOM_FFMPEG_SHA256` 后重试 |
-| GitHub Releases 资源下载失败 | 检查GitHub Releases 域名连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
+| GitHub Releases 资源下载失败 | 按[安装指引](README.md)将贴纸和模型 ZIP 原名放入 `offline_assets`，再运行 `install.bat` |
 | 启动时提示 `Please run install.bat first` | 先完整执行 `install.bat`，确认出现 `Editroom Windows Core is ready.` |
 | 安装中途断开 | 直接重新运行 `install.bat`，已完成的资源会自动跳过 |

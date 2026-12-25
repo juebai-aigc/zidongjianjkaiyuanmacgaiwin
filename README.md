@@ -142,8 +142,8 @@
 |---|---|
 | 操作系统 | Windows 10 / 11 64 位 |
 | Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
-| 网络 | 首次安装需要访问 PyPI、GitHub Releases、gyan.dev |
-| 磁盘空间 | 建议预留 8 GB 以上 |
+| 网络 | 首次安装需访问 PyPI 和 gyan.dev；未准备离线包时还需访问 GitHub Releases |
+| 磁盘空间 | 项目盘和系统临时目录合计建议预留至少 10 GB，素材和导出另计 |
 | FFmpeg | 无需手动安装，`install.bat` 会自动准备 |
 
 Python 依赖见 [requirements.txt](requirements.txt)：
@@ -189,7 +189,7 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 
 1. 检测 Python，创建独立虚拟环境 `.venv`。
 2. 升级 pip 并安装 `requirements.txt` 依赖。
-3. 检查 PySide6 能否正常导入。
+3. 执行 `pip check` 检查依赖冲突，并验证界面、媒体处理、语音识别、OCR 和字幕处理模块能否导入。
 4. 下载 FFmpeg 与 FFprobe 到 `bin/`：
    - 使用 HTTPS 下载；
    - 下载 `.sha256` 校验文件并核对哈希；
@@ -327,7 +327,7 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 | 提示 `Python 3.10 or newer is required` | 安装 Python 3.10+ 并勾选 `Add python.exe to PATH`，重新运行 `install.bat` |
 | 依赖安装失败 | 检查网络与 PyPI 访问，确认磁盘空间后重新运行 `install.bat` |
 | FFmpeg 下载或校验失败 | 检查 gyan.dev 连通性；必要时设置 `EDITROOM_FFMPEG_URL` 与 `EDITROOM_FFMPEG_SHA256` 后重试 |
-| GitHub Releases 资源下载失败 | 检查GitHub Releases 连通性，重新运行 `install.bat` 或 `.venv\Scripts\python.exe tools\setup_assets.py` |
+| GitHub Releases 资源下载失败 | 可在另一台电脑下载[贴纸和模型包](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1)，原名放入 `offline_assets`，再运行 `install.bat` |
 | 启动提示 `Please run install.bat first` | 先完整执行 `install.bat` |
 | 安装中途断开 | 直接重新运行 `install.bat`，已完成资源会跳过 |
 | 自动转写无法使用 | 确认已安装 faster-whisper 与本地模型目录，或直接导入 SRT / VTT 字幕 |

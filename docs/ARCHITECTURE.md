@@ -197,10 +197,10 @@
 | 字幕/花字字体 | `assets/library/fonts/index.json` 与字体文件 | 仓库内置（含 20 款自研字体） |
 | 花字专用字体 | `assets/fonts/` | 仓库内置 |
 | 内置贴纸 | `assets/stickers/index.json` 与图片 | 仓库内置 |
-| 扩展贴纸库 | `assets/library/stickers/metadata/catalog.json` | 安装脚本从 GitHub Releases 下载 |
+| 扩展贴纸库 | `assets/library/stickers/metadata/catalog.json` | 优先读取 `offline_assets`，缺包时从 GitHub Releases 下载 |
 | 配乐 | `assets/library/music/index.json` 与音频 | 仓库内置（20 首 CC0） |
-| 人脸模型 | `assets/models/face_detection_yunet_2023mar.onnx` | 安装脚本从 GitHub Releases 下载 |
-| 本地语音模型 | `assets/models/faster-whisper-small/` | 安装脚本从 GitHub Releases 下载 |
+| 人脸模型 | `assets/models/face_detection_yunet_2023mar.onnx` | 优先读取 `offline_assets`，缺包时从 GitHub Releases 下载 |
+| 本地语音模型 | `assets/models/faster-whisper-small/` | 优先读取 `offline_assets`，缺包时从 GitHub Releases 下载 |
 | FFmpeg / FFprobe | `bin/ffmpeg.exe`、`bin/ffprobe.exe` | 安装脚本下载并校验 |
 | 门店档案 | `assets/stores/*.json` | 本地私有，未入库，缺失自动跳过 |
 | 商用素材库 | `commercial_assets/` | 可选外部目录，缺失自动跳过 |
