@@ -1,16 +1,51 @@
 # Editroom Windows 自动剪辑版
 
-## Windows 安装与资源下载（assets-v1）
+## 新电脑部署指南｜Windows 10 / 11 x64
 
-**在线安装**：下载[主分支源码 ZIP](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip)，完整解压。安装 Python 后双击 `install.bat`，成功后双击 `start.bat`。自动成片前请在设置中配置自己的 AI 接口，字幕复核未通过时不会导出。
+**先下载程序，再运行安装。** [下载最新 Windows 源码 ZIP](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip) · [预下载资源](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1)
 
-**预下载贴纸和模型**：从[资源发行页](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1)下载以下两个 ZIP，保持原名，不要解压。将它们放在与 `install.bat` 同级的 `offline_assets` 文件夹内，再运行安装程序。
+> 请使用上面的 `main` 源码。资源发行页底部的 `Source code (zip)` 是打标签时的旧快照，不是最新安装程序。正常在线安装无需 Git、GitHub CLI 或腾讯云账号。
 
-- [扩展贴纸库，约 1.27 GB](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-stickers.zip)
-- [人脸检测及语音识别模型，约 457 MB](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-models.zip)
+### 1. 准备电脑
 
-安装程序先检查已安装资源，缺失时优先使用本地 ZIP，再从 GitHub Releases 下载缺少的包。首次升级旧版可能重新安装资源。压缩包必须通过源码内固定的 SHA256 校验；本地包损坏时请替换或移走后重试。预下载仅覆盖贴纸和模型，首次安装 Python 依赖及 FFmpeg 仍可能需要联网。
+1. 建议使用 Intel 或 AMD 的 64 位 Windows 电脑。项目盘和系统临时目录都要留足空间，建议合计预留至少 10 GB，剪辑素材和导出空间另计。
+2. 从 [Python 官方网站](https://www.python.org/downloads/windows/) 安装 **Python 3.12 64 位**（推荐测试环境）。勾选安装 `pip`、启动器和 `Add python.exe to PATH`。重新打开 PowerShell，执行 `py -3 -V`；没有启动器则用 `python -V`。若打开 Microsoft Store，请安装正式解释器后再试。
+3. 解压整个程序到可写的短路径，例如 `D:\Editroom`。打开能同时看见 `install.bat`、`start.bat`、`main.py` 和 `requirements.txt` 的那一层。不要在压缩包内运行，也不要从旧电脑复制 `.venv`。
 
+### 2. 选择资源获取方式
+
+**在线安装（推荐）**：直接双击 `install.bat`。首次安装需要访问 Python 包源、gyan.dev 和 GitHub Releases 的下载服务。两个必需资源包合计约 1.72 GB，下载和解压期间不要关闭窗口。
+
+**网络较慢或多台电脑部署**：在另一台能联网的电脑下载下表前两个 ZIP，原名复制到 `install.bat` 同级的 `offline_assets` 文件夹，**不要解压**，再双击 `install.bat`。缺哪个包就联网下载哪个。此方式仅让贴纸和模型离线安装，Python 依赖和 FFmpeg 首装仍可能需要联网。
+
+| 下载链接 | 大小约 | 用途 |
+|---|---:|---|
+| [bangfu-stickers.zip](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-stickers.zip) | 1.27 GB | 自动安装，1500 张扩展贴纸 |
+| [bangfu-models.zip](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-models.zip) | 457 MB | 自动安装，人脸检测和本地语音识别 |
+| [bangfu-flower-v5.zip](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-flower-v5.zip) | 12.8 MB | 可选归档，索引格式不同，不要覆盖内置花字库 |
+| [bangfu-audio.zip](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/assets-v1/bangfu-audio.zip) | 297 MB | 可选归档，不含程序所需配乐索引，不会自动导入 |
+
+安装器对两个必需 ZIP 校验 SHA256。若提示离线包校验失败，请换成完整原包，或移走损坏的包后联网重试。无需手动解压到 `assets`。
+
+### 3. 确认环境可用
+
+看到 `Editroom Windows Core is ready` 后双击 `start.bat`。打开主界面后，导入一段本地素材，检查预览、声音和时间线。若要使用自动成片，还须在软件设置中填写自己的接口地址、模型名及密钥；AI 逐句复核不通过时不会导出。不要把密钥发到公开问题区。
+
+遇到启动失败，在程序目录空白处右键打开 PowerShell，依次执行以下命令。前四项检查依赖冲突、模块和两个媒体工具，最后一项以前台方式启动并显示错误：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -c "from PySide6 import QtWidgets; import cv2, av, PIL, faster_whisper, onnxruntime, rapidocr_onnxruntime, zhconv; print('OK')"
+.\bin\ffmpeg.exe -version
+.\bin\ffprobe.exe -version
+.\.venv\Scripts\python.exe main.py
+```
+
+- **多版本 Python**：安装器优先复用已有虚拟环境，否则优先用 `py -3`。如果它选错版本，在全新解压目录先运行 `py -3.12 -m venv .venv`，再运行 `install.bat`。
+- **找不到匹配的依赖版本**：核实使用 64 位 Python 3.12，检查包源是否可访问。不要混用系统 `pip` 和项目虚拟环境。
+- **DLL 加载失败**：检查系统更新，安装或修复 [Microsoft Visual C++ x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)，再重新启动程序。
+- **FFmpeg 下载或摘要失败**：检查 gyan.dev 连接，确认网络正常后重新安装，不要关闭校验。显卡编码不可用时可选择 CPU 导出。
+- **升级旧版**：先备份工程和自有素材，另解压最新 `main`，可复用两个离线 ZIP。验证新版本能打开工程后再处理旧目录。
 
 基于原 Editroom 开源项目移植的 Windows 桌面视频剪辑软件，并加入面向探店、口播短视频的自动成片与包装能力。
 
@@ -107,7 +142,7 @@
 |---|---|
 | 操作系统 | Windows 10 / 11 64 位 |
 | Python | 3.10 及以上（推荐 3.12），安装时勾选 `Add python.exe to PATH` |
-| 网络 | 首次安装需要访问 GitHub、PyPI、GitHub Releases、gyan.dev |
+| 网络 | 首次安装需要访问 PyPI、GitHub Releases、gyan.dev |
 | 磁盘空间 | 建议预留 8 GB 以上 |
 | FFmpeg | 无需手动安装，`install.bat` 会自动准备 |
 
@@ -159,8 +194,8 @@ Editroom Windows Core is ready. Run start.bat to launch it.
    - 使用 HTTPS 下载；
    - 下载 `.sha256` 校验文件并核对哈希；
    - 解压后验证两个可执行文件都能正常运行。
-5. 从项目 GitHub Releases 下载扩展贴纸库并解压到 `assets/library/stickers/`，随后逐条校验 `metadata/catalog.json` 引用的文件是否存在。
-6. 从项目 GitHub Releases 下载模型包，分别解压到：
+5. 优先使用离线包，否则从 GitHub Releases 下载扩展贴纸库并解压到 `assets/library/stickers/`，随后逐条校验 `metadata/catalog.json` 引用的文件是否存在。
+6. 优先使用离线包，否则从 GitHub Releases 下载模型包，分别解压到：
    - `assets/models/`：YuNet 人脸检测模型等；
    - `assets/models/faster-whisper-small/`：本地语音识别模型。
 7. 任意步骤失败都会输出失败原因并以非零状态码退出，不会虚假提示成功。
