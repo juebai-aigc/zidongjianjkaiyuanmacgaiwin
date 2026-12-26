@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "industries": {
+    "美业": {"samples": {"baseline": {"outcome": "accepted", "flowers": ["穿戴甲", "美甲", "款式多"], "stickers": ["闪电爆闪", "软陶爱心", "布贴点赞拇指"]}}},
+    "住宿": {"samples": {"baseline": {"outcome": "accepted", "flowers": ["庭院", "采光好", "免费取消"], "stickers": ["纸屑彩带雨", "黄油小太阳", "布贴点赞拇指"]}}},
+    "财税": {"samples": {"baseline": {"outcome": "accepted", "flowers": ["会计", "注册公司", "专职会计"], "stickers": ["软陶放大镜", "拼贴对话框", "铃铛提醒", "暖心信封纸偶"]}}}
+  }
+}
