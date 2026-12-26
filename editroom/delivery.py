@@ -1,6 +1,6 @@
 """交付标准的竖屏成片：一条口播素材进，一条包装好的成片出。
 
-规格照 25 条样例量出来的：720×1282、30fps、18–23 秒、约 2 秒一个镜头，
+规格照 25 条样例量出来的：720×1282、30fps、按口播自然收尾，
 底部口播字幕（数字标黄）、彩色花字加装饰、少量贴纸、
 配乐压在人声下面（侧链闪避），8.3 Mbps、整体响度约 −11.5 LUFS。
 """
@@ -18,13 +18,15 @@ import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import flowerlib, packaging, proofread, render, store as stores, templatelib, transcripts, vision, writer
+from . import flowerlib, packaging, preferences, proofread, render, store as stores, templatelib, transcripts, vision, writer
 from .media import probe_media
 from .model import (
     CLIP_AUDIO,
     CLIP_VIDEO,
+    AxisMove,
     CaptionBlock,
     CaptionStyle,
+    ZoomMove,
     Clip,
     MediaAsset,
     Project,
@@ -39,7 +41,7 @@ class DeliveryStandard:
     short_side: int = 720  # 竖屏的短边，720 → 720×1282
     long_side: int = 1282  # 画布长边：素材按铺满裁切，成片统一 720×1282
     fps: float = 30.0
-    seconds: float = 20.0  # 成片长度（样例 18–22 秒）
+    seconds: float | None = None  # 仅指定时长时用作选句参考
     shot_seconds: float = 2.0  # 一个镜头多长（样例平均 2.0 秒）
     caption_size: float = 0.043  # 基准字号，按成片字面大小和安全宽度校准
     caption_y: float = 0.79
@@ -113,6 +115,9 @@ class Delivery:
     _overlay_boxes: list = field(default_factory=list, repr=False)
     _decor: int = 0
     _suspect: list = field(default_factory=list, repr=False)
+    industry: str = '通用'
+    _industry_terms: list = field(default_factory=list, repr=False)
+    _icons: list = field(default_factory=list, repr=False)
 
     def passed(self) -> bool:
         return all(ok for _, ok, _ in self.checks)
@@ -230,6 +235,16 @@ def _aligned_pieces(joined: str, text: str, spans: list[tuple[int, int]]) -> lis
     return ["".join(chars) for chars in picked]
 
 
+_CUE_TERM = re.compile(
+    r'\d+(?:\.\d+)?(?:块钱|平米|元|块|折|斤|份|人|个|年|次|张|%)?|[a-zA-Z]+|'
+    r'游戏[币笔]|穿戴甲|度假酒店|酒店|反复使用|美甲|时间|抽不出|上班族|老板|自助|'
+    r'火锅|会计|代理记账|双床房|专职|一对一|使用|痕迹|学生党|轻松|换款|开业|定位')
+
+
+def _inside_term(text, pos):
+    return any(m.start() < pos < m.end() for pattern in (_PRICE, _CUE_TERM) for m in pattern.finditer(text))
+
+
 def speech_cues(
     sentences: list[dict],
     words: list[dict],
@@ -271,19 +286,27 @@ def speech_cues(
             continue
         lined = ''.join(corrected)
         breaks = set()
-        if len(lined) > max_chars:
+        if len(lined) > max_chars or finish - begin > MAX_CUE_SECONDS:
+            pauses = {len(re.sub(r'\s+', '', text[:m.start()])) for m in re.finditer(r'\s+', text)}
             candidates = []
             pos = 0
-            for piece in corrected[:-1]:
+            for i, piece in enumerate(corrected[:-1]):
                 pos += len(piece)
-                if not 4 <= pos <= len(lined)-4 or max(pos, len(lined)-pos) > max_chars:
+                if not 3 <= pos <= len(lined)-3 or max(pos, len(lined)-pos) > max_chars:
                     continue
-                if any(m.start()<pos<m.end() for m in _PRICE.finditer(lined)):
+                when = inside[i+1]['start']
+                if min(when - begin, finish - when) < .45 or _inside_term(lined, pos):
                     continue
-                if re.match(r'一家|普通人|就在|想吃|甜香|秘制|小吃|全部|还有|全都', lined[pos:]):
-                    candidates.append(pos)
+                score = abs(pos-len(lined)/2) + 3 * max(0., max(when-begin, finish-when) - MAX_CUE_SECONDS)
+                if lined[:pos].endswith('我是'):
+                    score -= 9
+                elif pos in pauses or re.match(r'我是|这家|一家|普通人|就在|想吃|甜香|秘制|小吃|全部|还有|还能|全都|自己|款式|拿下|不用', lined[pos:]) or lined[:pos].endswith('这家'):
+                    score -= 8 if lined[pos:].startswith(('我是', '不用')) else 4
+                elif len(lined) <= max_chars + 1 and finish - begin <= MAX_CUE_SECONDS:
+                    continue
+                candidates.append((score, pos))
             if candidates:
-                breaks.add(min(candidates, key=lambda p: abs(p-len(lined)/2)))
+                breaks.add(min(candidates)[1])
         consumed = 0
         chunk = ""
         start: float | None = None
@@ -306,7 +329,7 @@ def speech_cues(
             head_punct = piece[0] in "，。！？、,.!?;；:：）)」』"
             # 不把短句尾拆成随后会被过滤的独立字幕。
             short_tail = finish - word_start < 0.3 or (position == len(inside) - 1 and len(piece) == 1)
-            too_long = chunk and not glued and not head_punct and not short_tail and (
+            too_long = chunk and not glued and not head_punct and not short_tail and not _inside_term(lined, consumed) and (
                 consumed in breaks or len(chunk) + len(piece) > max_chars
                 or word_start - start > MAX_CUE_SECONDS
                 or chunk[-1] in "，。！？、,.!?;；:："
@@ -332,12 +355,13 @@ def speech_cues(
         begin = cue.start
         while len(text) > max_chars + 2 and stop - begin >= 0.6:
             cuts = [i for i in range(1, min(len(text), max_chars + 2))
-                    if not (text[i - 1].isdigit() and text[i] in '0123456789.元块折斤份人%')
-                    and not (text[i - 1] == '.' and text[i].isdigit())]
+                    if not _inside_term(text, i)]
             if not cuts:
                 break
             target = min(max_chars, len(text) / 2)
-            cut = min(cuts, key=lambda i: abs(i - target) - (3 if text[i - 1] in '，。！、；' else 0))
+            cut = min(cuts, key=lambda i: abs(i - target) - (
+                8 if i >= 3 and text[i:].startswith('我是') else
+                3 if text[i - 1] in '，。！、；' or text[i:].startswith('不用') else 0))
             split = max(begin + 0.3, min(stop - 0.3, begin + (stop - begin) * cut / len(text)))
             cleaned.append(CaptionBlock(round(begin, 3), round(split, 3), text[:cut]))
             begin, text = split, text[cut:]
@@ -452,7 +476,7 @@ def punch_phrases(cues: list[CaptionBlock], limit: int | None = None) -> list[tu
 # 汉语里本来就叠的词，扫「重复字」时不能误报
 _DOUBLE_WORDS = frozenset({
     "看看", "试试", "谢谢", "刚刚", "天天", "慢慢", "多多", "好好", "常常", "明明",
-    "妈妈", "爸爸", "奶奶", "爷爷", "哥哥", "姐姐", "弟弟", "妹妹", "宝宝", "星星",
+    "坐坐", "粑粑", "尝尝", "娃娃", "妈妈", "爸爸", "奶奶", "爷爷", "哥哥", "姐姐", "弟弟", "妹妹", "宝宝", "星星",
     "哈哈", "嘻嘻", "呵呵", "往往", "渐渐", "偷偷", "悄悄", "恰恰", "仅仅", "偏偏",
     "点点", "片片", "朵朵", "阵阵", "条条", "块块", "样样", "个个", "顿顿", "口口",
 })
@@ -481,7 +505,7 @@ def suspect_cues(cues: list[CaptionBlock]) -> list[str]:
             (
                 text[at : at + 2]
                 for at in range(len(text) - 1)
-                if text[at] == text[at + 1] and text[at : at + 2] not in _DOUBLE_WORDS
+                if text[at] == text[at + 1] and not text[at].isdigit() and text[at : at + 2] not in _DOUBLE_WORDS
             ),
             "",
         )
@@ -531,19 +555,44 @@ def _ensure_qt() -> None:
     QGuiApplication([])
 
 
-def _out_point(sentences: list[dict], seconds: float) -> float:
-    """收在句子说完的地方：样例都是整句收尾，不会切半句。"""
-    wanted = seconds
-    best: float | None = None
-    for sentence in sentences:
-        stop = float(sentence.get("end") or 0.0)
-        if stop < 4.0 or stop > wanted + 2.5:
+def _out_point(path, sentences, words, seconds, duration, fps, dead=()):
+    """只在完整句后的实际低能量区间收尾；连续讲话时宁可保留到原片末尾。"""
+    import numpy as np
+
+    limit = _frame(duration, fps)
+    if not sentences:
+        return limit
+    ends = [float(s['end']) for s in sentences]
+    ends[-1] = max(ends[-1], max((w['end'] for w in words), default=0.))
+    choices = [len(ends) - 1]
+    if seconds and seconds > 0:
+        choices = sorted(range(len(ends)), key=lambda i: abs(ends[i] - seconds))
+    for i in choices:
+        end = ends[i]
+        last = i == len(ends) - 1
+        if last and duration - end <= .5:
+            return limit
+        following = duration if last else float(sentences[i + 1]['start'])
+        if not last:
+            following = min(following, min((w['start'] for w in words if w['start'] >= end), default=following))
+        if following - end < .14 or any(w['start'] < end < w['end'] for w in words):
             continue
-        if best is None or abs(stop - wanted) < abs(best - wanted):
-            best = stop
-    if best is None:
-        return wanted
-    return min(seconds + 2.5, max(seconds - 2.5, best))
+        start = max(0., end - .5)
+        pcm = subprocess.check_output([
+            render.require_binary('ffmpeg'), '-v', 'error', '-ss', str(start), '-i', str(path),
+            '-t', str(min(following, end + 1.2) - start), '-vn', '-ac', '1', '-ar', '16000', '-f', 's16le', '-'])
+        samples = np.frombuffer(pcm, dtype='<i2').astype(float)
+        if samples.size < 160 * 12:
+            continue
+        energy = (samples[:samples.size // 160 * 160].reshape(-1, 160) ** 2).mean(axis=1)
+        quiet = energy <= max(100., energy.max() * .002)
+        for j in range(int(np.ceil((end - start) * 100)), len(quiet) - 11):
+            if not quiet[j:j + 12].all():
+                continue
+            stop = _frame(start + j / 100 + .09, fps)
+            if stop < following and not any(a < stop < b for a, b in dead):
+                return stop
+    return limit
 
 
 _SPAN_START = re.compile(r"(?:black|freeze)_start:\s*([0-9.]+)")
@@ -596,17 +645,6 @@ def dead_spans(path: str | Path) -> list[tuple[float, float]]:
     return merged
 
 
-def _clear_of(moment: float, dead: list[tuple[float, float]], limit: float) -> float:
-    """成片收尾点别落在黑帧/定格里，往前提或往后挪到段落边缘。"""
-    for start, stop in dead:
-        if start < moment < stop:
-            if start >= 8.0:
-                return start
-            if stop <= limit - 0.2:
-                return stop
-    return moment
-
-
 def _shot_bounds(cuts: list[float], out: float, dead: list[tuple[float, float]] = ()) -> list[float]:
     """镜头切点：素材自己的切点，加上起止；太碎的合并到 0.8 秒以上。
 
@@ -614,7 +652,7 @@ def _shot_bounds(cuts: list[float], out: float, dead: list[tuple[float, float]] 
     """
     points = [0.0]
     for moment in cuts:
-        if moment <= 0.35 or moment >= out - 0.35:
+        if moment <= 0 or moment > out - 0.8:
             continue
         if any(start - 0.30 <= moment <= stop + 0.30 for start, stop in dead):
             continue
@@ -623,6 +661,84 @@ def _shot_bounds(cuts: list[float], out: float, dead: list[tuple[float, float]] 
         points.append(moment)
     points.append(out)
     return points
+
+
+def _frame_edges(path):
+    import cv2
+    import numpy as np
+    cap = cv2.VideoCapture(str(path))
+    fps = cap.get(cv2.CAP_PROP_FPS)
+    changes = []
+    prev = None
+    try:
+        while True:
+            ok, image = cap.read()
+            if not ok:
+                break
+            frame = cv2.resize(image, (54, 96), interpolation=cv2.INTER_AREA)
+            if prev is not None:
+                diff = cv2.absdiff(frame, prev).mean(axis=2)
+                # 大范围突变才算切镜，避免字幕、贴纸或局部动作触发。
+                changes.append(float(diff.mean()) if (diff > 18).mean() > .38 else 0.)
+            prev = frame
+    finally:
+        cap.release()
+    if prev is None or not fps:
+        return []
+    cuts = [(i+1)/fps for i, value in enumerate(changes)
+            if value > 22 and value > 2*np.median(changes[max(0,i-6):i+7])]
+    return [0., *cuts, (len(changes)+1)/fps]
+
+
+def _smooth_shots(cuts, out, bounds, minimum=1., fps=30.):
+    # [时间线起止，实际保留的源画面起止]。仅在相邻画面有余量时延展，音频不动。
+    edges = [0., *cuts, out]
+    spans = [[a,b,a,b] for a,b in zip(edges,edges[1:]) if b > a]
+    for shot in sorted(spans, key=lambda s: s[1]-s[0]):
+        a,b,src,end = shot
+        if b-a > minimum + 1e-6 or a != src or b != end:
+            continue
+        i = spans.index(shot)
+        left = spans[i-1] if i else None
+        right = spans[i+1] if i+1 < len(spans) else None
+        # 密集连续运动不按一串独立闪帧处理。
+        if left and right and min(left[1]-left[0], right[1]-right[0]) < .55 and b-a > .10:
+            continue
+        def room(s):
+            if not s or s[3]-s[2] < max(.5,b-a):
+                return 0
+            return max(0, int(((s[3]-s[2])/.60 - (s[1]-s[0]))*fps + 1e-6))
+        l,r = room(left),room(right)
+        frames = round((b-a)*fps)
+        if l+r < frames or not frames:
+            continue
+        take = min(l, max(frames-r, round(frames*l/(l+r))))
+        if take:
+            left[1] = b if take == frames else a + take/fps
+        if take < frames:
+            right[0] = a + take/fps
+        spans.pop(i)
+    points = set(bounds)
+    replacements = {}
+    for a,b,src,end in spans:
+        if a != src or b != end:
+            points = {t for t in points if not a < t < b} | {a,b}
+            replacements[a] = (src,(end-src)/(b-a))
+    points = sorted(points)
+    return [(a,b,*replacements.get(a,(a,1.))) for a,b in zip(points,points[1:])]
+
+
+def _store_correction(name, original, retold):
+    if len(name) < 5 or name in original or not re.fullmatch(r'[一-龥]+', name):
+        return None
+    for i in range(len(retold) - len(name) + 1):
+        heard = retold[i:i + len(name)]
+        old = original[i:i + len(name)]
+        if (len(old) == len(name) and old.endswith(name[-3:]) and re.fullmatch(r'[一-龥]+', old)
+                and sum(a != b for a, b in zip(heard, name)) <= 1
+                and re.findall('[零一二三四五六七八九十百千万]', old) == re.findall('[零一二三四五六七八九十百千万]', name)):
+            return old, name
+    return None
 
 
 def _script_beside(path: str | Path) -> str:
@@ -730,7 +846,8 @@ def build(
     omit_sentences: tuple[int, ...] = (),
 ) -> Delivery:
     """把一条口播素材铺成成片工程：镜头、字幕、花字、贴纸、配乐。"""
-    seconds = seconds or standard.seconds
+    if seconds is None:
+        seconds = standard.seconds
     fps = standard.fps
     _ensure_qt()
     packaging.library_fonts()  # 素材库字体注册进来，花字才有艺术字可用
@@ -778,6 +895,44 @@ def build(
         script = _script_beside(asset.path)
     pairs = list(shop.pairs()) if shop else []
     heard = _transcript(sentences)
+    source_name = re.match(r'^(.{2,40})_探店视频(?:_|$)', Path(asset.path).stem)
+    if source_name and not shop:
+        name = _simple(source_name[1])
+        facts += f'\n素材标注门店名（只核对已说出的同音专名，不补全未说的内容）：{name}'
+        if name not in heard.replace(' ', ''):
+            retold, _ = spoken(asset.path, hint=name)
+            if retold:
+                # 复听与文件名只差一个字且原句尾部吻合时，按同一时段核准完整店名。
+                for line in sentences:
+                    for alt in retold:
+                        if line['start'] >= alt['end'] or alt['start'] >= line['end']:
+                            continue
+                        for price in re.findall(r'[零〇一二两三四五六七八九十百千万点\d]+圆一串', line['text']):
+                            corrected = price.replace('圆', '元')
+                            if corrected in alt['text']:
+                                pairs.append((price, corrected))
+                        pair = _store_correction(name, line['text'], alt['text'])
+                        if pair:
+                            pairs.append(pair)
+                            break
+                facts += '\n带店名复听的结果（仅供近音校对，店名用素材标注写法，数字、单位不变）：' + _transcript(retold)[:1500]
+    if '冷藏柜自己选串' in heard:
+        pairs.extend([('柠档冷藏柜', '明档冷藏柜'), ('宁当冷藏柜', '明档冷藏柜')])
+    if '两道三人餐' in heard:
+        pairs.append(('两道三人餐', '两到三人餐'))
+    if '柴火' in heard:
+        pairs.extend([('趴诺入味', '耙糯入味'), ('扒糯入味', '耙糯入味'), ('锅边磨贴', '锅边馍贴'), ('周末就业', '周末就约')])
+    if '游戏' in heard and re.search(r'乐园|投篮机|抓娃娃', heard):
+        pairs.extend([('游戏笔', '游戏币'), ('假期待娃放电', '假期带娃放电')])
+    if '酒店' in heard and '房' in heard:
+        pairs.extend([('高档行定位', '高档型定位'), ('全部展新', '全部崭新'), ('寒霜早', '含双早'),
+                      ('度假酒店酒店', '度假酒店')])
+    if '会计' in heard and '记账' in heard:
+        pairs.extend([('帐幕清晰', '账目清晰'), ('见帐记账', '建账记账')])
+    if '穿戴甲' in heard:
+        pairs.extend([('不上本甲', '不伤本甲'), ('摘带自由', '摘戴自由')])
+    if '火锅' in heard:
+        pairs.extend([('锅底位碟', '锅底味碟'), ('坐下直接开算', '坐下直接开涮'), ('军汤锅', '菌汤锅')])
     if re.search(r'火锅|锅底', heard) and '牛肉' in heard and re.search(r'先切牛肉|全州可用', heard):
         # 热词重听只佐证同一时段内的近音词，不用整段替换，避免添菜或重复句尾。
         review, _ = spoken(asset.path, hint='牛肉火锅，鲜切牛肉，锅底，涮，烫，蘸料，口感，荤素')
@@ -794,28 +949,21 @@ def build(
         facts=facts,
         extra_pairs=tuple(pairs),
     )  # 先过本地错字表，云端纠错并在合并调用里做
-    limit = max(1.0, asset.duration - 0.05)
-    out = min(_frame(_out_point(sentences, seconds), fps), _frame(limit, fps))
-    cuts = scene_cuts(asset.path)
-    dead = dead_spans(asset.path)  # 黑帧 / 长定格：这些点上一切就看得出跳帧
-    if dead:
-        notes.append(f"避开 {len(dead)} 处黑帧/定格")
-        out = _clear_of(out, dead, limit)
-        cuts = [moment for moment in cuts if moment < out]
-    # 交付下限 18.1 秒：口播收得早也不能交 17.x 秒的片子，结尾多留半秒画面
-    if out < 18.1 <= limit:
-        out = _frame(min(18.1, limit), fps)
-    # 不把补画面或避黑帧后的切点落在下一句中间。
-    boundaries = [float(s['end']) for s in sentences if 18.1 <= s['end'] <= min(limit, seconds + 2.5)]
-    if boundaries and any(s['start'] + .04 < out < s['end'] - .04 for s in sentences):
-        out = _frame(min(boundaries, key=lambda x: abs(x-out)), fps)
+    dead = dead_spans(asset.path)
+    out = _out_point(asset.path, sentences, words, seconds, asset.duration, fps, dead)
+    edges = _frame_edges(asset.path)
+    detected = edges[1:-1] if edges else scene_cuts(asset.path)
+    cuts = sorted({t for moment in detected if 0 < (t := _frame(moment, fps)) < out})
+    notes.append(f'按口播气口收尾 {out:.2f} 秒')
     omissions = []
     for number in sorted(set(omit_sentences), reverse=True):
         if not 1 <= number <= len(sentences):
             raise ValueError('删除句号超出转写范围')
         begin, finish = _speech_cut(asset.path, sentences, words, number-1, fps)
-        if not 0 <= begin < finish <= out or out-sum(y-x for x,y in omissions)-(finish-begin) < 18.1:
-            raise ValueError('删句超过成片范围或时长不足')
+        if number == len(sentences) and sentences[-1]['end'] <= out + 1 / fps:
+            finish = out
+        if not 0 <= begin < finish <= out or out-sum(y-x for x,y in omissions)-(finish-begin) < 1 / fps:
+            raise ValueError('删句超过成片范围或未保留完整画面')
         omissions.append((begin, finish))
         notes.append(f'整句删除 {begin:.3f}–{finish:.3f} 秒：{sentences[number-1]["text"]}')
     bounds = _shot_bounds(cuts, out, dead)
@@ -823,22 +971,6 @@ def build(
     a1 = project.tracks[1].id
 
     shots = 0
-    for start, stop in zip(bounds, bounds[1:]):
-        length = _frame(stop, fps) - _frame(start, fps)
-        if length < 1.0 / fps:
-            continue
-        project.clips.append(
-            Clip(
-                asset_id=asset.id,
-                kind=CLIP_VIDEO,
-                track_id=v1,
-                start=_frame(start, fps),
-                duration=length,
-                source_start=_frame(start, fps),
-                muted=True,
-            )
-        )
-        shots += 1
 
     # 声音整段保留：口播是连续的，切画面不动声音，就不会有跳句。
     project.clips.append(
@@ -877,6 +1009,7 @@ def build(
         for cue, raw in zip(cues, original):
             if '在心仪想开' in raw:
                 cue.text = raw.replace('在心仪想开', '在兴义想开')
+    industry_name = shop.name if shop else Path(asset.path).stem.split('_探店视频')[0]
     trusted = [cue.text for cue in cues]  # AI 出手前的可信字幕（已过 OCR 校对和本地错字表）
     brief = None
     if remote and cues:
@@ -886,6 +1019,7 @@ def build(
             total=out,
             script=script,
             facts=facts,
+            industries=list(preferences.catalog()),
         )
         if brief is None:
             notes.append(f"合并调用失败：{writer.LAST_ERROR or '未返回'}")
@@ -933,6 +1067,9 @@ def build(
                 cue.text = cue.text.replace(wrong,right)
         if '自助' in heard:
             cue.text = cue.text.replace('无限许用','无限享用').replace('随便哪','随便拿')
+        cue.text = proofread.apply(cue.text, [(bad, good) for bad, good in pairs if good in trusted[number-1]])
+    if pairs:
+        facts += '\n已校准的门店和行业用词：' + '、'.join(good for _, good in pairs if any(good in t for t in trusted))
     if calibrated:
         notes.append('校准字幕 ' + '；'.join(list(calibrated.values())[:3]))
     checked = writer.review_subtitles([c.text for c in cues], facts, remote)
@@ -946,15 +1083,47 @@ def build(
             raise ValueError(f'第{number}句金额或数字不一致')
         if xingyi and ('在心仪想开' in base or '在兴义想开' in base) and '在兴义' not in text:
             raise ValueError(f'第{number}句地名核对不一致')
+        if any(good in base and bad in text and good not in text for bad, good in pairs):
+            raise ValueError(f'第{number}句核对结果与已校准用词冲突')
         cue.text = text
     notes.append(f'AI 逐句核对通过 {len(checked)} 条')
+    industry, industry_terms = preferences.resolve_industry(
+        industry_name, [c.text for c in cues], getattr(brief, 'industry', None))
+    guide = preferences.guidance(industry)
+    notes.append(f"剪辑飞轮：{industry}，参考 {guide['count']} 条样本")
+    minimum = guide['short_shot']
+    # 删句接点分区规划，避免把已经删掉的画面拉回成片。
+    limits = [0., *(t for pair in sorted(omissions) for t in pair), out]
+    shots_plan = []
+    for lo, hi in zip(limits, limits[1:]):
+        if hi <= lo:
+            continue
+        if (lo,hi) in omissions:
+            shots_plan.append((lo,hi,lo,1.))
+            continue
+        local = [t-lo for t in cuts if lo < t < hi]
+        points = [0., *(t-lo for t in bounds if lo < t < hi), hi-lo]
+        for a,b,src,speed in _smooth_shots(local, hi-lo, points, minimum, fps):
+            shots_plan.append((_frame(a+lo,fps),_frame(b+lo,fps),_frame(src+lo,fps),speed))
+    retimed = [row for row in shots_plan if row[3] != 1.]
+    notes.append(f'短镜检查范围 {minimum:.1f} 秒，调整 {len(retimed)} 段画面，保留原声')
+    if retimed:
+        cuts = sorted({t for t in cuts if not any(a < t < b for a,b,_,_ in retimed)}
+                      | {t for a,b,_,_ in retimed for t in (a,b) if 0 < t < out})
+    for start,stop,source_start,speed in shots_plan:
+        if stop <= start:
+            continue
+        project.clips.append(Clip(asset_id=asset.id, kind=CLIP_VIDEO, track_id=v1,
+                                  start=start, duration=stop-start, source_start=source_start,
+                                  speed=speed, muted=True))
+        shots += 1
     suspect = suspect_cues(cues)
     if suspect:
         notes.append("可疑字幕：" + "；".join(suspect[:3]))
     # R4 结尾收束：最后 3 秒不再出新花字，所以选词阶段就只看结尾之前的句子，
     # 免得先挑中结尾的句子、剪掉之后只剩一两个花字。
     early = [cue for cue in cues if cue.start < out - 3.2]
-    words_used = _pack_words(early or cues, remote, notes, plan=brief.plan if brief else None)
+    words_used = _pack_words(early or cues, remote, notes, plan=brief.plan if brief else None, guide=guide)
     # 看图前先排定同轨显示区间，避免渲染时再顺延到其他镜头。
     scheduled = []
     seen = set()
@@ -996,7 +1165,9 @@ def build(
     words_used = scheduled
     step = 0.25
     moments = [step * index for index in range(int(out / step) + 1)]
-    people = _person_boxes(str(asset.path), moments) if moments else {}
+    samples = {t: next((src + (t-a)*speed for a,b,src,speed in retimed if a <= t < b), t) for t in moments}
+    detected = _person_boxes(str(asset.path), list(samples.values())) if moments else {}
+    people = {t: detected[src] for t, src in samples.items() if src in detected}
     # 落点交给多模态模型看图定：它认得侧脸、也看得见哪里是空的
     layout = None
     placement = vision.place(
@@ -1058,33 +1229,12 @@ def build(
     project.caption_style.highlight_words = list(dict.fromkeys(_subtitle_keywords() + products))
     _fit_caption_size(project)
     notes.append(f"字幕字体 {project.caption_style.font}，字号 {round(project.caption_style.size * project.height)} px")
-    stickers = _pack_stickers(project, flowers_drawn, own_flower_boxes, fps, layout, people, flower_boxes, out, omissions)
+    icons = []
+    stickers = _pack_stickers(project, flowers_drawn, own_flower_boxes, fps, layout, people, flower_boxes, out, omissions, cuts, guide=guide, icons=icons)
     labels = _pack_labels(project, cues, folder, people, flower_boxes, words_used)
     for a, b in omissions:
         gap = b-a
         project.remove_range(a,b)
-        # 删除后若只余几帧旧镜头，用紧邻完整镜头覆盖，下一切点恢复原始同步。
-        scenes = sorted({_frame(t, fps) for t in cuts})
-        for clip in list(project.clips):
-            if clip.track_id != v1:
-                continue
-            if abs(clip.start-a) < .001:
-                edge = next((t for t in scenes if b+.001 < t <= b+.25), None)
-                if edge is not None:
-                    if clip.duration <= edge-b+.001:
-                        following = next((c for c in project.clips if c.track_id == v1 and abs(c.start-clip.end)<.001), None)
-                        if following and following.duration >= .6:
-                            following.speed = following.duration / (following.duration + clip.duration)
-                            following.duration += clip.duration
-                            following.start = a
-                            project.clips.remove(clip)
-                    elif clip.duration-(edge-b) >= .6:
-                        clip.source_start = edge
-                        clip.speed = (clip.duration-(edge-b))/clip.duration
-            elif abs(clip.end-a)<.001:
-                edge = next((t for t in reversed(scenes) if a-.25 <= t < a-.001), None)
-                if edge is not None and clip.duration-(a-edge) >= .6:
-                    clip.speed = (clip.duration-(a-edge))/clip.duration
         for clip in project.clips:
             if clip.track_id == a1:
                 if abs(clip.end-a)<.001:
@@ -1140,6 +1290,7 @@ def build(
         _overlay_boxes=list(flower_boxes),
         _decor=decor_drawn,
         _suspect=list(suspect),
+        industry=industry, _industry_terms=industry_terms, _icons=icons,
     )
 
 
@@ -1230,6 +1381,7 @@ def _pack_words(
     remote: dict | None = None,
     notes: list | None = None,
     plan=None,
+    guide=None,
 ) -> list[tuple[str, float, float, str]]:
     """采用 AI 花字决策；仅在模型不可用时回落本地候选。"""
     model_flowers = list(plan.flowers) if plan is not None else []
@@ -1267,13 +1419,22 @@ def _pack_words(
                 picked.append((phrase, item[1], min(item[2], cue.end), kind))
     else:
         picked = []
+    guide = guide or {}
+    density = preferences.density(guide, 'flower_density')
+    if density < 0:
+        return sorted(picked, key=lambda x: x[1])
     used = {p[0] for p in picked}
+    learned = [term for term, count in guide.get('flowers', {}).items() if count >= 2]
     for cue in cues:
         found = _phrase_for(cue)
+        if not _price_tokens(cue.text) and not re.search(r'不|无|没|别|除|非', cue.text):
+            term = next((w for w in learned if w in cue.text and w not in used and not _boring(w)), None)
+            if term:
+                found = (term, 'category')
         if found is None:
             continue
         phrase, kind = found
-        if len(phrase)<2 or phrase in used or any(abs(cue.start - item[1]) < 1.8 for item in picked):
+        if len(phrase)<2 or phrase in used or any(abs(cue.start - item[1]) < (1.5 if density > 0 else 1.8) for item in picked):
             continue
         picked.append((phrase, cue.start, min(cue.end, cue.start + 2.4), kind))
         used.add(phrase)
@@ -1439,7 +1600,7 @@ def _sticker_table() -> dict[str, Path]:
     return _STICKER_INDEX
 
 
-_PRICE_CUE = re.compile(r'\d+(?:\.\d+)?(?:元|块)|[一二三四五六七八九十百]+(?:元|块钱)|人均\d|团购价|优惠券|打折|折扣')
+_PRICE_CUE = re.compile(r'\d+(?:\.\d+)?(?:元|块)|[一二三四五六七八九十百]+(?:元|块钱)|人均\d|团购价|优惠|打折|折扣|报价|收费|游戏币')
 _PRICE_ICON = re.compile(r'优惠_价格_交易|钱袋|礼券|优惠|金币|折扣|钞票|红包|钱包|人民币|金钱|价格|代金券')
 _STICKER_STRONG_CUE = re.compile(
     r'\d+(?:\.\d+)?(?:元|块)|人均\d|团购价|优惠券|打折|折扣|'
@@ -1447,62 +1608,48 @@ _STICKER_STRONG_CUE = re.compile(
     r'开心|喜欢|好玩|惊喜|推荐|满意|放心|靠谱|划算|效率|流程|便捷|不用等|'
     r'训练|健身|跑步|发力|冲刺|运动|减脂|塑形|器械|团课|淋浴|储物|月卡|'
     r'环境|氛围|灯光|星空|排队|人气|点赞|好评|口碑|五花肉|海鲜|自助|甜品|水果|'
+    r'增肌|有氧|齐全|宽敞|整洁|贴心|精致|烤肉|火锅|牛肉|管够|随便拿|无限享用|过瘾|'
     # 跨行业：火锅烧烤、烘焙咖啡、美业、宠物、亲子、住宿、口腔、摄影
     r'锅底|牛油|毛肚|鸭肠|肥牛|现烤|现切|面包|蛋糕|咖啡|拿铁|奶茶|'
-    r'皮肤管理|补水|头疗|烫染|美甲|美睫|脱毛|洗车|打蜡|镀晶|保养|'
-    r'宠物|寄养|驱虫|亲子|乐园|蹦床|海洋球|民宿|大床房|停车|'
+    r'皮肤管理|补水|头疗|烫染|美甲|穿戴甲|美睫|脱毛|洗车|打蜡|镀晶|保养|'
+    r'宠物|寄养|驱虫|亲子|遛娃|乐园|娃娃|赛车|投篮|游戏币|蹦床|海洋球|民宿|大床房|停车|'
+    r'会计|记账|报税|年报|发票|合同|账目|报价|收费|注册公司|'
     r'洗牙|正畸|种植牙|写真|妆造|精修|探店|新店|开业'
 )
 
 
-def _sticker_needed(phrase: str, context: str) -> bool:
-    return bool(_STICKER_STRONG_CUE.search(f'{phrase} {context}'))
-
-
-def _pick_sticker(
-    phrase: str,
-    hint: dict | None = None,
-    used: set | None = None,
-    context: str = "",
-) -> Path | None:
-    """优先匹配本地库的原词与别名，再看模型和模板推荐，按文件名去重。"""
-    table = _sticker_table()
-    used = used if used is not None else set()
-    skip_names = {"标签蓝", "标签红", "标签绿", "标签黄", "标签橙"}  # 空白标签底，不适合当贴纸
-    named = str((hint or {}).get("sticker_name") or "").strip()
+def _pick_sticker(phrase: str, hint: dict, used: set[str], scores=None) -> Path | None:
+    """只从本句匹配，不借邻句的实物或价格；AI 点名优先，重复时换同义款。"""
     from . import stickerlib
 
-    local = stickerlib.name_map()
-    direct = sorted((name for name in local if len(name) >= 2 and name in phrase), key=len, reverse=True)
-    aliases = [name for word in sorted(stickerlib.ALIAS_NAMES, key=len, reverse=True)
-               if len(word) >= 2 and word in phrase for name in stickerlib.ALIAS_NAMES[word]]
-    no_sticker = (hint or {}).get('no_sticker') == 'explicit_skip'
-    if no_sticker or re.search(r'不含|没有|不加|不放|无辣|不辣|别再|除了|不吃|不是|不卖', phrase):
+    if hint.get('no_sticker') == 'explicit_skip' or re.search(
+        r'不含|不加|不放|无辣|不辣|别再|除了|不吃|不是|不卖|'
+        r'不用[^，。；,;]{0,10}(?:排队|等待|等)|无需[^，。；,;]{0,8}(?:排队|等待)|不排队',
+        phrase,
+    ):
         return None
-    visual = bool(named and (hint or {}).get('sticker_subject'))
-    exact = sorted((n for n in vision.VISUAL_NAMES if len(n) >= 2 and n in phrase), key=len, reverse=True)
-    semantic = stickerlib.semantic_candidates(f"{phrase} {context}".strip(), set(stickerlib.name_map()), limit=8)
-    # 模型点名的贴纸优先；名字合法但没有坐标时也要能落地
-    candidates = ([named] if named else []) + ([] if visual else exact + direct + aliases + semantic)
-    if not visual:
-        candidates.extend(n for n in FOOD_STICKERS if n in phrase)
-        candidates.extend(name for key,name in [('烤肉','夹子翻动烤肉'), ('健身','肌肉'), ('减脂','肌肉'), ('器械','肌肉'), ('储物','储物柜'), ('淋浴','洗澡')] if key in phrase)
-        if _PRICE_CUE.search(phrase):
-            candidates.append('靛蓝绒面钱袋')
-        candidates.extend(n for n in table if len(n) >= 2 and n in phrase)
-    prices = []
+    table = _sticker_table()
+    candidates = [hint.get('sticker_name')]
+    matched = stickerlib.semantic_candidates(phrase, set(table))
+    if scores:
+        matched.sort(key=lambda n: -scores.get(n, 0) if scores.get(n, 0) >= 2 else 0)
+    candidates.extend(matched)
+    candidates.extend(n for n in FOOD_STICKERS if n in phrase)
+    if _PRICE_CUE.search(phrase):
+        candidates.append('靛蓝绒面钱袋')
+    price = None
     for name in dict.fromkeys(candidates):
-        path = local.get(name) or table.get(name)
-        if not path or name in skip_names or not path.is_file() or path.stem in used:
+        path = table.get(name)
+        if not path or name.startswith('标签') or not path.is_file() or path.stem in used:
             continue
-        if _PRICE_ICON.search(str(path)):
-            if _PRICE_CUE.search(phrase):
-                prices.append(path)
+        if name == '免费' and path.parent.name == 'openmoji':  # 图中只有英文 FREE
+            continue
+        if _PRICE_ICON.search(f'{name} {path}'):
+            if _PRICE_CUE.search(phrase) and not price:
+                price = path
             continue
         return path
-    if prices:
-        return prices[0]
-    return None
+    return price
 
 
 def _pack_stickers(
@@ -1515,85 +1662,105 @@ def _pack_stickers(
     boxes: list,
     total: float,
     omissions=(),
+    cuts=(),
+    *, guide=None, icons=None,
 ) -> int:
-    """画面、台词各自提名，先排实物，最后排价格；同轨不挤占。"""
+    """逐帧提名，按本句和镜头收尾。AI 明确跳过的画面不再用关键词补贴。"""
     used: set[str] = set()
     motifs: dict[str, int] = {}
     occupied = []
-    events = []
     anchors = list(zip(flowers, own_boxes, strict=True))
-    for start, hint in (layout or {}).items():
-        if hint.get('sticker_name'):
-            # 模型选了名字但坐标缺失/越界时照样落地，位置交给本地避让逻辑补
-            events.append((start, hint['sticker_name'], hint, 'AI'))
-    for cue in project.captions:
-        # 同一句的明确模型决策不能被本地关键词再次触发覆盖。
-        if any(cue.start-.02 <= t < cue.end-.02 and (h.get('sticker_name') or h.get('no_sticker') == 'explicit_skip')
-               for t,h in (layout or {}).items()):
-            continue
-        events.append((cue.start, cue.text, {}, '台词'))
-        for (phrase, start, _, _), _box in anchors:
-            if cue.start-.02 <= start < cue.end-.02:
-                events.append((start, phrase, {}, '花字'))
     plans = []
     blocked = {"无候选": 0, "占位冲突": 0, "无安全落点": 0, "超上限": 0}
-    for start, phrase, hint, source in events:
-        at = _frame(start + 0.12, fps)
-        if at >= total - 3:
-            continue
-        # 台词只看半句容易漏掉卖点，取前后 1 秒的口播做语义上下文（价格仍按本句判断）
-        near = " ".join(cue.text for cue in project.captions if abs(cue.start - start) <= 1.0)
-        # 本地回退只服务于“台词确实需要强调”的句子；普通介绍不因词库碰巧命中而贴图。
-        ai_explicit_skip = hint.get('no_sticker') == 'explicit_skip'
-        if source != 'AI' and (ai_explicit_skip or not _sticker_needed(phrase, near)):
-            blocked['无候选'] += 1
-            continue
-        target = _pick_sticker(phrase, hint, context=near)
-        if not target:
-            blocked['无候选'] += 1
-            continue
-        price = bool(_PRICE_ICON.search(str(target)))
-        priority = 3 if price else 0 if source == 'AI' else 1 if source == '台词' else 2
-        plans.append((priority, at, target, phrase, hint, source))
-    length = _frame(2.2, fps)
-    # 贴纸条数不写死：按成片长度算密度，短片 4 张、20 秒片 8–10 张，上限仍受画面避让约束。
-    cap = max(4, min(10, round(total / 2.4)))
-    for priority, at, target, phrase, hint, source in sorted(plans, key=lambda p: p[:2]):
+    sampled = set()
+    for start, hint in (layout or {}).items():
+        # 与视觉抽帧时间一致，图标名称不是台词，不能拿它匹配花字或判断否定句。
+        cue = next((c for c in project.captions if c.start <= start + .12 < c.end), None)
+        if hint.get('no_sticker') == 'explicit_skip' or hint.get('sticker_name') or hint.get('sticker_auto'):
+            if cue:
+                sampled.add(cue.start)
+            if hint.get('no_sticker') != 'explicit_skip':
+                plans.append((0 if hint.get('sticker_name') else 1, start, cue, hint))
+    for cue in project.captions:
+        if cue.start not in sampled:
+            # 召回由素材库统一决定，不用第二份关键词表拦掉已匹配的图案。
+            priority = 2 if _STICKER_STRONG_CUE.search(cue.text) else 3
+            plans.append((priority, cue.start, cue, {}))
+
+    guide = guide or {}
+    density = preferences.density(guide, 'sticker_density')
+    cap = min(10, round(total / {1: 2.0, 0: 2.4, -1: 4.0}[density]))
+    for priority, start, cue, hint in sorted(plans, key=lambda p: p[:2]):
         if len(used) >= cap:
             blocked['超上限'] += 1
             break
-        if any(at < b and at + length > a for a,b in omissions):
+        at = _frame(start + .12, fps)
+        phrase = cue.text if cue else ''
+        target = _pick_sticker(phrase, hint, used, guide.get('stickers'))
+        if not target:
+            blocked['无候选'] += 1
             continue
-        if target.stem in used and source != 'AI' and priority != 3:
-            target = _pick_sticker(phrase, hint, used=used) or target
-        if target.stem in used or any(abs(at - t) < length - 1e-6 for t in occupied):
+        motif = next((key for key in ('放大镜', '蒸汽', '星芒', '闪电', '爱心') if key in target.stem), '')
+        if _PRICE_ICON.search(str(target)):
+            motif = '价格'
+        if motif and motifs.get(motif, 0) >= (1 if motif == '价格' else 2):
             blocked['占位冲突'] += 1
             continue
-        motif = '价格' if priority == 3 else next((key for key in ('放大镜', '蒸汽', '星芒', '百香果') if key in target.stem), '')
-        # 同一类图标允许换款式出现两次，价格图标仍只放一次
-        if motif and motifs.get(motif, 0) >= (1 if motif == '价格' else 2) and source != 'AI':
+        # 视觉锚点只对原帧有效。台词候选可在本句后续镜头重新找空位。
+        starts = [at]
+        if cue and not hint:
+            starts.extend(_frame(t + .04, fps) for t in cuts if at < t < cue.end)
+            starts.extend(_frame(b + .3, fps) for _, b in occupied if at < b + .3 < cue.end)
+        windows = []
+        for t in sorted(set(starts)):
+            if t >= total - .95 or any(a <= t < b for a, b in omissions):
+                continue
+            if any(a - .28 <= t < b + .28 for a, b in occupied):
+                continue
+            stop = min(t + 1.65, cue.end + .12 if cue else total, total - .15,
+                       *(c for c in cuts if c > t), *(a for a, _ in omissions if a > t),
+                       *(a - .3 for a, _ in occupied if a > t))
+            length = _frame(stop - t, fps)
+            if length >= .7:
+                windows.append((t, length))
+        if not windows:
             blocked['占位冲突'] += 1
             continue
-        # 有关联花字时贴在花字旁，否则围绕字幕上沿寻找安全位置。
-        box = next((b for (word, t, span, _), b in anchors if t <= at < t + span and word in phrase),
-                   (at, length, 0.0, 0.68, 0.44, 0.045))
         w, h = _png_size(target)
         if not w or not h:
             continue
         aspect = h / w * CANVAS_ASPECT
-        scale = 0.09 if motif == '星芒' else 0.10 if motif == '价格' else 0.12
-        spot = _sticker_spot(scale, aspect, at, length, boxes, _crowd_span(people, at, length), box, hint, motif)
-        if spot is None:
+        scale = 0.16 if motif in ('价格', '星芒') else 0.19
+        for at, length in windows:
+            box = next((b for (word, t, span, _), b in anchors if t <= at < t + span and word in phrase),
+                       (at, length, 0.0, 0.63, 0.44, 0.045))
+            for span in dict.fromkeys((length, min(length, _frame(.9, fps)))):
+                spot = _sticker_spot(scale, aspect, at, span, boxes, _crowd_span(people, at, span), box, hint, motif)
+                if spot:
+                    length = span
+                    break
+            if spot:
+                break
+        else:
             blocked['无安全落点'] += 1
             continue
         x, y, scale = spot
-        packaging.add_sticker(project, target, at, length, x=x, y=y, scale=scale)
+        clip = packaging.add_sticker(project, target, at, length, x=x, y=y, scale=scale)
+        # 锁定中心，缩放全程只在已验收的最大占位内运动，不从画面中央飞过人脸。
+        soft = motif in ('蒸汽', '星芒', '爱心')
+        clip.fade_in, clip.fade_out = (.15 if soft else .08), .16
+        clip.transform.zoom_move = ZoomMove(mode='inOut', p2=.34 if soft else .21,
+                                            p3=length - .2, p4=length, from_scale=scale * (.68 if soft else .48))
+        clip.transform.x_move = AxisMove(from_value=x)
+        clip.transform.y_move = AxisMove(from_value=y)
         boxes.append((at, length, x, 0.5 + y, scale, scale * aspect))
+        if icons is not None:
+            icons.append(next(name for name, path in _sticker_table().items() if path == target))
         used.add(target.stem)
         motifs[motif] = motifs.get(motif, 0) + 1
-        occupied.append(at)
+        occupied.append((at, at + length))
         if os.environ.get("EDITROOM_DEBUG_DECOR"):
-            print(f"[sticker] {at:.2f} {source} {phrase} {scale:.3f} {target}", file=sys.stderr)
+            print(f"[sticker] {at:.2f}+{length:.2f} {'AI' if priority < 2 else '台词'} {phrase} {scale:.3f} {target}", file=sys.stderr)
     if os.environ.get("EDITROOM_DEBUG_DECOR"):
         print(f"[sticker] 提名 {len(plans)} 落地 {len(used)} 卡点 {blocked}", file=sys.stderr)
     return len(used)
@@ -2335,9 +2502,9 @@ def _sticker_spot(
     subject = hint.get("sticker_subject")
     heads = [_head_rect(box) for box in crowd]
     side = -1 if hint.get("side") == "left" else 1
-    for trial in dict.fromkeys((scale, 0.09)):
-        dx = (fw + trial) / 2 + 0.009
-        dy = (fh + trial * aspect) / 2 + 0.007
+    for trial in dict.fromkeys((scale, 0.12, 0.09)):
+        dx = (fw + trial) / 2 + 0.022
+        dy = (fh + trial * aspect) / 2 + 0.014
         sides = [fx + side * dx, fx - side * dx]
         if heads:
             sides.sort(key=lambda x: min(vision.subject_distance(0.5 + x, fy, head) for head in heads), reverse=True)
@@ -2351,8 +2518,13 @@ def _sticker_spot(
                 candidates.append((mid, top))
             if 'sticker_x' in hint and 'sticker_y' in hint:
                 candidates.append((hint['sticker_x'], 0.5 + hint['sticker_y']))
+            bottom = y1 + trial * aspect / 2 + .006
             candidates.extend(((x0 - 0.5 - trial / 2, (y0 + y1) / 2),
-                               (x1 - 0.5 + trial / 2, (y0 + y1) / 2), (mid, top)))
+                               (x1 - 0.5 + trial / 2, (y0 + y1) / 2), (mid, top), (mid, bottom)))
+            # 主体铺满画面时，沿内侧边缘找位，避开中心细节。
+            for edge in (x0 + trial / 2, x1 - trial / 2):
+                cx = max(.04 + trial / 2, min(.96 - trial / 2, edge)) - .5
+                candidates.extend((cx, y0 + (y1 - y0) * part) for part in (.25, .65, .45))
         if motif in ('蒸汽', '星芒'):
             candidates.extend((fx + offset * fw, fy - dy) for offset in (0.32 * side, -0.32 * side))
         candidates.extend((x, fy + offset * fh) for offset in (-0.16, 0, -0.4, 0.4) for x in sides)
@@ -2428,7 +2600,7 @@ def check_delivery(path: Path, report: "Delivery") -> list[tuple[str, bool, str]
                 [
                     ffprobe, "-v", "error",
                     "-show_entries",
-                    "stream=codec_name,width,height,r_frame_rate,bit_rate,channels,sample_rate",
+                    "stream=codec_name,width,height,r_frame_rate,bit_rate,channels,sample_rate,duration",
                     "-show_entries", "format=duration", "-of", "json", str(path),
                 ],
                 capture_output=True, text=True, encoding="utf-8", errors="replace",
@@ -2446,12 +2618,18 @@ def check_delivery(path: Path, report: "Delivery") -> list[tuple[str, bool, str]
     bitrate = int(video.get("bit_rate") or 0) / 1e6
     rows.append(("码率 7.6–8.6M", 7.6 <= bitrate <= 8.6, f"{bitrate:.2f}M"))
     duration = float((info.get("format") or {}).get("duration") or 0)
-    rows.append(("时长 18.1–22.3s", 18.1 <= duration <= 22.3, f"{duration:.2f}s"))
+    lengths = [duration, float(video.get('duration') or 0), float(audio.get('duration') or 0)]
+    rows.append(("音画时长符合剪辑计划", report.seconds > 0 and all(abs(t - report.seconds) <= .05 for t in lengths),
+                 f"计划 {report.seconds:.2f} 秒，画面 {lengths[1]:.2f} 秒，音频 {lengths[2]:.2f} 秒"))
     rows.append((
         "音频 aac 44.1k 双声道",
         str(audio.get("sample_rate")) == "44100" and audio.get("channels") == 2,
         f"{audio.get('sample_rate')}/{audio.get('channels')}ch",
     ))
+    edges = _frame_edges(path)
+    flashes = [f'{a:.2f}秒处{round((b-a)*30)}帧' for a,b in zip(edges,edges[1:]) if b-a < .35]
+    rows.append(('无瞬闪短镜', bool(edges) and not flashes,
+                 '、'.join(flashes[:6]) if flashes else ('逐帧检查通过' if edges else '无法解码')))
     lufs, peak = _loudness(path)
     rows.append(("响度 −15.9~−8.3", -15.9 <= lufs <= -8.3, f"{lufs:.1f} LUFS"))
     rows.append(("峰值 ≤ −1dBFS", 0.0 > peak >= -10.0 and peak <= -1.0, f"{peak:.1f} dBFS"))
@@ -2549,8 +2727,17 @@ def deliver(
     destination.parent.mkdir(parents=True, exist_ok=True)
     result = export_media(project, destination, settings, on_progress=on_progress)
     report.output = destination
-    report.seconds = result.duration
     report.checks = check_delivery(destination, report)
+    report.seconds = result.duration
+    if report.checks and report.passed() and report.industry != '通用':
+        # 只积累受控行业词和已落地的图案，绝不存原字幕、金额或门店专名。
+        terms = set(preferences.catalog().get(report.industry, '').split()) | set(CATEGORY_WORDS) | set(FOOD_WORDS)
+        terms.update(report._industry_terms)
+        flowers = {term for term in terms if len(term) >= 2 and any(term in f[0] for f in report._flowers)}
+        try:
+            preferences.observe(report.industry, source, flowers, report._icons, terms=report._industry_terms)
+        except OSError:
+            report.notes.append('未能写入本机行业飞轮，原成片已保留')
     failed = [f"{name}（{value}）" for name, ok, value in report.checks if not ok]
     if failed:
         report.notes.append("未达标：" + "；".join(failed))

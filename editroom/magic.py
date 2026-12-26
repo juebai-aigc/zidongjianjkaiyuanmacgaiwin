@@ -187,10 +187,10 @@ def _plan_one(project: Project, request: str, playhead: float = 0.0) -> Plan:
             result.reply = "素材库还是空的，先导入视频或图片。"
             return result
         seconds = _seconds_from(request)
-        args = {"seconds": seconds} if seconds and seconds >= 5 else {}
+        args = {"seconds": seconds} if seconds and seconds > 0 else {}
         result.steps.append(("delivery_edit", args))
         result.notes.append("按交付标准出成片")
-        span = f"约 {seconds:.0f} 秒" if args.get("seconds") else "约 20 秒"
+        span = f"参考 {seconds:g} 秒、按气口收尾的" if args else "按口播内容自然收尾的"
         result.reply = (
             f"按样例标准出一条{span}竖屏成片：约 2 秒一个镜头、口播字幕、花字、贴纸、配乐躲避人声。"
         )

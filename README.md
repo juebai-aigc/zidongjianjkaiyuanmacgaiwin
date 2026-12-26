@@ -1,4 +1,6 @@
-# Editroom Windows 自动剪辑版
+# Editroom Windows 自动剪辑版 v0.2.0
+
+**已安装上一版？** [获取轻量升级包](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/v0.2.0) · [升级步骤与版本说明](RELEASE_NOTES.md)。新电脑请按下方步骤完整安装。
 
 ## 新电脑部署指南｜Windows 10 / 11 x64
 

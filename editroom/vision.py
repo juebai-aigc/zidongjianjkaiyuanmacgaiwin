@@ -25,7 +25,7 @@ SAMPLE_INTERVAL = 0.5
 VISUAL_NAMES = ('火锅', '鸡腿', '鸡', '鱼', '牛排', '啤酒', '冰淇淋', '意面', '披萨', '摩天轮', '游乐园', '辣椒', '排骨', '米饭', '面条', '玉米', '锅气升腾', '火焰颠锅', '夹子翻动烤肉')
 
 PROMPT = """你是竖屏探店短视频的包装排版师。下面逐帧给你画面（每帧注明时间），
-逐帧结合画面和对应口播判断是否真的需要强调。贴纸不是装饰配额：只有画面主体清晰、台词明确强调卖点/动作/情绪/价格，或确实需要视觉指引时才安排；如果只是普通介绍、连接词或没有明确重点，必须 skip。台词非常需要时可以安排，即使画面没有同名实物；但必须能说明它强调的是哪句台词。花字同理，只在原句有值得放大的重点信息且画面适合承载时出现，不要为了凑数量生成。
+逐帧为具体卖点、动作、体验和情绪主动挑选贴纸。花字负责点题，贴纸负责表现动作、氛围或指引视线，两者可以同帧互补，分别决策。逐帧提名，不设数量目标；间隔、缩放和避让交给本地排版。花字只在原句有值得放大的重点信息且画面适合承载时出现。
 你的任务是给确实需要的花字和贴纸选落点，保证不遮人脸、不互相遮挡、不压字幕。
 
 画布：竖屏 720×1282。坐标归一化到 0–1，左上角是原点，x 向右、y 向下。
@@ -45,7 +45,7 @@ PROMPT = """你是竖屏探店短视频的包装排版师。下面逐帧给你�
 6. 一帧只有一个花字时，优先贴在人的斜上方（左肩上方或右肩上方），跟着人走；
    那一带要是脸或招牌字，就换到画面另一侧的空处。
 7. 多帧之间要让位置有变化：不要每帧都放同一个角落，跟着人被拍的方位走。
-8. 从清单选择 sticker.name。先判断“是否需要强调”：普通问候、连接词、泛泛介绍、没有具体主体或没有强信息的句子必须 skip；明确卖点、动作、情绪、细节、指引、价格或台词特别需要强调时才贴。看到火锅优先火锅；没有同名实物也可使用动作/氛围/情绪/指引图标，但 why 必须说明它对应的画面主体或台词重点。实物图标必须和画面或台词指的物品一致，不能拿相似物品充数；放大镜、星芒、闪电、点赞等可以跨行业，但只能强调当前已识别的细节、氛围、动作或反应。避开否定和对比项，不虚构商品。价格促销图标由本地单独限制，不选。选择多样化，间隔至少2.2秒。仅贴纸帧不返回花字。没有明确依据就 skip，不要为增加数量硬贴。
+8. 从清单选 sticker.name，优先本帧候选，why 简述依据。实物必须与画面或本句一致，不用类似商品代替。没有同名实物时优先选表现用途：如烤制用火苗、训练发力用肌肉或闪电、精细操作用放大镜、空间氛围用星芒、满意体验用点赞或爱心。不同卖点尽量换图。仅贴纸帧不返回花字。普通问候、连接词、无依据、否定或对比项明确 skip。卖点成立但拿不准图标、价格由本地匹配或位置难定时，返回 sticker.auto=true 并尽量提供 anchor 和 place，不要因已有花字或上一帧有贴纸而 skip。
 9. 结合当前视频题材与画面主体判断是否值得出花字；只有原句包含价格、品类、招牌卖点、关键动作、结果或强情绪，且画面能承载时才出。普通介绍、重复字幕、连接句和无信息量短语 skip。花字风格随视频而变，不同题材不可套同一模板；文字必须来自对应口播原句，不编造。花字颜色和字幕主色应与画面协调且对比清晰。
 
 10. 位置必须是「贴在该贴的东西旁边」：先用 subjects 把这一帧的主体框出来
@@ -313,7 +313,7 @@ def place(
         if gap < 1.15:
             break
         samples.append(('', at, at + 2.2, 'visual'))
-    for flower in samples:
+    for flower in sorted(samples, key=lambda item: item[1]):
         phrase, start, stop = str(flower[0]), float(flower[1]), float(flower[2])
         kind = str(flower[3]) if len(flower) > 3 else "food"
         shot = _shot(video, start + 0.12)
@@ -331,7 +331,7 @@ def place(
             caption = f'仅贴纸帧，当前口播「{said}」。结合画面与语义判断，返回主体框和贴纸锚点或跳过。'
         candidates = stickerlib.semantic_candidates(f"{said} {phrase}", inventory)
         if candidates:
-            caption += " 本帧向量候选（只能从中选择真实存在的贴纸，选中时用 subject anchor 指向相关主体；候选仅供参考）：" + "、".join(candidates) + "。"
+            caption += " 本帧推荐贴纸（也可从总清单选更匹配的图标，anchor 指向关联主体）：" + "、".join(candidates) + "。"
         frame_candidates.append(candidates)
         items.append((len(items) + 1, start, (shot, caption), (phrase, start, stop, kind, width)))
     if not items:
@@ -429,8 +429,11 @@ def place(
         name = ""
         if isinstance(sticker_row, dict):
             name = str(sticker_row.get("name") or "").strip()
-        if name in _known:
-            hint["sticker_name"] = name
+        if hint.get('no_sticker') != 'explicit_skip':
+            if name in _known:
+                hint['sticker_name'] = name
+            elif isinstance(sticker_row, dict) and (sticker_row.get('auto') or name):
+                hint['sticker_auto'] = True
         word = str(row.get("word") or "").strip()
         if 2 <= len(word) <= 7:
             place_result.words[round(start, 2)] = word

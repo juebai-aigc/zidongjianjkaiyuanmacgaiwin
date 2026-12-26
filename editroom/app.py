@@ -76,8 +76,10 @@ from . import bridge as agent_bridge
 from . import icons
 from . import improve
 from . import magic
+from . import preferences
 from . import theme
 from . import updates
+from . import writer
 from .beats import BeatError, beats_of_clip, cut_to_beat
 from .captions import CaptionError, layout as caption_layout, read_subtitles, transcribe, write_subtitles
 from .export import (
@@ -1347,6 +1349,191 @@ class SourceOverlay(QWidget):
         painter.end()
 
 
+class PreferenceSummaryThread(QThread):
+    def __init__(self, feedback: list[dict], remote: dict, parent: QWidget) -> None:
+        super().__init__(parent)
+        self.feedback = feedback
+        self.remote = remote
+        self.result = None
+
+    def run(self) -> None:
+        try:
+            self.result = writer.summarize_preferences(self.feedback, self.remote)
+        except Exception:  # 接口异常不影响本地档案，也不显示可能含敏感信息的异常文本。
+            self.result = None
+        finally:
+            self.remote.clear()
+
+
+class PreferencesDialog(QDialog):
+    """本地记录剪辑反馈，并让 API 生成待确认的偏好建议。"""
+
+    def __init__(self, window: "MainWindow") -> None:
+        super().__init__(window)
+        self.window_ref = window
+        self.setWindowTitle("剪辑偏好飞轮 · 分行业学习")
+        self.setMinimumWidth(560)
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(18, 16, 18, 14)
+        layout.setSpacing(10)
+        heading = QLabel("剪辑偏好飞轮 · 分行业学习")
+        heading.setStyleSheet("font-size: 14px; font-weight: 600;")
+        layout.addWidget(heading)
+        hint = QLabel(
+            "反馈默认只保存在本机。点击 API 归纳并确认后，才会发送最近 30 条反馈。请勿在备注中填写敏感信息。",
+            objectName="faint",
+        )
+        hint.setWordWrap(True)
+        layout.addWidget(hint)
+
+        form = QFormLayout()
+        self.industry = QComboBox()
+        self.industry.addItems(['通用', *preferences.catalog()])
+        project = window.project
+        if project:
+            self.industry.setCurrentText(preferences.classify(
+                project.assets[0].name if project.assets else '', ''.join(c.text for c in project.captions)))
+        self.sample = QComboBox()
+        form.addRow('适用行业', self.industry)
+        form.addRow('关联样片', self.sample)
+        self.outcome = QComboBox()
+        self.outcome.addItem("满意", "accepted")
+        self.outcome.addItem("需要返工", "revision")
+        self.outcome.addItem("退回重做", "rejected")
+        self.reason = QComboBox()
+        self.reason.addItems(["", "节奏", "字幕", "花字", "贴纸", "音乐", "镜头", "闪切", "其他"])
+        self.note = QLineEdit()
+        self.note.setPlaceholderText("可选：例如‘镜头再紧一点，花字少一些’")
+        form.addRow("结果", self.outcome)
+        form.addRow("原因", self.reason)
+        form.addRow("备注", self.note)
+        layout.addLayout(form)
+
+        self.status = QLabel(preferences.summary(), objectName="dim")
+        self.status.setWordWrap(True)
+        layout.addWidget(self.status)
+        self.suggestion = QTextEdit()
+        self.suggestion.setReadOnly(True)
+        self.suggestion.setPlaceholderText("API 归纳结果会显示在这里，确认后才会写入本地偏好档案。")
+        self.suggestion.setFixedHeight(100)
+        layout.addWidget(self.suggestion)
+        buttons = QHBoxLayout()
+        self.note.setMaxLength(500)
+        self.record_button = QPushButton("记录反馈")
+        self.record_button.clicked.connect(self._record)
+        self.analyze_button = QPushButton("API 归纳建议")
+        self.analyze_button.clicked.connect(self._analyze)
+        self.apply_button = QPushButton("保存建议到档案")
+        self.apply_button.setEnabled(False)
+        self.apply_button.clicked.connect(self._apply)
+        self._pending = None
+        self._worker = None
+        buttons.addWidget(self.record_button)
+        buttons.addWidget(self.analyze_button)
+        buttons.addWidget(self.apply_button)
+        buttons.addStretch(1)
+        layout.addLayout(buttons)
+        self.industry.currentTextChanged.connect(self._refresh_industry)
+        self._refresh_industry()
+
+    def _refresh_industry(self):
+        industry = self.industry.currentText()
+        self.sample.clear()
+        self.sample.addItem('仅记录行业反馈', '')
+        samples = preferences.load()['industries'].get(industry, {}).get('samples', {})
+        for key, item in reversed(samples.items()):
+            state = {'accepted':'认可', 'checked':'自动验收', 'revision':'返工', 'rejected':'退回'}[item['outcome']]
+            self.sample.addItem(f"{item['time']} · {state} · {len(item['stickers'])} 种图案", key)
+        self.status.setText(preferences.summary(industry=industry))
+        self._pending = None
+        self.suggestion.clear()
+        self.apply_button.setEnabled(False)
+
+    def _remote(self) -> dict:
+        settings = self.window_ref._settings
+        return {
+            "base_url": str(settings.value("magic_base_url", "") or ""),
+            "api_key": str(settings.value("magic_api_key", "") or ""),
+            "model": str(settings.value("magic_model", "") or ""),
+        }
+
+    def _record(self) -> None:
+        try:
+            preferences.record_feedback(
+                str(self.outcome.currentData()), self.reason.currentText(), self.note.text().strip(),
+                context={'industry': self.industry.currentText(), 'sample': self.sample.currentData()}
+            )
+        except OSError:
+            self.status.setText("无法写入本地档案，请检查目录权限。")
+            return
+        self._pending = None
+        self.apply_button.setEnabled(False)
+        self.suggestion.clear()
+        self._refresh_industry()
+        self.note.clear()
+
+    def _analyze(self) -> None:
+        if self._worker is not None:
+            return
+        self._pending = None
+        self.apply_button.setEnabled(False)
+        feedback = preferences.feedback_for(preferences.load(), self.industry.currentText())
+        if not feedback:
+            self.suggestion.setPlainText("请先记录至少一条反馈。")
+            return
+        remote = self._remote()
+        if not writer.available(remote):
+            self.suggestion.setPlainText("请先在设置中保存 Magic 接口和 API Key。")
+            return
+        if QMessageBox.question(
+            self, "发送反馈给 API？",
+            "将向设置中的服务发送最近 30 条反馈（结果、原因和备注），不包含视频或工程。继续吗？",
+            defaultButton=QMessageBox.StandardButton.No,
+        ) != QMessageBox.StandardButton.Yes:
+            self.suggestion.clear()
+            return
+        self.record_button.setEnabled(False)
+        self.analyze_button.setEnabled(False)
+        self.suggestion.setPlainText("正在归纳反馈…")
+        self.industry.setEnabled(False)
+        self._worker = PreferenceSummaryThread(feedback, remote, self)
+        self._worker.finished.connect(self._summary_ready)
+        self._worker.start()
+
+    def _summary_ready(self) -> None:
+        result = self._worker.result
+        self._worker.deleteLater()
+        self._worker = None
+        self.industry.setEnabled(True)
+        self.record_button.setEnabled(True)
+        self.analyze_button.setEnabled(True)
+        if not result:
+            self.suggestion.setPlainText("未生成建议：反馈证据不足，或 API 请求未成功。")
+            return
+        self._pending = result
+        self.apply_button.setEnabled(True)
+        lines = [str(result.get("summary") or "")]
+        lines.extend(f"{preferences.LABELS[key]}：{value}" for key, value in result["preferences"].items())
+        self.suggestion.setPlainText("\n".join(lines))
+
+    def _apply(self) -> None:
+        if self._pending is None:
+            return
+        try:
+            preferences.apply_suggestion(self._pending, industry=self.industry.currentText())
+        except OSError:
+            self.status.setText("无法写入本地档案，请检查目录权限。")
+            return
+        self._refresh_industry()
+        self.suggestion.setPlainText("已保存。下次剪辑会参考贴纸和花字密度，其他建议留档，不改变已有成片。")
+        self._pending = None
+        self.apply_button.setEnabled(False)
+
+    def done(self, result: int) -> None:
+        if self._worker is None:
+            super().done(result)
+
+
 class SettingsDialog(QDialog):
     """设置窗口（移植 SettingsView）：外观、时间线、在线更新与快捷键入口。"""
 
@@ -1406,6 +1593,10 @@ class SettingsDialog(QDialog):
         self.shortcuts_button = QPushButton("快捷键…")
         self.shortcuts_button.clicked.connect(self._open_shortcuts)
         form.addRow("", self.shortcuts_button)
+
+        self.preferences_button = QPushButton("剪辑偏好飞轮…")
+        self.preferences_button.clicked.connect(self._open_preferences)
+        form.addRow("", self.preferences_button)
 
         self.magic_url = QLineEdit(str(settings.value("magic_base_url", "") or ""))
         self.magic_url.setPlaceholderText("OpenAI 兼容地址，MiniMax 填 https://api.minimaxi.com/v1")
@@ -1482,6 +1673,12 @@ class SettingsDialog(QDialog):
     def _open_shortcuts(self) -> None:
         if self.window_ref is not None:
             self.window_ref.shortcut_settings()
+
+    def _open_preferences(self) -> None:
+        if self.window_ref is not None:
+            dialog = PreferencesDialog(self.window_ref)
+            dialog.exec()
+            dialog.deleteLater()
 
 
 class MissingMediaDialog(QDialog):

@@ -488,23 +488,25 @@ class _Graph:
 
     def animated_picture(self, source: str, clip: Clip, duration: float) -> str:
         """Zoom/pan over the clip: the framing is sampled every frame-ish and joined."""
-        count = min(max(int(round(duration * 12)), 2), 24)
+        frames = max(1, round(duration * self.fps))
+        count = min(max(int(round(duration * 12)), 2), 24, frames)
         outputs = "".join(f"[tr{position}]" for position in range(count))
         self.add_many(f"[{source}]split={count}{outputs}")
         labels: list[str] = []
         for position in range(count):
-            start = duration * position / count
-            span = duration * (position + 1) / count - start
-            frame = clip.transform.at(start + span / 2)
+            # 相邻动效片段共享同一个整数帧边界，避免按秒取整重复帧、后续贴纸累积延迟。
+            first = round(frames * position / count)
+            stop = round(frames * (position + 1) / count)
+            frame = clip.transform.at((first + stop) / (2 * self.fps))
             piece = self.add_filter(
-                f"[tr{position}]trim=start={start:.6f}:duration={span:.6f},"
+                f"[tr{position}]trim=start_frame={first}:end_frame={stop},"
                 f"setpts=PTS-STARTPTS",
                 "tp",
             )
             labels.append(self.move_stream(piece, frame))
         return self.add_filter(
             "".join(f"[{label}]" for label in labels)
-            + f"concat=n={count}:v=1:a=0,fps={self.fps:.6f},settb=AVTB",
+            + f"concat=n={count}:v=1:a=0,settb=AVTB,setpts=N/({self.fps:.6f}*TB),fps={self.fps:.6f},trim=end_frame={frames}",
             "tc",
         )
 
@@ -727,7 +729,8 @@ class _Graph:
             source = self.ramped_audio(clip, duration)
         else:
             index = self.clip_input(clip)
-            steps = ["asetpts=PTS-STARTPTS"]
+            # 部分手机素材的音频包时间戳有偏移，按解码采样计时，避免尾音提前被裁掉。
+            steps = ["asetpts=N/SR/TB"]
             if clip.reversed:
                 steps.append("areverse")
             if clip.freeze:
