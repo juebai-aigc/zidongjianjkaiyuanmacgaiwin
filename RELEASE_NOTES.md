@@ -2,14 +2,28 @@
 
 ## v0.2.0 轻量版（2026-12-26）
 
-- 自动成片按口播与停顿收尾，保护尾音，减少贴纸动效偏移。逐帧检查镜头边界，优先修复有相邻画面余量的短镜。导出后检出不足 0.35 秒的突切片段时阻止自动学习。
+- 自动成片按口播与停顿收尾，保护尾音，减少贴纸动效偏移。逐帧检查镜头边界，优先修复有相邻画面余量的短镜；导出后检出不足 0.35 秒的突切片段时阻止自动学习。仍需人工观看运动密集、原片自带快速切换的镜头。
 - 在剪辑偏好飞轮中按行业记录「闪切」返工反馈，后续短镜检查范围从 1 秒扩至 1.2 秒；对应节奏或镜头反馈满意后恢复默认。
 - 优化店名、金额和词组断行，逐句复核字幕；补充餐饮词与正常叠词识别。
 - 设置中新增剪辑偏好飞轮。内置 11 个行业，支持依据复核口播发现新行业，自动验收通过后本机建档；可关联样片记录满意、返工或退回。
 - 已安装上一版并备齐资源：退出程序，备份旧目录，解压 [轻量升级包](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/v0.2.0) 至原程序根目录，合并同名文件夹并覆盖同名文件，运行 `start.bat`。勿删除已有资源和环境。
 - 首次安装请按 [部署指南](README.md) 下载完整源码并运行 `install.bat`。轻量升级包仅含程序和安装脚本，不含资源、虚拟环境或个人数据。
 
-## 资源安装更新（assets-v1）
+### 当前发布内容与边界
+
+- **程序基线**：[v0.2.0 源码 ee77db6](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/commit/ee77db60cf80120701287974f03cd0f129c4519f)。后续说明修订不改变这个版本的程序和升级包。
+- **轻量升级包**：[Editroom-Windows-v0.2.0-Lite.zip](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/v0.2.0/Editroom-Windows-v0.2.0-Lite.zip)，334,762 字节，SHA-256：`87cba97ef850366be39eb90b4fc613c7cf1985d8f835633df72653fe2560c898`。
+- **首次安装**：[完整源码](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip) 含基础素材；[assets-v1](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1) 提供扩展贴纸和模型等资源，FFmpeg 由安装脚本从 gyan.dev 另行获取。自动成片需自行配置 AI 接口。
+- **本机数据**：发行包不包含私人 API 配置、`%APPDATA%\Editroom\preferences.json` 本机飞轮档案、原始素材、回归样片、内部 SOP 或虚拟环境。升级前请另行备份个人数据。
+- **如何反馈**：在「文件 → 设置 → 剪辑偏好飞轮」选行业、关联样片并记录结果。自动通过记 1 分，人工满意 4 分，返工或退回 0 分。分行业调整候选排序，不重新训练模型。AI 字幕核对失败不导出；导出后自检失败则保留文件供复核，不自动记为正例。
+- **验证与已知问题**：轻量包完整性、包内 Python 语法及 21 项闪帧与飞轮专项检查通过。最近一次全量运行中，两个短镜失败项修正后已通过专项复测；字幕导出对话框默认勾选状态的测试仍未通过。修正后尚未完成全量复测和五条样片重导复检。
+- **当前没有 EXE 安装包**：本项目发布方式是 GitHub 源码 ZIP + `install.bat`，以及给已有环境使用的轻量升级 ZIP。
+
+---
+
+## 历史记录：资源安装更新（assets-v1）
+
+以下为原版安装和测试记录，不代表 v0.2.0 的回归结果。
 
 贴纸和模型优先读取 `offline_assets` 中的原始 ZIP，缺包时从 [GitHub Releases](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/assets-v1) 下载，按源码固定摘要校验。详见[安装指引](README.md)。
 
