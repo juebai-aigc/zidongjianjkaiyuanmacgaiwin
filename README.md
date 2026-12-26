@@ -4,8 +4,10 @@ Editroom 将本地探店口播素材剪成带字幕、花字和贴纸的竖屏�
 
 | 使用场景 | 下载与操作 |
 |---|---|
-| 新电脑、缺少资源或环境损坏 | [下载完整源码](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/archive/refs/heads/main.zip)，解压后按下方指南运行 `install.bat`。 |
+| 新电脑、缺少资源或环境损坏 | [下载新电脑安装包（联网安装）](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/v0.2.0/Editroom-Windows-v0.2.0-Setup.zip)，安装 Python 3.12 x64 后解压，双击 `install.bat`，完成后运行 `start.bat`。 |
 | 已正常使用 v0.1.0 | [下载轻量升级包（约 327 KiB）](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/v0.2.0/Editroom-Windows-v0.2.0-Lite.zip)，退出并备份，解压到原程序根目录，合并文件夹、覆盖同名文件，再运行 `start.bat`。保留 `.venv`、`bin` 和 `assets`。 |
+
+新电脑安装包内置 30 款字体、1000 套花字模板及装饰、95 张基础贴纸。安装脚本另下载 1500 张扩展贴纸、本地识别模型、FFmpeg 和 Python 依赖。不是免安装离线版，不需要复制旧电脑的素材、个人配置或样片。
 
 ## v0.2.0 怎样剪、怎样学习
 
@@ -141,7 +143,7 @@ Editroom 将本地探店口播素材剪成带字幕、花字和贴纸的竖屏�
 
 - **花字库**：仓库内置 1000 套花字排版模板与装饰笔画，按口播词字数、语义匹配套用，同一成片内不重复使用同一套排版。
 - **语义配置**：`assets/flower/templates.json` 定义价格、招牌、食材等语义对应的形状、配色、字体与字号。
-- **贴纸库**：内置 96 个贴纸文件；安装脚本额外下载 1500 张扩展贴纸库，按中文名、语义标签、口语别名与分类检索。
+- **贴纸库**：内置 95 张基础贴纸和 1 份索引；安装脚本额外下载 1500 张扩展贴纸库，按中文名、语义标签、口语别名与分类检索。
 - **避让规则**：通过 YuNet 人脸检测（缺失时回退 Haar 级联）确保花字、贴纸不遮挡人脸；装饰元素之间做重叠避让。
 - **模板库**：`editroom/templatelib.py` 支持接入外部「花字 + 贴纸」成套模板库，目录不存在时自动跳过。
 
@@ -357,7 +359,7 @@ Editroom Windows Core is ready. Run start.bat to launch it.
 
 ## 已验证范围
 
-本次发布在 Windows 64 位、Python 3.12.10 环境中完成了以下验证：
+以下是早期版本在 Windows 64 位、Python 3.12.10 环境中的安装记录，不代表 v0.2.0 已在另一台电脑完成全量复测：
 
 - 69 个 Python 文件语法编译检查通过。
 - 真实执行 `install.bat`：虚拟环境创建、依赖安装、FFmpeg 下载校验、1517 个贴纸文件与模型下载解压全部成功。

@@ -7,7 +7,7 @@
 - 优化店名、金额和词组断行，逐句复核字幕；补充餐饮词与正常叠词识别。
 - 设置中新增剪辑偏好飞轮。内置 11 个行业，支持依据复核口播发现新行业，自动验收通过后本机建档；可关联样片记录满意、返工或退回。
 - 已安装上一版并备齐资源：退出程序，备份旧目录，解压 [轻量升级包](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/tag/v0.2.0) 至原程序根目录，合并同名文件夹并覆盖同名文件，运行 `start.bat`。勿删除已有资源和环境。
-- 首次安装请按 [部署指南](README.md) 下载完整源码并运行 `install.bat`。轻量升级包仅含程序和安装脚本，不含资源、虚拟环境或个人数据。
+- **新电脑请下载 [Setup.zip 联网安装包](https://github.com/juebai-aigc/zidongjianjkaiyuanmacgaiwin/releases/download/v0.2.0/Editroom-Windows-v0.2.0-Setup.zip)，不要只下载 Lite.zip。** 安装 Python 3.12 x64，完整解压后双击 `install.bat`，安装成功后双击 `start.bat`。包内有 30 款字体、1000 套花字和 95 张基础贴纸；1500 张扩展贴纸、模型、FFmpeg 和依赖由脚本联网安装。详见[部署指南](README.md)。
 
 ### 当前发布内容与边界
 
